@@ -1,24 +1,30 @@
 {
   "boards": {
     "board.html": {
-      "also_new": [],
-      "also_new_total": 0,
+      "also_new": [
+        {
+          "company": "IBM",
+          "kind": "other",
+          "title": "Consultant(e) Stagiaire - Transformation des Systèmes d'Information - Finance - Supply Chain - IBM France - H/F"
+        }
+      ],
+      "also_new_total": 1,
       "board": "Stage Watch",
       "closed_today": [],
       "closed_today_total": 0,
       "closed_total": 3,
       "companies": 33,
-      "failed": 3,
+      "failed": 2,
       "failed_names": [
         "Doctolib",
-        "SAP",
-        "Microsoft"
+        "SAP"
       ],
-      "filtered": 27,
-      "generated": "2026-11-28T00:05:37.351653+01:00",
+      "filtered": 28,
+      "generated": "2026-11-28T22:57:45.019643+01:00",
       "incomplete": [
         "Sifflet (empty)",
         "Confluent (empty)",
+        "IBM (truncated)",
         "Oracle (truncated)",
         "Amazon / AWS (truncated)"
       ],
@@ -28,34 +34,39 @@
       "new_roles_total": 0,
       "recent_roles": [],
       "recent_roles_total": 0,
-      "scanned": 8708,
+      "scanned": 8750,
       "stamp": "2026-11-28",
       "unsure": 13
     },
     "board2.html": {
       "also_new": [
         {
-          "company": "Deezer",
+          "company": "Siemens",
           "kind": "other",
-          "title": "Research Internship - Music Version Identification"
-        },
-        {
-          "company": "Sopra Steria",
-          "kind": "other",
-          "title": "Stage Chargé(e) de Recrutement - Ile-De-France"
+          "title": "Stage Contrôle de gestion f/h"
         },
         {
           "company": "Siemens",
           "kind": "other",
-          "title": "Stagiaire optimisation des flux de commandes f/h"
+          "title": "Stage - Advanced tank sloshing Modeling f/m - Strategic Student Program"
+        },
+        {
+          "company": "Siemens",
+          "kind": "other",
+          "title": "Stagiaire - Planificateur de production f/h"
         },
         {
           "company": "Siemens",
           "kind": "unsure",
-          "title": "Research Intern – Scientific Machine Learning for Physics and Simulation"
+          "title": "Fresh Graduate Engineer - Internship (Omani National) @Siemens Mobility Oman"
+        },
+        {
+          "company": "Siemens",
+          "kind": "unsure",
+          "title": "Stage - Agentic AI Workflows for Simulation f/m - Strategic Student Program"
         }
       ],
-      "also_new_total": 4,
+      "also_new_total": 5,
       "board": "French Tech Watch",
       "closed_today": [
         {
@@ -121,97 +132,49 @@
       "failed_names": [
         "Aircall"
       ],
-      "filtered": 106,
-      "generated": "2026-11-28T00:06:28.696078+01:00",
+      "filtered": 108,
+      "generated": "2026-11-28T22:58:37.799386+01:00",
       "incomplete": [
         "Qonto (empty)",
         "Dailymotion (empty)",
+        "Amadeus (truncated)",
         "Nokia (truncated)",
         "Ericsson (empty)",
         "Siemens (truncated)"
       ],
-      "live": 250,
-      "new": 11,
+      "live": 247,
+      "new": 4,
       "new_roles": [
         {
-          "company": "Deezer",
-          "first_seen": "2026-11-28",
-          "location": "Paris, FR",
-          "title": "ML Engineer Internship - Music Search&Recommendation",
-          "url": "https://deezer.teamtailor.com/jobs/8790689-ml-engineer-internship-music-search-recommendation"
-        },
-        {
-          "company": "Deezer",
-          "first_seen": "2026-11-28",
-          "location": "Paris, FR",
-          "title": "Research internship - AI music detection",
-          "url": "https://deezer.teamtailor.com/jobs/8790211-research-internship-ai-music-detection"
-        },
-        {
-          "company": "Sopra Steria",
-          "first_seen": "2026-11-28",
-          "location": "Lyon, fr",
-          "title": "Stage - Développeur/se java augmenté/e par l'IA - Energy & Telecom - Lyon",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164074359"
-        },
-        {
-          "company": "Alten",
-          "first_seen": "2026-11-28",
-          "location": "Toulouse, fr",
-          "title": "Stage Innovation : Ingénieur Intelligence Artificielle / Simulation",
-          "url": "https://jobs.smartrecruiters.com/alten/744000164059229"
-        },
-        {
-          "company": "Alten",
-          "first_seen": "2026-11-28",
-          "location": "Valbonne, fr",
-          "title": "Stage Innovation : Ingénieur Chef de Projet / PMO",
-          "url": "https://jobs.smartrecruiters.com/alten/744000164032579"
-        },
-        {
-          "company": "Alten",
-          "first_seen": "2026-11-28",
-          "location": "Toulouse, fr",
-          "title": "STAGE – INGÉNIEUR DESIGN & DIGITALISATION – OUTILLAGES AÉRONAUTIQUES (H/F) - Janvier",
-          "url": "https://jobs.smartrecruiters.com/alten/744000163998624"
-        },
-        {
           "company": "Siemens",
           "first_seen": "2026-11-28",
-          "location": "Chatillon, Île-de-France, France",
-          "title": "Stage - Générateur de configuration des plateformes de test H/F",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/526636"
-        },
-        {
-          "company": "Siemens",
-          "first_seen": "2026-11-28",
-          "location": "Chatillon, Île-de-France, France",
-          "title": "Stage Ingénieur Système Qualité",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529683"
+          "location": "Toulouse, Occitanie, France",
+          "title": "Stage - Agentic AI & Virtual Validation Workflow for Automotive Electronics f/m - Strategic Student Program",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/526130"
         },
         {
           "company": "Siemens",
           "first_seen": "2026-11-28",
           "location": "Meudon, Île-de-France, France",
-          "title": "Stage - Développement Système Linux C/C++ et PCI Express f/h - Strategic Student Program",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525974"
+          "title": "Stage - FPGA: benchmarking of open source tools f/m - Strategic Student Program",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527077"
+        },
+        {
+          "company": "Siemens",
+          "first_seen": "2026-11-28",
+          "location": "Villeurbanne, Auvergne-Rhône-Alpes, France",
+          "title": "Stage - AI-Assisted Performance Optimization of Simcenter Amesim GUI f/m - Strategic Student Program",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527922"
         },
         {
           "company": "Siemens",
           "first_seen": "2026-11-28",
           "location": "Chatillon, Île-de-France, France",
-          "title": "Stage Ingénieur Développement - Solutions IA F/H",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525630"
-        },
-        {
-          "company": "Siemens",
-          "first_seen": "2026-11-28",
-          "location": "Haguenau, Grand-Est, France",
-          "title": "Stagiaire - Modélisation et simulation numérique en R&D f/h",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525694"
+          "title": "Stagiaire Ingénieur Odométrie Sécuritaire F/H",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524849"
         }
       ],
-      "new_roles_total": 11,
+      "new_roles_total": 4,
       "recent_roles": [
         {
           "company": "Pennylane",
@@ -298,75 +261,14 @@
           "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163823699"
         }
       ],
-      "recent_roles_total": 34,
-      "scanned": 5463,
+      "recent_roles_total": 32,
+      "scanned": 6521,
       "stamp": "2026-11-28",
-      "unsure": 24
+      "unsure": 23
     },
     "board3.html": {
-      "also_new": [
-        {
-          "company": "Thales",
-          "kind": "other",
-          "title": "STAGE - Analyste Stratégie et Innovation -Space Business Catalyst - F/H"
-        },
-        {
-          "company": "Thales",
-          "kind": "other",
-          "title": "Stagiaire Communication Handicap & Inclusion (H/F)"
-        },
-        {
-          "company": "Thales",
-          "kind": "other",
-          "title": "STAGE – Méthodes et amélioration des processus de conception mécanique – F/H"
-        },
-        {
-          "company": "Thales",
-          "kind": "other",
-          "title": "Stagiaire Legal M&A"
-        },
-        {
-          "company": "Airbus",
-          "kind": "other",
-          "title": "STAGE 2027 - Stage en Qualité et Amélioration Continue (H/F)"
-        },
-        {
-          "company": "Airbus",
-          "kind": "other",
-          "title": "STAGE 2027 - Support en gestion de projet sur l’introduction d’un nouveau standard A320 en FAL (H/F)"
-        },
-        {
-          "company": "Airbus",
-          "kind": "other",
-          "title": "STAGE 2027 - Chargé(e) de Gestion de Projets d'Ingénierie (PMO) (H/F)"
-        },
-        {
-          "company": "Societe Generale",
-          "kind": "other",
-          "title": "STAGE ASSISTANT BANQUIER PRIVE"
-        },
-        {
-          "company": "Societe Generale",
-          "kind": "other",
-          "title": "STAGE - Pôle Expert Patrimonial"
-        },
-        {
-          "company": "Societe Generale",
-          "kind": "other",
-          "title": "STAGE - Conseiller Clientèle Essentiel"
-        },
-        {
-          "company": "Societe Generale",
-          "kind": "other",
-          "title": "STAGE - Conseiller Clientèle Essentiel"
-        },
-        {
-          "company": "Societe Generale",
-          "kind": "other",
-          "title": "Entreprise Risk Officer - Risques"
-        }
-      ],
-      "also_new_total": 32,
+      "also_new": [],
+      "also_new_total": 0,
       "board": "Defence, Finance & Silicon Watch",
       "closed_today": [
         {
@@ -430,13 +332,15 @@
           "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Limours/STAGE-Ingnieur---Traitement-du-signal-IAA_R0343749-1"
         }
       ],
-      "closed_today_total": 38,
-      "closed_total": 345,
+      "closed_today_total": 40,
+      "closed_total": 347,
       "companies": 25,
-      "failed": 0,
-      "failed_names": [],
-      "filtered": 866,
-      "generated": "2026-11-28T00:07:59.374653+01:00",
+      "failed": 1,
+      "failed_names": [
+        "BNP Paribas"
+      ],
+      "filtered": 795,
+      "generated": "2026-11-28T23:00:58.037868+01:00",
       "incomplete": [
         "Dassault Aviation (truncated)",
         "MBDA (truncated)",
@@ -446,95 +350,10 @@
         "Dell (truncated)",
         "HPE (truncated)"
       ],
-      "live": 1123,
-      "new": 18,
-      "new_roles": [
-        {
-          "company": "Thales",
-          "first_seen": "2026-11-28",
-          "location": "Toulouse, Intern/Trainee (Fixed Term) (Trainee); R0347772; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales Global Services Sas",
-          "title": "STAGE – Cybersécurité des produits : Gouvernance, Risques et Conformité (GRC) – F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Toulouse/STAGE---Cyberscurit-des-produits---Gouvernance--Risques-et-Conformit--GRC----F-H_R0347772-1"
-        },
-        {
-          "company": "Thales",
-          "first_seen": "2026-11-28",
-          "location": "Palaiseau, Intern/Trainee (Fixed Term) (Trainee); R0347966; 20 - SOFTWARE; Thales",
-          "title": "STAGE – Ingénieur en étude d’algorithmes de ray tracing sur des calculateurs quantiques (H/F) - 6 mois",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Palaiseau/STAGE---Ingnieur-en-tude-d-algorithmes-de-ray-tracing-sur-des-calculateurs-quantiques--H-F----6-mois_R0347966"
-        },
-        {
-          "company": "Thales",
-          "first_seen": "2026-11-28",
-          "location": "Palaiseau, Intern/Trainee (Fixed Term) (Trainee); R0347155; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales",
-          "title": "STAGE – Ingénieur en étude comparative de méthodes boîte-noire pour la résolution de problèmes d’optimisation dynamique (H/F) - 6 mois",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Palaiseau/STAGE---Ingnieur-en-tude-comparative-de-mthodes-bote-noire-pour-la-rsolution-de-problmes-d-optimisation-dynamique--H-F----6-mois_R0347155-1"
-        },
-        {
-          "company": "Thales",
-          "first_seen": "2026-11-28",
-          "location": "Palaiseau, Intern/Trainee (Fixed Term) (Trainee); R0346688; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales",
-          "title": "STAGE – Ingénieur Robustesse de l’explicabilité (XAI) face aux attaques adversariales en vision par ordinateur (H/F) - 6 mois",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Palaiseau/STAGE---Ingnieur-Robustesse-de-l-explicabilit--XAI--face-aux-attaques-adversariales-en-vision-par-ordinateur--H-F----6-mois_R0346688-1"
-        },
-        {
-          "company": "Thales",
-          "first_seen": "2026-11-28",
-          "location": "Palaiseau, Intern/Trainee (Fixed Term) (Trainee); R0346869; 19 - HARDWARE; Thales",
-          "title": "STAGE – Ingénieur Conception et développement d’un filtre SAW à base de matériaux innovants et émergents (H/F) - 6 mois",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Palaiseau/STAGE---Ingnieur-Conception-et-dveloppement-d-un-filtre-SAW--base-de-matriaux-innovants-et-mergents--H-F----6-mois_R0346869-1"
-        },
-        {
-          "company": "Thales",
-          "first_seen": "2026-11-28",
-          "location": "Bordeaux, Intern/Trainee (Fixed Term) (Trainee); R0349612; 20 - SOFTWARE; Thales Dms France Sas",
-          "title": "STAGE - Automatisation des Tests Logiciels par IA Générative - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bordeaux/STAGE---Automatisation-des-Tests-Logiciels-par-IA-Gnrative---F-H_R0349612-2"
-        },
-        {
-          "company": "Thales",
-          "first_seen": "2026-11-28",
-          "location": "Gmenos, Intern/Trainee (Fixed Term) (Trainee); R0348630; 10 - INDUSTRY; Thales Dms France Sas",
-          "title": "Stage Ingénieur - Procédés Spéciaux",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Gmenos/Stage-Ingnieur---Procds-Spciaux_R0348630"
-        },
-        {
-          "company": "Thales",
-          "first_seen": "2026-11-28",
-          "location": "Vlizy-Villacoublay, Intern/Trainee (Fixed Term) (Trainee); R0349609; 16 - IS-IT; Thales Global Services Sas",
-          "title": "STAGE - Test & automation – H/F",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Vlizy-Villacoublay/STAGE---Test---automation---H-F_R0349609-2"
-        },
-        {
-          "company": "Airbus",
-          "first_seen": "2026-11-28",
-          "location": "Toulouse-Area, JR10445681",
-          "title": "Stage 2027 - Stagiaire ingénieur amélioration continue (h/f)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Toulouse-Area/Stage-2026---Stagiaire-ingnieur-amlioration-continue--h-f-_JR10445681"
-        },
-        {
-          "company": "Airbus",
-          "first_seen": "2026-11-28",
-          "location": "Toulouse-Area, JR10441574",
-          "title": "Stage 2027 - Ingénieur - recherche et évaluation micro capteur de pression (F/H)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Toulouse-Area/Stage-2027---Ingnieur---recherche-et-valuation-micro-capteur-de-pression--F-H-_JR10441574"
-        },
-        {
-          "company": "Dassault Systemes",
-          "first_seen": "2026-11-28",
-          "location": "France, Vélizy-Villacoublay",
-          "title": "STAGE - Ingénieur DevOps & Automatisation (F/H)",
-          "url": "https://www.3ds.com/careers/jobs/stage-ingenieur-devops-automatisation-f-h-549582"
-        },
-        {
-          "company": "Societe Generale",
-          "first_seen": "2026-11-28",
-          "location": "La Defense, France",
-          "title": "Développeur logiciel data analytics",
-          "url": "https://careers.societegenerale.com/offres-d-emploi/developpeur-logiciel-data-analytics-26000MTP-fr"
-        }
-      ],
-      "new_roles_total": 18,
+      "live": 1114,
+      "new": 0,
+      "new_roles": [],
+      "new_roles_total": 0,
       "recent_roles": [
         {
           "company": "Thales",
@@ -621,11 +440,11 @@
           "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Elancourt/Stage---Etude-comparative-d-algorithmes-de-caractrisation-de-formes-d-onde-radar-F-H_R0346894-1"
         }
       ],
-      "recent_roles_total": 65,
-      "scanned": 8737,
+      "recent_roles_total": 61,
+      "scanned": 8455,
       "stamp": "2026-11-28",
       "unsure": 115
     }
   },
-  "generated": "2026-11-28T00:07:59.374653+01:00"
+  "generated": "2026-11-28T23:00:58.037868+01:00"
 }

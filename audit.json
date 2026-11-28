@@ -2,7 +2,7 @@
   "boards": {
     "board.html": {
       "board": "Stage Watch",
-      "foreign_count": 638,
+      "foreign_count": 649,
       "foreign_sample": [
         {
           "company": "Datadog",
@@ -160,6 +160,13 @@
           "url": "https://jobs.lever.co/palantir/774cf5c9-bf6a-4d77-bf60-d50ef1beb1a0"
         },
         {
+          "company": "IBM",
+          "is_new": true,
+          "location": "Bois Colombes Cedex, FR",
+          "title": "Consultant(e) Stagiaire - Transformation des Systèmes d'Information - Finance - Supply Chain - IBM France - H/F",
+          "url": "https://careers.ibm.com/careers/JobDetail?jobId=147178"
+        },
+        {
           "company": "Amazon / AWS",
           "is_new": false,
           "location": "Clichy, Ile-de-France, FRA",
@@ -286,7 +293,7 @@
           "url": "https://www.amazon.jobs/en/jobs/10587751/aws-commercial-sales-internship"
         }
       ],
-      "non_tech_total": 27,
+      "non_tech_total": 28,
       "stamp": "2026-11-28",
       "unknown_location": [
         {
@@ -385,7 +392,7 @@
     },
     "board2.html": {
       "board": "French Tech Watch",
-      "foreign_count": 59,
+      "foreign_count": 60,
       "foreign_sample": [
         {
           "company": "Back Market",
@@ -593,7 +600,7 @@
         },
         {
           "company": "Deezer",
-          "is_new": true,
+          "is_new": false,
           "location": "Paris, FR",
           "title": "Research Internship - Music Version Identification",
           "url": "https://deezer.teamtailor.com/jobs/8790678-research-internship-music-version-identification"
@@ -712,7 +719,7 @@
         },
         {
           "company": "Sopra Steria",
-          "is_new": true,
+          "is_new": false,
           "location": "Courbevoie, fr",
           "title": "Stage Chargé(e) de Recrutement - Ile-De-France",
           "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163993633"
@@ -900,7 +907,7 @@
           "url": "https://jobs.smartrecruiters.com/alten/744000162244664"
         }
       ],
-      "non_tech_total": 106,
+      "non_tech_total": 108,
       "stamp": "2026-11-28",
       "unknown_location": [
         {
@@ -1054,29 +1061,22 @@
           "company": "Siemens",
           "is_new": true,
           "location": "",
-          "title": "Research Intern – Scientific Machine Learning for Physics and Simulation",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530519"
+          "title": "Fresh Graduate Engineer - Internship (Omani National) @Siemens Mobility Oman",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/522447"
         },
         {
           "company": "Siemens",
           "is_new": true,
           "location": "",
-          "title": "Electromechanical Design Intern (12 Months)",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527606"
-        },
-        {
-          "company": "Siemens",
-          "is_new": false,
-          "location": "",
-          "title": "Building Automation Systems Specialist Internship",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/522712"
+          "title": "Stage - Agentic AI Workflows for Simulation f/m - Strategic Student Program",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/526311"
         }
       ],
-      "unknown_location_total": 24
+      "unknown_location_total": 23
     },
     "board3.html": {
       "board": "Defence, Finance & Silicon Watch",
-      "foreign_count": 765,
+      "foreign_count": 575,
       "foreign_sample": [
         {
           "company": "Thales",
@@ -1172,28 +1172,28 @@
       "non_tech": [
         {
           "company": "Thales",
-          "is_new": true,
+          "is_new": false,
           "location": "Toulouse, Intern/Trainee (Fixed Term) (Trainee); R0345615; 02 - STRATEGY, MARKETING, SALES; Thales Alenia Space France Sas",
           "title": "STAGE - Analyste Stratégie et Innovation -Space Business Catalyst - F/H",
           "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Toulouse/STAGE---Analyste-Stratgie-et-Innovation--Space-Business-Catalyst---F-H_R0345615-1"
         },
         {
           "company": "Thales",
-          "is_new": true,
+          "is_new": false,
           "location": "Meudon, Intern/Trainee (Fixed Term) (Trainee); R0349855; 12 - HUMAN RESOURCES; Thales",
           "title": "Stagiaire Communication Handicap & Inclusion (H/F)",
           "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Meudon/Stagiaire-Communication-Handicap---Inclusion--H-F-_R0349855-1"
         },
         {
           "company": "Thales",
-          "is_new": true,
+          "is_new": false,
           "location": "Bordeaux, Intern/Trainee (Fixed Term) (Trainee); R0347780; 11 - FINANCE; Thales Avs France Sas",
           "title": "STAGE – Méthodes et amélioration des processus de conception mécanique – F/H",
           "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bordeaux/STAGE---Ingnieur-mthodes-et-amlioration-des-processus-de-conception-mcanique---F-H_R0347780-1"
         },
         {
           "company": "Thales",
-          "is_new": true,
+          "is_new": false,
           "location": "Meudon, Intern/Trainee (Fixed Term) (Trainee); R0349858; 13 - LEGAL, CONTRACTS & COMPLIANCE; Thales",
           "title": "Stagiaire Legal M&A",
           "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Meudon/Stagiaire-Legal-M-A_R0349858"
@@ -1591,7 +1591,7 @@
           "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Meudon/STAGE---Brasage-et-soudage-de-pices-complexes---H-F_R0311399-1"
         }
       ],
-      "non_tech_total": 866,
+      "non_tech_total": 795,
       "stamp": "2026-11-28",
       "unknown_location": [
         {
@@ -2018,5 +2018,5 @@
       "unknown_location_total": 115
     }
   },
-  "generated": "2026-11-28T00:07:59.374653+01:00"
+  "generated": "2026-11-28T23:00:58.037868+01:00"
 }
