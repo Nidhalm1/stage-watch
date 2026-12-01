@@ -2,8 +2,14 @@
   "boards": {
     "board.html": {
       "board": "Stage Watch",
-      "foreign_count": 647,
+      "foreign_count": 679,
       "foreign_sample": [
+        {
+          "company": "Datadog",
+          "location": "New York, New York, USA",
+          "title": "Research Science Intern (PhD)",
+          "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916"
+        },
         {
           "company": "Datadog",
           "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
@@ -15,6 +21,12 @@
           "location": "Madrid, Spain",
           "title": "Software Engineering Intern",
           "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161"
+        },
+        {
+          "company": "Criteo",
+          "location": "Sao-Paulo, Brazil",
+          "title": "Account Strategist Intern",
+          "url": "https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Sao-Paulo/Account-Strategist-Intern_r21418"
         },
         {
           "company": "Criteo",
@@ -81,18 +93,6 @@
           "location": "Vienna, Austria",
           "title": "Software Engineer, Intern (Summer 2027)",
           "url": "https://jobs.ashbyhq.com/sentry/fa522ac5-fc9f-4ce1-a191-842496a235a2"
-        },
-        {
-          "company": "MongoDB",
-          "location": "New York City",
-          "title": "2027 - AI and People Transformation Intern, NYC",
-          "url": "https://www.mongodb.com/careers/job/?gh_jid=8346138"
-        },
-        {
-          "company": "MongoDB",
-          "location": "San Francisco",
-          "title": "2027 - Finance Intern, San Francisco",
-          "url": "https://www.mongodb.com/careers/job/?gh_jid=8346144"
         }
       ],
       "non_tech": [
@@ -144,6 +144,13 @@
           "location": "Paris",
           "title": "PMO - Internship",
           "url": "https://jobs.lever.co/scaleway/112d06fe-2f0a-4b8c-972d-c7414a0a6344"
+        },
+        {
+          "company": "Scaleway",
+          "is_new": true,
+          "location": "Paris",
+          "title": "Scaleway x Mines Paris (MSIT)",
+          "url": "https://jobs.lever.co/scaleway/28f9f071-88f0-434e-bbc1-513f1350935a"
         },
         {
           "company": "Palantir",
@@ -211,20 +218,6 @@
         {
           "company": "Amazon / AWS",
           "is_new": false,
-          "location": "Brétigny-sur-Orge, Ile-de-France, FRA",
-          "title": "Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027",
-          "url": "https://www.amazon.jobs/en/jobs/10575606/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
-        },
-        {
-          "company": "Amazon / AWS",
-          "is_new": false,
-          "location": "Lauwin-Planque, Hauts-de-France, FRA",
-          "title": "Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027",
-          "url": "https://www.amazon.jobs/en/jobs/10575484/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
-        },
-        {
-          "company": "Amazon / AWS",
-          "is_new": false,
           "location": "Boves, Hauts-de-France, FRA",
           "title": "Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027",
           "url": "https://www.amazon.jobs/en/jobs/10575610/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
@@ -246,16 +239,23 @@
         {
           "company": "Amazon / AWS",
           "is_new": false,
-          "location": "Senlis, Hauts-de-France, FRA",
+          "location": "Brétigny-sur-Orge, Ile-de-France, FRA",
           "title": "Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027",
-          "url": "https://www.amazon.jobs/en/jobs/10575605/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
+          "url": "https://www.amazon.jobs/en/jobs/10575606/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
         },
         {
           "company": "Amazon / AWS",
           "is_new": false,
-          "location": "Orleans, Centre-Val de Loire, FRA",
-          "title": "Operations Intern - Région Centre - Start Date 2027",
-          "url": "https://www.amazon.jobs/en/jobs/10604240/operations-intern-region-centre-start-date-2027"
+          "location": "Lauwin-Planque, Hauts-de-France, FRA",
+          "title": "Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027",
+          "url": "https://www.amazon.jobs/en/jobs/10575484/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
+        },
+        {
+          "company": "Amazon / AWS",
+          "is_new": false,
+          "location": "Senlis, Hauts-de-France, FRA",
+          "title": "Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027",
+          "url": "https://www.amazon.jobs/en/jobs/10575605/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
         },
         {
           "company": "Amazon / AWS",
@@ -274,6 +274,13 @@
         {
           "company": "Amazon / AWS",
           "is_new": false,
+          "location": "Orleans, Centre-Val de Loire, FRA",
+          "title": "Operations Intern - Région Centre - Start Date 2027",
+          "url": "https://www.amazon.jobs/en/jobs/10604240/operations-intern-region-centre-start-date-2027"
+        },
+        {
+          "company": "Amazon / AWS",
+          "is_new": false,
           "location": "Clichy, Ile-de-France, FRA",
           "title": "Construction Manager Intern (6 months) - 2027 (H/F)",
           "url": "https://www.amazon.jobs/en/jobs/10553738/construction-manager-intern-6-months-2027-h-f"
@@ -286,8 +293,8 @@
           "url": "https://www.amazon.jobs/en/jobs/10587751/aws-commercial-sales-internship"
         }
       ],
-      "non_tech_total": 27,
-      "stamp": "2026-11-29",
+      "non_tech_total": 28,
+      "stamp": "2026-12-01",
       "unknown_location": [
         {
           "company": "Cloudflare",
@@ -340,6 +347,13 @@
         },
         {
           "company": "Red Hat",
+          "is_new": true,
+          "location": "Brasilia---MSO, R-059111",
+          "title": "Cloud Services Intern",
+          "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Brasilia---MSO/Cloud-Services-Intern_R-059111"
+        },
+        {
+          "company": "Red Hat",
           "is_new": false,
           "location": "Buenos-Aires, R-059102",
           "title": "Business Analyst Intern",
@@ -381,11 +395,11 @@
           "url": "https://careers.ibm.com/careers/JobDetail?jobId=139962"
         }
       ],
-      "unknown_location_total": 13
+      "unknown_location_total": 14
     },
     "board2.html": {
       "board": "French Tech Watch",
-      "foreign_count": 62,
+      "foreign_count": 58,
       "foreign_sample": [
         {
           "company": "Back Market",
@@ -467,25 +481,18 @@
         },
         {
           "company": "Sopra Steria",
-          "location": "Oslo, no",
-          "title": "Sommerjobb Teknologi 2027",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000160544519"
-        },
-        {
-          "company": "Sopra Steria",
           "location": "Roma, it",
           "title": "Stage ambito Testing del Software ",
           "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000158804049"
+        },
+        {
+          "company": "Sopra Steria",
+          "location": "Nieuwegein, nl",
+          "title": "Stage video- en contentcreatie ",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000158326163"
         }
       ],
       "non_tech": [
-        {
-          "company": "Back Market",
-          "is_new": false,
-          "location": "Paris",
-          "title": "Trade-in Buybulk Intern",
-          "url": "https://jobs.ashbyhq.com/backmarket/fa86e653-4813-4021-b4a2-ee1d907087fb"
-        },
         {
           "company": "Back Market",
           "is_new": false,
@@ -609,13 +616,6 @@
           "company": "Deezer",
           "is_new": false,
           "location": "Paris, FR",
-          "title": "Sales Enablement Intern (m/f/d)",
-          "url": "https://deezer.teamtailor.com/jobs/8609163-sales-enablement-intern-m-f-d"
-        },
-        {
-          "company": "Deezer",
-          "is_new": false,
-          "location": "Paris, FR",
           "title": "Event Production Internship (m/f/d)",
           "url": "https://deezer.teamtailor.com/jobs/8584295-event-production-internship-m-f-d"
         },
@@ -678,13 +678,6 @@
         {
           "company": "Amadeus",
           "is_new": false,
-          "location": "Nice, R38257",
-          "title": "INTERN - Internal communications",
-          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/INTERN---Internal-communications_R38257"
-        },
-        {
-          "company": "Amadeus",
-          "is_new": false,
           "location": "Nice, R37340",
           "title": "Internship - Business strategy",
           "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---Business-strategy_R37340"
@@ -720,13 +713,6 @@
         {
           "company": "Sopra Steria",
           "is_new": false,
-          "location": "Courbevoie, fr",
-          "title": "Stage PPI - Juriste droit social France",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163844829"
-        },
-        {
-          "company": "Sopra Steria",
-          "is_new": false,
           "location": "Paris, fr",
           "title": "Stage - Chef/Cheffe de projet Numérique Responsable",
           "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163842371"
@@ -737,13 +723,6 @@
           "location": "Courbevoie, fr",
           "title": "Stage - Consultant Stratégie des Paiements - Services Financiers - Courbevoie",
           "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163711928"
-        },
-        {
-          "company": "Sopra Steria",
-          "is_new": false,
-          "location": "Nantes, fr",
-          "title": "Stage – Chef(fe) de Projet adjoint(e) / PMO – Services Publics – Nantes",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000162522140"
         },
         {
           "company": "Sopra Steria",
@@ -898,10 +877,45 @@
           "location": "Grenoble, fr",
           "title": "Stage Qualité – Secteur Nucléaire (ISO 9001) (H/F)",
           "url": "https://jobs.smartrecruiters.com/alten/744000162244664"
+        },
+        {
+          "company": "Alten",
+          "is_new": false,
+          "location": "Boulogne-Billancourt, fr",
+          "title": "Stage de fin d'étude - Chargé de recrutement H/F",
+          "url": "https://jobs.smartrecruiters.com/alten/744000162033027"
+        },
+        {
+          "company": "Alten",
+          "is_new": false,
+          "location": "Vitrolles, fr",
+          "title": "Chargé(e) de recrutement - Stage",
+          "url": "https://jobs.smartrecruiters.com/alten/744000161264058"
+        },
+        {
+          "company": "Alten",
+          "is_new": false,
+          "location": "Sèvres, fr",
+          "title": "Stage fin d'étude - Chargé d’affaires logistique/supply chain – énergie/nucléaire - 6 mois H/F",
+          "url": "https://jobs.smartrecruiters.com/alten/744000160161160"
+        },
+        {
+          "company": "Alten",
+          "is_new": false,
+          "location": "Grenoble, fr",
+          "title": "Stage Qualité RH (H/F)",
+          "url": "https://jobs.smartrecruiters.com/alten/744000159316664"
+        },
+        {
+          "company": "Alten",
+          "is_new": false,
+          "location": "Toulouse, fr",
+          "title": "Internship Offer – Product Owner (Project Management Tool)",
+          "url": "https://jobs.smartrecruiters.com/alten/744000131167400"
         }
       ],
-      "non_tech_total": 103,
-      "stamp": "2026-11-29",
+      "non_tech_total": 87,
+      "stamp": "2026-12-01",
       "unknown_location": [
         {
           "company": "Murex",
@@ -946,11 +960,102 @@
           "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Santiago/Integrations-Internship_JR103327"
         },
         {
-          "company": "Murex",
-          "is_new": false,
-          "location": "Beirut, JR103127; Intern",
-          "title": "Undergraduate Internship Program 2027",
-          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Beirut/Undergraduate-Internship-Program-2027_JR103127"
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "ROUBAIX",
+          "title": "Stage Talent Acquisition Specialist Industry H/F/N",
+          "url": "https://careers.ovhcloud.com/job/ROUBAIX-Stage-Talent-Acquisition-Specialist-Industry-HFN-59100/1453958133/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "ROUBAIX",
+          "title": "Stage - Office Manager City H/F/N",
+          "url": "https://careers.ovhcloud.com/job/ROUBAIX-Stage-Office-Manager-City-HFN-59100/1451369233/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "CROIX",
+          "title": "Stage - Chef de projet documentation industrielle H/F/N",
+          "url": "https://careers.ovhcloud.com/job/CROIX-Stage-Chef-de-projet-documentation-industrielle-HFN-59170/1449283133/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
+          "title": "STAGE ( 4-6 mois)Développeur Logiciel H/F/N",
+          "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%28-4-6-mois%29D%C3%A9veloppeur-Logiciel-HFN-QC-H3A-2N4/1457360133/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
+          "title": "STAGE (4-6 mois) Ingénieur Logiciel",
+          "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%284-6-mois%29-Ing%C3%A9nieur-Logiciel-QC-H3A-2N4/1456987433/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
+          "title": "STAGE ( 4-6mois) Ingénieur Logiciel H/F/N",
+          "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%28-4-6mois%29-Ing%C3%A9nieur-Logiciel-HFN-QC-H3A-2N4/1457011033/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
+          "title": "STAGE Représentant des ventes",
+          "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-Repr%C3%A9sentant-des-ventes-QC-H3A-2N4/1459899233/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "ROUBAIX",
+          "title": "Compensation Specialist H/F/N",
+          "url": "https://careers.ovhcloud.com/job/ROUBAIX-Compensation-Specialist-HFN-59100/1460300533/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
+          "title": "STAGE International Marketing Coordinator",
+          "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-International-Marketing-Coordinator-QC-H3A-2N4/1459894633/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "ROUBAIX",
+          "title": "Stage - Développeur FullStack & IA appliquée au test F/H/N",
+          "url": "https://careers.ovhcloud.com/job/ROUBAIX-Stage-D%C3%A9veloppeur-FullStack-&-IA-appliqu%C3%A9e-au-test-FHN-59100/1450224733/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "CROIX",
+          "title": "STAGE fin d'études - Ingénieur R&D refroidissement liquide/diphasique H/F/N",
+          "url": "https://careers.ovhcloud.com/job/CROIX-STAGE-fin-d&apos;%C3%A9tudes-Ing%C3%A9nieur-R&D-refroidissement-liquidediphasique-HFN-59170/1448204533/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "ROUBAIX",
+          "title": "Industrial Lean Officer H/F/N",
+          "url": "https://careers.ovhcloud.com/job/ROUBAIX-Industrial-Lean-Officer-HFN-59100/1449308133/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
+          "title": "STAGE (4-6 mois) Ingénieur Logiciel",
+          "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%284-6-mois%29-Ing%C3%A9nieur-Logiciel-QC-H3A-2N4/1458215733/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "K%C3%96LN",
+          "title": "Internship HR/Office Manager (m/f/x) - 3 Monate",
+          "url": "https://careers.ovhcloud.com/job/K%C3%96LN-Internship-HROffice-Manager-%28mfx%29-3-Monate-50825/1398232533/"
         },
         {
           "company": "Siemens",
@@ -963,16 +1068,35 @@
           "company": "Siemens",
           "is_new": true,
           "location": "",
-          "title": "Stage Développement outils : Configuration des données métro automatique h/f",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525463"
+          "title": "Strategic Student Program: Digital Enterprise Software Applications Internship (Summer 2027, GSCS)",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527491"
+        },
+        {
+          "company": "Siemens",
+          "is_new": true,
+          "location": "",
+          "title": "Strategic Student Program: Thermo-Mechanical Product Engineering Internship (Spring 2027, SIM STS)",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/521261"
         }
       ],
-      "unknown_location_total": 9
+      "unknown_location_total": 23
     },
     "board3.html": {
       "board": "Defence, Finance & Silicon Watch",
-      "foreign_count": 575,
+      "foreign_count": 570,
       "foreign_sample": [
+        {
+          "company": "Thales",
+          "location": "Singapore, Intern/Trainee (Fixed Term) (Trainee); R0345662; 15 - HSE, REAL ESTATE, SECURITY, PERSONAL ASSISTANCE, MEDICAL WELFARE; Thales DIS (Singapore) Pte. Ltd.",
+          "title": "IT Security Intern – Process Automation & Analytics",
+          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Singapore/IT-Security-Intern---Process-Automation---Analytics_R0345662"
+        },
+        {
+          "company": "Thales",
+          "location": "SINGAPORE, Intern/Trainee (Fixed Term) (Trainee); R0339956; 15 - HSE, REAL ESTATE, SECURITY, PERSONAL ASSISTANCE, MEDICAL WELFARE; Thales DIS (Singapore) Pte. Ltd.",
+          "title": "Talent Acquisition Intern (Jan 2027 intake)",
+          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/SINGAPORE/Talent-Acquisition-Intern--Jan-2027-intake-_R0339956"
+        },
         {
           "company": "Thales",
           "location": "Praha, Intern/Trainee (Fixed Term) (Trainee); R0340929; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales DIS Czech Republic s.r.o.",
@@ -984,12 +1108,6 @@
           "location": "Charleroi, Intern/Trainee (Fixed Term) (Trainee); R0348434; 02 - STRATEGY, MARKETING, SALES; Thales Alenia Space Belgium",
           "title": "STAGE MARKETING / DÉVELOPPEMENT DES ACTIVITES SERVICES (H/F)",
           "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Charleroi/Stagiaire-Marketing---Analyse-de-march_R0348434"
-        },
-        {
-          "company": "Thales",
-          "location": "Montreal, Intern/Trainee (Fixed Term) (Trainee); R0348058; 20 - SOFTWARE; Thales Canada Inc., Avionics",
-          "title": "Stagiaire hardware",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Montreal/Stagiaire-hardware_R0348058-1"
         },
         {
           "company": "Thales",
@@ -1008,12 +1126,6 @@
           "location": "Leuven, Intern/Trainee (Fixed Term) (Trainee); R0336637; 20 - SOFTWARE; Thales Alenia Space Belgium",
           "title": "STAGE AI-Driven Automation of Satellite Electronic Analyses - LEUVEN",
           "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Leuven/STAGE-AI-Driven-Automation-of-Satellite-Electronic-Analyses---LEUVEN_R0336637"
-        },
-        {
-          "company": "Thales",
-          "location": "SINGAPORE, Intern/Trainee (Fixed Term) (Trainee); R0339956; 15 - HSE, REAL ESTATE, SECURITY, PERSONAL ASSISTANCE, MEDICAL WELFARE; Thales DIS (Singapore) Pte. Ltd.",
-          "title": "Talent Acquisition Intern (Jan 2027 intake)",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/SINGAPORE/Talent-Acquisition-Intern--Jan-2027-intake-_R0339956"
         },
         {
           "company": "Thales",
@@ -1068,9 +1180,9 @@
         {
           "company": "Thales",
           "is_new": false,
-          "location": "Toulouse, Intern/Trainee (Fixed Term) (Trainee); R0345615; 02 - STRATEGY, MARKETING, SALES; Thales Alenia Space France Sas",
-          "title": "STAGE - Analyste Stratégie et Innovation -Space Business Catalyst - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Toulouse/STAGE---Analyste-Stratgie-et-Innovation--Space-Business-Catalyst---F-H_R0345615-1"
+          "location": "Chatellerault, Intern/Trainee (Fixed Term) (Trainee); R0342742; 07 - CUSTOMER SERVICE; Thales Avs France Sas",
+          "title": "STAGE - Technicien Méthodes logistiques - F/H",
+          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Chatellerault/STAGE---Technicien-Mthodes-logistiques---F-H_R0342742-1"
         },
         {
           "company": "Thales",
@@ -1348,13 +1460,6 @@
         {
           "company": "Thales",
           "is_new": false,
-          "location": "Vlizy-Villacoublay, Intern/Trainee (Fixed Term) (Trainee); R0335801; 02 - STRATEGY, MARKETING, SALES; Thales SIX GTS France S.A.S.",
-          "title": "Stage - Marketing produit et veille concurrentielle -  F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Vlizy-Villacoublay/Stage---Marketing-produit-et-veille-concurrentielle----F-H_R0335801-1"
-        },
-        {
-          "company": "Thales",
-          "is_new": false,
           "location": "Meudon, Intern/Trainee (Fixed Term) (Trainee); R0348446; 13 - LEGAL, CONTRACTS & COMPLIANCE; Thales",
           "title": "Stagiaire Droit Résolution des Litiges et Contentieux",
           "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Meudon/Stagiaire-Droit-Rsolution-des-Litiges-et-Contentieux_R0348446-1"
@@ -1484,10 +1589,17 @@
           "location": "Meudon, Intern/Trainee (Fixed Term) (Trainee); R0311399; 10 - INDUSTRY; Thales Global Services Sas",
           "title": "STAGE - Brasage et soudage de pièces complexes – H/F",
           "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Meudon/STAGE---Brasage-et-soudage-de-pices-complexes---H-F_R0311399-1"
+        },
+        {
+          "company": "Thales",
+          "is_new": false,
+          "location": "Vlizy-Villacoublay, Intern/Trainee (Fixed Term) (Trainee); R0347084; 16 - IS-IT; Thales Global Services Sas",
+          "title": "STAGE - Chargé de communication et de gestion de contenu interne – H/F",
+          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Vlizy-Villacoublay/STAGE---Charg-de-communication-et-de-gestion-de-contenu-interne---H-F_R0347084-1"
         }
       ],
-      "non_tech_total": 796,
-      "stamp": "2026-11-29",
+      "non_tech_total": 773,
+      "stamp": "2026-12-01",
       "unknown_location": [
         {
           "company": "Thales",
@@ -1547,24 +1659,45 @@
         },
         {
           "company": "Airbus",
+          "is_new": true,
+          "location": "Rochefort, JR10443791",
+          "title": "STAGE 2027 - Ingénieur qualité de la chaîne d'approvisionnement  (ALL GENDER)",
+          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Rochefort/STAGE-2027---Ingnieur-qualit-de-la-chane-d-approvisionnement---ALL-GENDER-_JR10443791"
+        },
+        {
+          "company": "Airbus",
+          "is_new": true,
+          "location": "Illescas, JR10459828",
+          "title": "#DISCOVER  2027-2028 Maintenance support to New Production Line  in Illescas Plant Internship",
+          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Illescas/XMLNAME--DISCOVER--2027-2028-Maintenance-support-to-New-Production-Line--in-Illescas-Plant-Internship_JR10459828"
+        },
+        {
+          "company": "Airbus",
+          "is_new": false,
+          "location": "Saint-Nazaire-Area, JR10446043",
+          "title": "STAGE 2027 - Gestion  de Projet IA & Performance Qualité Client (ALL GENDER)",
+          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Gestion--de-Projet-IA---Performance-Qualit-Client--H-F--ALL-GENDER-_JR10446043"
+        },
+        {
+          "company": "Airbus",
+          "is_new": false,
+          "location": "Saint-Nazaire-Area, JR10432177",
+          "title": "STAGE 2027 - Stage en gestion de projet IA  & Innovation Qualité  (H/F)",
+          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Assistant-Chef-de-Projet-IA---Innovation-Qualit----ALL-GENDER-_JR10432177"
+        },
+        {
+          "company": "Airbus",
+          "is_new": false,
+          "location": "Saint-Nazaire-Area, JR10440793",
+          "title": "STAGE 2027 - Stage en Amélioration Continue & Formation Terrain (Dojo A350(ALL GENDER)",
+          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Intgration---Digitalisation-Formation--ALL-GENDER-_JR10440793"
+        },
+        {
+          "company": "Airbus",
           "is_new": false,
           "location": "Saint-Nazaire-Area, JR10446715",
           "title": "STAGE 2027 - Ingénieur amélioration continue : optimisation des équipements d'atelier (ALL GENDER)",
           "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-amlioration-continue---optimisation-des-quipements-d-atelier--ALL-GENDER-_JR10446715"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10439525",
-          "title": "STAGE 2027 - Chargé de Projet Santé sécurité environnement (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Sant-Scurit-Environnement-en-production--ALL-GENDER-_JR10439525"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10446994",
-          "title": "STAGE 2027 - Animateur Qualité - Structure A350 (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Animateur-Qualit---Structure-A350--ALL-GENDER-_JR10446994"
         },
         {
           "company": "Airbus",
@@ -1604,27 +1737,6 @@
         {
           "company": "Airbus",
           "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10438192",
-          "title": "STAGE 2027 - Gestion de Projet IA & Innovation Qualité  - Structure A350 (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Gestion-de-Projet-IA---Innovation-Qualit----Structure-A350--H-F-_JR10438192"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10440793",
-          "title": "STAGE 2027 - Stage en digitalisation et creation de contenus pédagogiques - A350 (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Intgration---Digitalisation-Formation--ALL-GENDER-_JR10440793"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10446043",
-          "title": "STAGE 2027 - Gestion  de Projet IA & Performance Qualité Client (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Gestion--de-Projet-IA---Performance-Qualit-Client--H-F--ALL-GENDER-_JR10446043"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
           "location": "Maulte-Area, JR10436405",
           "title": "STAGE 2027 - Gestionnaire de projets RH (ALL GENDER)",
           "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Maulte-Area/STAGE-2027---Gestionnaire-de-projets-RH--ALL-GENDER-_JR10436405"
@@ -1642,13 +1754,6 @@
           "location": "Rochefort, JR10443686",
           "title": "STAGE 2027 - Ingénieur Hygiène, Sécurité et Environnement (ALL GENDER)",
           "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Rochefort/STAGE-2027---Ingnieur-Hygine--Scurit-et-Environnement--ALL-GENDER-_JR10443686"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10432177",
-          "title": "STAGE 2027 - Stage en gestion de projet IA  & Innovation Qualité  (H/F)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Assistant-Chef-de-Projet-IA---Innovation-Qualit----ALL-GENDER-_JR10432177"
         },
         {
           "company": "Airbus",
@@ -1908,10 +2013,17 @@
           "location": "Saint-Nazaire-Area, JR10442868",
           "title": "STAGE 2027 - Support Ressources Humaines (ALL GENDER)",
           "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Support-Ressources-Humaines--ALL-GENDER-_JR10442868"
+        },
+        {
+          "company": "Airbus",
+          "is_new": false,
+          "location": "Saint-Nazaire-Area, JR10447093",
+          "title": "STAGE 2027 - IA & Transformation Digital Supply Chain  (ALL GENDER)",
+          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---IA---Transformation-Digital-Supply-Chain---ALL-GENDER-_JR10447093"
         }
       ],
-      "unknown_location_total": 115
+      "unknown_location_total": 112
     }
   },
-  "generated": "2026-11-29T23:00:49.111265+01:00"
+  "generated": "2026-12-01T06:22:30.473221+01:00"
 }
