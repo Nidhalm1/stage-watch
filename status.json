@@ -1,32 +1,23 @@
 {
   "boards": {
     "board.html": {
-      "also_new": [
-        {
-          "company": "Scaleway",
-          "kind": "other",
-          "title": "Scaleway x Mines Paris (MSIT)"
-        },
-        {
-          "company": "Red Hat",
-          "kind": "unsure",
-          "title": "Cloud Services Intern"
-        }
-      ],
-      "also_new_total": 2,
+      "also_new": [],
+      "also_new_total": 0,
       "board": "Stage Watch",
       "closed_today": [],
       "closed_today_total": 0,
-      "closed_total": 2,
+      "closed_total": 1,
       "companies": 33,
-      "failed": 3,
+      "failed": 5,
       "failed_names": [
         "Doctolib",
+        "Criteo",
+        "Red Hat",
         "SAP",
         "Microsoft"
       ],
-      "filtered": 28,
-      "generated": "2026-12-01T06:20:40.240879+01:00",
+      "filtered": 25,
+      "generated": "2026-12-02T13:47:59.822714+01:00",
       "incomplete": [
         "Sifflet (empty)",
         "Confluent (empty)",
@@ -34,127 +25,103 @@
         "Oracle (truncated)",
         "Amazon / AWS (truncated)"
       ],
-      "live": 10,
+      "live": 7,
       "new": 0,
       "new_roles": [],
       "new_roles_total": 0,
       "recent_roles": [],
       "recent_roles_total": 0,
-      "scanned": 8695,
-      "stamp": "2026-12-01",
-      "unsure": 14
+      "scanned": 8506,
+      "stamp": "2026-12-02",
+      "unsure": 9
     },
     "board2.html": {
       "also_new": [
         {
-          "company": "OVHcloud",
+          "company": "Alten",
           "kind": "other",
-          "title": "Stage - Bid Manager H/F/N"
+          "title": "STAGE - Chargé de recrutement (H/F)"
         },
         {
-          "company": "OVHcloud",
+          "company": "Alten",
           "kind": "other",
-          "title": "Stage - Contract Manager H/F/N"
-        },
-        {
-          "company": "OVHcloud",
-          "kind": "unsure",
-          "title": "STAGE ( 4-6 mois)Développeur Logiciel H/F/N"
-        },
-        {
-          "company": "OVHcloud",
-          "kind": "unsure",
-          "title": "STAGE (4-6 mois) Ingénieur Logiciel"
-        },
-        {
-          "company": "OVHcloud",
-          "kind": "unsure",
-          "title": "STAGE ( 4-6mois) Ingénieur Logiciel H/F/N"
-        },
-        {
-          "company": "OVHcloud",
-          "kind": "unsure",
-          "title": "Stage - Développeur FullStack & IA appliquée au test F/H/N"
-        },
-        {
-          "company": "OVHcloud",
-          "kind": "unsure",
-          "title": "STAGE fin d'études - Ingénieur R&D refroidissement liquide/diphasique H/F/N"
-        },
-        {
-          "company": "OVHcloud",
-          "kind": "unsure",
-          "title": "STAGE (4-6 mois) Ingénieur Logiciel"
-        },
-        {
-          "company": "Siemens",
-          "kind": "other",
-          "title": "Stage Contrôle de gestion f/h"
-        },
-        {
-          "company": "Siemens",
-          "kind": "other",
-          "title": "Stagiaire optimisation des flux de commandes f/h"
-        },
-        {
-          "company": "Siemens",
-          "kind": "unsure",
-          "title": "Strategic Student Program: Digital Enterprise Software Applications Internship (Summer 2027, GSCS)"
-        },
-        {
-          "company": "Siemens",
-          "kind": "unsure",
-          "title": "Strategic Student Program: Thermo-Mechanical Product Engineering Internship (Spring 2027, SIM STS)"
+          "title": "Stage - Ingénierie Documentaire (H/F)"
         }
       ],
-      "also_new_total": 12,
+      "also_new_total": 2,
       "board": "French Tech Watch",
       "closed_today": [
         {
-          "company": "Sopra Steria",
-          "title": "Stage - Analyste Threat Intelligence - Sciences Politiques - Cybersécurité - Toulouse",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163550788"
+          "company": "Pennylane",
+          "title": "Machine Learning & AI Internship",
+          "url": "https://jobs.ashbyhq.com/pennylane/250ffce4-8a0d-4c3c-b2d9-165397f89b31"
         },
         {
-          "company": "Sopra Steria",
-          "title": "Stage - Ingénieur(e) études et développement IA Native – Services Publics",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163463564"
-        },
-        {
-          "company": "Sopra Steria",
-          "title": "Stage - Business Analyst - Services Financiers - Paris",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000159882518"
+          "company": "Deezer",
+          "title": "ML Engineer Internship - Music Search&Recommendation",
+          "url": "https://deezer.teamtailor.com/jobs/8790689-ml-engineer-internship-music-search-recommendation"
         },
         {
           "company": "Sopra Steria",
           "title": "Stage - Data & Staffing Operations / Resource Management - Cybersécurité - Toulouse",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000158277578"
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164245129"
+        },
+        {
+          "company": "Sopra Steria",
+          "title": "Stage - Développement de Solutions IA - Centre de Modernisation du SI - Nantes",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163880188"
+        },
+        {
+          "company": "Sopra Steria",
+          "title": "Stage - IA et management opérationnel en ingénierie - Industrie - Le Plessis Robinson",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163696279"
+        },
+        {
+          "company": "Sopra Steria",
+          "title": "Stage - Ingénieur(e) Cybersécurité - Architecture et IA - Protect by Design - Toulouse",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163401488"
+        },
+        {
+          "company": "Sopra Steria",
+          "title": "Stage : Consultant/e Cybersécurité GRC - Défense & Sécurité - Le Plessis Robinson",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000159352249"
+        },
+        {
+          "company": "Sopra Steria",
+          "title": "Stage - Développement d’un outil de gestion de programmation bord satellites - Spatial - Toulouse",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000155180309"
+        },
+        {
+          "company": "Sopra Steria",
+          "title": "Stage – Développement d’un assistant IA générative pour le Knowledge Management - Colomiers",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000152428763"
         },
         {
           "company": "Alten",
-          "title": "Stage de fin d'études - Développement / IVL H/F",
-          "url": "https://jobs.smartrecruiters.com/alten/744000162013064"
+          "title": "Stage fin d'étude - Ingénieur mécanique nucléaire H/F ",
+          "url": "https://jobs.smartrecruiters.com/alten/744000164272990"
         },
         {
           "company": "Alten",
-          "title": "Stage Innovation : Ingénieur Systèmes Embarqués / Sûreté de Fonctionnement",
-          "url": "https://jobs.smartrecruiters.com/alten/744000151644157"
+          "title": "Stage Innovation : Ingénieur Chef de Projet / PMO",
+          "url": "https://jobs.smartrecruiters.com/alten/744000154604740"
         },
         {
           "company": "Alten",
-          "title": "Stage Innovation : Ingénieur Intelligence Artificielle",
-          "url": "https://jobs.smartrecruiters.com/alten/744000151638748"
+          "title": "Stage Innovation : Ingénieur Supply Chain",
+          "url": "https://jobs.smartrecruiters.com/alten/744000151641153"
         }
       ],
-      "closed_today_total": 7,
-      "closed_total": 94,
+      "closed_today_total": 15,
+      "closed_total": 102,
       "companies": 29,
-      "failed": 1,
+      "failed": 2,
       "failed_names": [
-        "Aircall"
+        "Aircall",
+        "Murex"
       ],
-      "filtered": 87,
-      "generated": "2026-12-01T06:21:32.172403+01:00",
+      "filtered": 85,
+      "generated": "2026-12-02T13:48:47.141286+01:00",
       "incomplete": [
         "Qonto (empty)",
         "Dailymotion (empty)",
@@ -163,98 +130,126 @@
         "Ericsson (empty)",
         "Siemens (truncated)"
       ],
-      "live": 237,
-      "new": 18,
+      "live": 230,
+      "new": 16,
       "new_roles": [
         {
           "company": "Sopra Steria",
-          "first_seen": "2026-12-01",
-          "location": "Colomiers, fr",
-          "title": "Stage - Chef/fe de projet - Cybersécurité - Toulouse",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164384748"
+          "first_seen": "2026-12-02",
+          "location": "Le Plessis-Robinson, fr",
+          "title": "Stage IA/DevOps Étude et mise en place d’un environnement d’intégration - Défense & Sécurité - Le Plessis-Robinson/Rungis",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164768569"
         },
         {
           "company": "Sopra Steria",
-          "first_seen": "2026-12-01",
-          "location": "Aix-en-Provence, fr",
-          "title": "Stage - Ingénieur(e) Cybersécurité Industrielle - Aix-en-Provence",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164261808"
-        },
-        {
-          "company": "Sopra Steria",
-          "first_seen": "2026-12-01",
+          "first_seen": "2026-12-02",
           "location": "Colomiers, fr",
           "title": "Stage - Data & Staffing Operations / Resource Management - Cybersécurité - Toulouse",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164245129"
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164634153"
+        },
+        {
+          "company": "Sopra Steria",
+          "first_seen": "2026-12-02",
+          "location": "Courbevoie, fr",
+          "title": "Stage - Consultant(e) - Prevent_Audit - Cybersécurité - Île de France",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164491498"
+        },
+        {
+          "company": "Sopra Steria",
+          "first_seen": "2026-12-02",
+          "location": "Aix-en-Provence, fr",
+          "title": "Stagiaire Intégration de l’IA à des fins d’analyse de performance - Transport - Aix-en-Provence",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164485879"
         },
         {
           "company": "Alten",
-          "first_seen": "2026-12-01",
-          "location": "Marseille, fr",
-          "title": "Stage fin d'étude - Ingénieur mécanique nucléaire H/F ",
-          "url": "https://jobs.smartrecruiters.com/alten/744000164272990"
-        },
-        {
-          "company": "Alten",
-          "first_seen": "2026-12-01",
+          "first_seen": "2026-12-02",
           "location": "Grenoble, fr",
-          "title": "Stage Développeur - Outils Projets (H/F)",
-          "url": "https://jobs.smartrecruiters.com/alten/744000164244885"
+          "title": "Stage Devops - Smart Grids & Ordonnancement (H/F)",
+          "url": "https://jobs.smartrecruiters.com/alten/744000164574060"
         },
         {
           "company": "Alten",
-          "first_seen": "2026-12-01",
-          "location": "Rennes, fr",
-          "title": "Stage Innovation : Ingénieur Génie logiciel Frontend / Blockchain",
-          "url": "https://jobs.smartrecruiters.com/alten/744000164245268"
+          "first_seen": "2026-12-02",
+          "location": "Sèvres, fr",
+          "title": "Stage Innovation : Ingénieur Supply Chain",
+          "url": "https://jobs.smartrecruiters.com/alten/744000164528598"
         },
         {
           "company": "Alten",
-          "first_seen": "2026-12-01",
-          "location": "Grenoble, fr",
-          "title": "Stage Ingénieur Qualité (H/F)",
-          "url": "https://jobs.smartrecruiters.com/alten/744000164243860"
-        },
-        {
-          "company": "Alten",
-          "first_seen": "2026-12-01",
-          "location": "Grenoble, fr",
-          "title": "Stage Ingénieur méthode / PMO (H/F)",
-          "url": "https://jobs.smartrecruiters.com/alten/744000164243146"
-        },
-        {
-          "company": "Alten",
-          "first_seen": "2026-12-01",
+          "first_seen": "2026-12-02",
           "location": "Toulouse, fr",
-          "title": "Stage Innovation : Ingénieur Simulation / Optimisation",
-          "url": "https://jobs.smartrecruiters.com/alten/744000164242869"
+          "title": "Stage de fin d’études H/F – Ingénieur Costing Aéronautique",
+          "url": "https://jobs.smartrecruiters.com/alten/744000164518366"
         },
         {
-          "company": "OVHcloud",
-          "first_seen": "2026-12-01",
-          "location": "BORDEAUX",
-          "title": "Stage - Software Engineer H/F/N",
-          "url": "https://careers.ovhcloud.com/job/BORDEAUX-Stage-Software-Engineer-HFN-33000/1449489233/"
+          "company": "Alten",
+          "first_seen": "2026-12-02",
+          "location": "Toulouse, fr",
+          "title": "Stage Innovation : Ingénieur Computer Vision / Deep Learning",
+          "url": "https://jobs.smartrecruiters.com/alten/744000164518248"
         },
         {
-          "company": "OVHcloud",
-          "first_seen": "2026-12-01",
-          "location": "BORDEAUX",
-          "title": "Stage - Site Reliability Engineer (F/H/N)",
-          "url": "https://careers.ovhcloud.com/job/BORDEAUX-Stage-Site-Reliability-Engineer-%28FHN%29-33000/1457792433/"
+          "company": "Ubisoft",
+          "first_seen": "2026-12-02",
+          "location": "Lyon, fr",
+          "title": "Web & Online Programmer Assistant (F/H/NB) – Stage 6 mois – The Crew Motorfest ",
+          "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000164616579"
         },
         {
-          "company": "OVHcloud",
-          "first_seen": "2026-12-01",
-          "location": "BORDEAUX",
-          "title": "Stage - Software Engineer H/F/N",
-          "url": "https://careers.ovhcloud.com/job/BORDEAUX-Stage-Software-Engineer-HFN-33000/1449563833/"
+          "company": "Siemens",
+          "first_seen": "2026-12-02",
+          "location": "Chatillon, Île-de-France, France",
+          "title": "Stage Ingénieur Développement - Solutions IA F/H",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525630"
+        },
+        {
+          "company": "Siemens",
+          "first_seen": "2026-12-02",
+          "location": "Villeurbanne, Auvergne-Rhône-Alpes, France",
+          "title": "Stage - AI-Assisted Testing Strategy & Tooling for Physics Simulation Software f/m - Strategic Student Program",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525622"
+        },
+        {
+          "company": "Siemens",
+          "first_seen": "2026-12-02",
+          "location": "Chatillon, Île-de-France, France",
+          "title": "Stage - Ingénieur DevOps / CI-CD (F/H)",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528724"
         }
       ],
-      "new_roles_total": 18,
+      "new_roles_total": 16,
       "recent_roles": [
         {
           "company": "Sopra Steria",
+          "first_seen": "2026-12-02",
+          "location": "Le Plessis-Robinson, fr",
+          "title": "Stage IA/DevOps Étude et mise en place d’un environnement d’intégration - Défense & Sécurité - Le Plessis-Robinson/Rungis",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164768569"
+        },
+        {
+          "company": "Sopra Steria",
+          "first_seen": "2026-12-02",
+          "location": "Colomiers, fr",
+          "title": "Stage - Data & Staffing Operations / Resource Management - Cybersécurité - Toulouse",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164634153"
+        },
+        {
+          "company": "Sopra Steria",
+          "first_seen": "2026-12-02",
+          "location": "Courbevoie, fr",
+          "title": "Stage - Consultant(e) - Prevent_Audit - Cybersécurité - Île de France",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164491498"
+        },
+        {
+          "company": "Sopra Steria",
+          "first_seen": "2026-12-02",
+          "location": "Aix-en-Provence, fr",
+          "title": "Stagiaire Intégration de l’IA à des fins d’analyse de performance - Transport - Aix-en-Provence",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164485879"
+        },
+        {
+          "company": "Sopra Steria",
           "first_seen": "2026-12-01",
           "location": "Colomiers, fr",
           "title": "Stage - Chef/fe de projet - Cybersécurité - Toulouse",
@@ -268,18 +263,32 @@
           "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164261808"
         },
         {
-          "company": "Sopra Steria",
-          "first_seen": "2026-12-01",
-          "location": "Colomiers, fr",
-          "title": "Stage - Data & Staffing Operations / Resource Management - Cybersécurité - Toulouse",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164245129"
+          "company": "Alten",
+          "first_seen": "2026-12-02",
+          "location": "Grenoble, fr",
+          "title": "Stage Devops - Smart Grids & Ordonnancement (H/F)",
+          "url": "https://jobs.smartrecruiters.com/alten/744000164574060"
         },
         {
           "company": "Alten",
-          "first_seen": "2026-12-01",
-          "location": "Marseille, fr",
-          "title": "Stage fin d'étude - Ingénieur mécanique nucléaire H/F ",
-          "url": "https://jobs.smartrecruiters.com/alten/744000164272990"
+          "first_seen": "2026-12-02",
+          "location": "Sèvres, fr",
+          "title": "Stage Innovation : Ingénieur Supply Chain",
+          "url": "https://jobs.smartrecruiters.com/alten/744000164528598"
+        },
+        {
+          "company": "Alten",
+          "first_seen": "2026-12-02",
+          "location": "Toulouse, fr",
+          "title": "Stage de fin d’études H/F – Ingénieur Costing Aéronautique",
+          "url": "https://jobs.smartrecruiters.com/alten/744000164518366"
+        },
+        {
+          "company": "Alten",
+          "first_seen": "2026-12-02",
+          "location": "Toulouse, fr",
+          "title": "Stage Innovation : Ingénieur Computer Vision / Deep Learning",
+          "url": "https://jobs.smartrecruiters.com/alten/744000164518248"
         },
         {
           "company": "Alten",
@@ -294,345 +303,342 @@
           "location": "Rennes, fr",
           "title": "Stage Innovation : Ingénieur Génie logiciel Frontend / Blockchain",
           "url": "https://jobs.smartrecruiters.com/alten/744000164245268"
-        },
-        {
-          "company": "Alten",
-          "first_seen": "2026-12-01",
-          "location": "Grenoble, fr",
-          "title": "Stage Ingénieur Qualité (H/F)",
-          "url": "https://jobs.smartrecruiters.com/alten/744000164243860"
-        },
-        {
-          "company": "Alten",
-          "first_seen": "2026-12-01",
-          "location": "Grenoble, fr",
-          "title": "Stage Ingénieur méthode / PMO (H/F)",
-          "url": "https://jobs.smartrecruiters.com/alten/744000164243146"
-        },
-        {
-          "company": "Alten",
-          "first_seen": "2026-12-01",
-          "location": "Toulouse, fr",
-          "title": "Stage Innovation : Ingénieur Simulation / Optimisation",
-          "url": "https://jobs.smartrecruiters.com/alten/744000164242869"
-        },
-        {
-          "company": "OVHcloud",
-          "first_seen": "2026-12-01",
-          "location": "BORDEAUX",
-          "title": "Stage - Software Engineer H/F/N",
-          "url": "https://careers.ovhcloud.com/job/BORDEAUX-Stage-Software-Engineer-HFN-33000/1449489233/"
-        },
-        {
-          "company": "OVHcloud",
-          "first_seen": "2026-12-01",
-          "location": "BORDEAUX",
-          "title": "Stage - Site Reliability Engineer (F/H/N)",
-          "url": "https://careers.ovhcloud.com/job/BORDEAUX-Stage-Site-Reliability-Engineer-%28FHN%29-33000/1457792433/"
-        },
-        {
-          "company": "OVHcloud",
-          "first_seen": "2026-12-01",
-          "location": "BORDEAUX",
-          "title": "Stage - Software Engineer H/F/N",
-          "url": "https://careers.ovhcloud.com/job/BORDEAUX-Stage-Software-Engineer-HFN-33000/1449563833/"
         }
       ],
-      "recent_roles_total": 19,
-      "scanned": 4854,
-      "stamp": "2026-12-01",
-      "unsure": 23
+      "recent_roles_total": 27,
+      "scanned": 4866,
+      "stamp": "2026-12-02",
+      "unsure": 14
     },
     "board3.html": {
       "also_new": [
         {
-          "company": "Airbus",
+          "company": "Dassault Systemes",
           "kind": "other",
-          "title": "SNR 2027 - Stage technicien de maintenance (ALL GENDER)"
+          "title": "STAGE - Modernisation Solution Authentification (F/H)"
         },
         {
-          "company": "Airbus",
+          "company": "Dassault Systemes",
           "kind": "other",
-          "title": "Stage 2027- Gestion de la gouvernance de la donnée Supply Chain ( h/f)"
-        },
-        {
-          "company": "Airbus",
-          "kind": "other",
-          "title": "STAGE 2027 Industrialisation assemblage mécanique (f/h)"
-        },
-        {
-          "company": "Airbus",
-          "kind": "other",
-          "title": "Stage 2027: amélioration de procédés d’installation sur la FAL A350 (h/f)"
-        },
-        {
-          "company": "Airbus",
-          "kind": "unsure",
-          "title": "STAGE 2027 - Ingénieur qualité de la chaîne d'approvisionnement  (ALL GENDER)"
+          "title": "STAGE – Chargé de projet Export Compliance - 2027 (F/H)"
         },
         {
           "company": "Societe Generale",
           "kind": "other",
-          "title": "STAGE Conseiller Clientèle"
+          "title": "STAGE - CONSEILLER CLIENTELE ESSENTIEL"
         },
         {
           "company": "Societe Generale",
           "kind": "other",
-          "title": "Analyste quantitatif risques de marché - périmètre fixed income"
+          "title": "STAGE - CONSEILLER CLIENTELE ESSENTIEL"
         },
         {
           "company": "Societe Generale",
           "kind": "other",
-          "title": "Stage Conseiller clientèle particulier"
+          "title": "Stage conseiller clientèle particulier"
         },
         {
           "company": "Societe Generale",
           "kind": "other",
-          "title": "Stage - Conseiller Accueil"
+          "title": "STAGE ASSISTANT BANQUIER PATRIMONIAL"
         },
         {
           "company": "Societe Generale",
           "kind": "other",
-          "title": "STAGE BANQUIER PRIVEE"
+          "title": "STAGE - CONSEILLER CLIENTELE ESSENTIEL"
         },
         {
           "company": "Societe Generale",
           "kind": "other",
-          "title": "Stage - Conseiller Accueil"
+          "title": "STAGE - CONSEILLER CLIENTELE ESSENTIEL"
         },
         {
           "company": "Societe Generale",
           "kind": "other",
-          "title": "Stage Conseiller Clientèle Particuliers"
+          "title": "STAGE - CONSEILLER CLIENTELE ESSENTIEL"
+        },
+        {
+          "company": "Societe Generale",
+          "kind": "other",
+          "title": "STAGE - CONSEILLER CLIENTELE ESSENTIEL"
+        },
+        {
+          "company": "Societe Generale",
+          "kind": "other",
+          "title": "STAGE - CONSEILLER CLIENTELE ESSENTIEL"
+        },
+        {
+          "company": "Societe Generale",
+          "kind": "other",
+          "title": "Stage Assistant Conseiller Marché des professionnels"
         }
       ],
-      "also_new_total": 18,
+      "also_new_total": 32,
       "board": "Defence, Finance & Silicon Watch",
       "closed_today": [
         {
-          "company": "Thales",
-          "title": "Stage Ingénieur - Procédés Spéciaux",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Gmenos/Stage-Ingnieur---Procds-Spciaux_R0348630"
+          "company": "Dassault Systemes",
+          "title": "STAGE - Ingenieur en Design & simulation - Industrie des biens de consommation (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-ingenieur-en-design-simulation-industrie-des-biens-de-consommation-f-h-550203"
         },
         {
-          "company": "Thales",
-          "title": "Stage : Chargé de Système de Management F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Gennevilliers/Stage---Charg-de-Systme-de-Management-F-H_R0341624-1"
+          "company": "Dassault Systemes",
+          "title": "STAGE - Ingénieur.e Recherche en Mathématiques appliquées (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-ingenieur-e-recherche-en-mathematiques-appliquees-f-h-549339"
         },
         {
-          "company": "Thales",
-          "title": "STAGE - Ingénieur IA & Cybersécurité – Plateforme de Threat Intelligence de Nouvelle Génération - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Palaiseau/STAGE---Ingnieur-IA---Cyberscurit---Plateforme-de-Threat-Intelligence-de-Nouvelle-Gnration---F-H_R0347236-1"
+          "company": "Dassault Systemes",
+          "title": "STAGE - Gestion d'environnements d'intégration de Drops fonctionnels avec de IA agentique (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-gestion-d-environnements-d-integration-de-drops-fonctionnels-avec-de-ia-agentique-f-h-549520"
         },
         {
-          "company": "Thales",
-          "title": "STAGE - Ingénieur développement logiciel d'aide aux opérations, investigation et analyse - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Toulouse/STAGE---Ingnieur-dveloppement-logiciel---investigation-d-anomalies-et-analyse-de-logs---F-H_R0343279-1"
+          "company": "Dassault Systemes",
+          "title": "STAGE - Ingénieur.e Recherche Deep Learning - Methodes IA pour des Virtual Cells en oncologie (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-ingenieur-e-recherche-deep-learning-methodes-ia-pour-des-virtual-cells-en-oncologie-f-h-549382"
         },
         {
-          "company": "Thales",
-          "title": "STAGE - Ingénieur développement Python pour visualisation de données de vols FMS F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Toulouse/STAGE---Ingnieur-dveloppement-Python-pour-visualisation-de-donnes-de-vols-FMS-F-H_R0341056-2"
+          "company": "Dassault Systemes",
+          "title": "STAGE - Ingenieur Logiciel - Migration Architecture Services (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-ingenieur-logiciel-migration-architecture-services-f-h-549398"
         },
         {
-          "company": "Thales",
-          "title": "STAGE - Ingénieur en Intelligence Artificielle — F/ H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Toulouse/STAGE---Ingnieur-en-Intelligence-Artificielle---F--H_R0344591-2"
+          "company": "Societe Generale",
+          "title": "Développeur logiciel data analytics",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/developpeur-logiciel-data-analytics-26000MTP-fr"
         },
         {
-          "company": "Thales",
-          "title": "STAGE – Ingénieur DevOps Réseaux d’infrastructure - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Gennevilliers/STAGE---Ingnieur-DevOps-Rseaux-d-infrastructure---F-H_R0344762-1"
+          "company": "Societe Generale",
+          "title": "Assistant Ingénieur Produits Structurés",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/assistant-ingenieur-produits-structures-403-fr"
         },
         {
-          "company": "Thales",
-          "title": "Votre profil  Stage – Intelligence Artificielle & Analyse de données – (H/F)",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Cannes/Votre-profil--Stage---Intelligence-Artificielle---Analyse-de-donnes----H-F-_R0343178-1"
+          "company": "Societe Generale",
+          "title": "Chargé de Transformation & Intelligence Artificielle",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/charge-de-transformation-intelligence-artificielle-9-fr"
         },
         {
-          "company": "Thales",
-          "title": "STAGE -  Ingénieur conception électronique de puissance – Evaluation GaN– F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Toulouse/STAGE----Ingnieur-conception-lectronique-de-puissance---Evaluation-GaN--F-H_R0344598-1"
+          "company": "Credit Agricole",
+          "title": "Stage Data Scientist – Score d'appétence commerciale et outils d'assistant à la vente H/F",
+          "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-data-scientist-score-d-appetence-commerciale-et-outils-d-assistant-a-la-vente-h-f_montrouge"
         },
         {
-          "company": "Thales",
-          "title": "STAGE - Ingénieur Simulation avion/moteur/image - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Elancourt/STAGE---Ingnieur-Simulation-avion-moteur-image---F-H_R0344387-1"
+          "company": "Credit Agricole",
+          "title": "Stage - Ingénierie quantitative - produit structurés cross assets H/F",
+          "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-ingenierie-quantitative-produit-structures-cross-assets-h-f_paris_CA_M2xQR3z"
         },
         {
-          "company": "Thales",
-          "title": "STAGE - Ingénieur études: modélisation du routage d’une flotte de drones maritimes - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Brest/STAGE---Ingnieur-tudes--modlisation-du-routage-d-une-flotte-de-drones-maritimes---F-H_R0343462-1"
+          "company": "Credit Agricole",
+          "title": "Stage - Validation de modèles ALM H/F",
+          "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-validation-de-modeles-alm-h-f_montrouge_CA_Woq3XRG"
         },
         {
-          "company": "Thales",
-          "title": "Stage – Ingénieur Intelligence artificielle Safety et contrôle des Défaillances  spatiales – (H/F)",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Cannes/Stage---Ingnieur-Intelligence-artificielle-Safety-et-contrle-des-Dfaillances--spatiales----H-F-_R0343130-1"
+          "company": "Qualcomm",
+          "title": "FY27 Intern - Design For Test for a Secure Asynchronous IP - 6 months, Montbonnot",
+          "url": "https://careers.qualcomm.com/careers/job/446722029831"
         }
       ],
-      "closed_today_total": 41,
-      "closed_total": 313,
+      "closed_today_total": 13,
+      "closed_total": 296,
       "companies": 25,
-      "failed": 1,
+      "failed": 6,
       "failed_names": [
-        "BNP Paribas"
+        "Thales",
+        "Airbus",
+        "BNP Paribas",
+        "Intel",
+        "NVIDIA",
+        "Broadcom"
       ],
-      "filtered": 773,
-      "generated": "2026-12-01T06:22:30.473221+01:00",
+      "filtered": 529,
+      "generated": "2026-12-02T13:49:55.718960+01:00",
       "incomplete": [
         "Dassault Aviation (truncated)",
         "MBDA (truncated)",
         "J.P. Morgan (truncated)",
-        "NVIDIA (truncated)",
         "AMD (truncated)",
         "Dell (truncated)",
         "HPE (truncated)"
       ],
-      "live": 1079,
-      "new": 9,
+      "live": 384,
+      "new": 15,
       "new_roles": [
         {
-          "company": "Thales",
-          "first_seen": "2026-12-01",
-          "location": "Toulouse, Intern/Trainee (Fixed Term) (Trainee); R0344777; 19 - HARDWARE; Thales Alenia Space France Sas",
-          "title": "STAGE - Evaluation des technologies IA pour la vérification ASIC/FPGA",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Toulouse/STAGE---Evaluation-des-technologies-IA-pour-la-vrification-ASIC-FPGA_R0344777-1"
+          "company": "Dassault Systemes",
+          "first_seen": "2026-12-02",
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Ingénieur prototypage Mécanique - Mécatronique et gestion d'un FABLAB (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-ingenieur-prototypage-mecanique-mecatronique-et-gestion-d-un-fablab-f-h-551024"
         },
         {
-          "company": "Thales",
-          "first_seen": "2026-12-01",
-          "location": "Cristal, Intern/Trainee (Fixed Term) (Trainee); R0345525; 20 - SOFTWARE; Thales SIX GTS France S.A.S.",
-          "title": "STAGE -  IA et algorithme de gestion des ressources satellite - F / H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Cristal/STAGE----IA-et-algorithme-de-gestion-des-ressources-satellite---F---H_R0345525-1"
+          "company": "Dassault Systemes",
+          "first_seen": "2026-12-02",
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Projets Santé, Sécurité et Sûreté (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-projets-sante-securite-et-surete-f-h-551054"
         },
         {
-          "company": "Airbus",
-          "first_seen": "2026-12-01",
-          "location": "Marseille-Area, JR10444501",
-          "title": "STAGE 2027 - Cybersécurité Industrielle des Moyens de Production (f/h)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Marseille-Area/STAGE-2027---Cyberscurit-Industrielle-des-Moyens-de-Production--f-h-_JR10444501"
+          "company": "Credit Agricole",
+          "first_seen": "2026-12-02",
+          "location": "Paris, France",
+          "title": "STAGE - CHEF DE PROJET (Métiers et IA) H/F",
+          "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-chef-de-projet-metiers-et-ia-h-f_paris"
         },
         {
-          "company": "Airbus",
-          "first_seen": "2026-12-01",
-          "location": "Toulouse-Area, JR10445076",
-          "title": "STAGE 2027 - Ingénieur(e) FPGA & IA Embarquée – Spatial (H/F)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Toulouse-Area/STAGE-2027---Implmentation-d-un-rseau-de-neurone-sur-cible-FPGA_JR10445076"
+          "company": "Credit Agricole",
+          "first_seen": "2026-12-02",
+          "location": "Paris, France",
+          "title": "Stage - Assistant Chef de projet Formation IA & Digital Learning H/F",
+          "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-assistant-chef-de-projet-formation-ia-digital-learning-h-f_paris"
         },
         {
-          "company": "Airbus",
-          "first_seen": "2026-12-01",
-          "location": "Toulouse-Area, JR10445827",
-          "title": "STAGE 2027 - Stage en Analyse de Données et Digitalisation (h/f)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Toulouse-Area/STAGE-2027---Stage-en-Analyse-de-Donnes-et-Digitalisation--h-f-_JR10445827"
+          "company": "Credit Agricole",
+          "first_seen": "2026-12-02",
+          "location": "Montrouge, France",
+          "title": "Stage au sein de l'équipe de modélisation ALM de Crédit Agricole S.A. H/F juin 2027",
+          "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-au-sein-de-l-equipe-de-modelisation-alm-de-credit-agricole-s-a-h-f_montrouge"
         },
         {
-          "company": "Airbus",
-          "first_seen": "2026-12-01",
-          "location": "Toulouse-Area, JR10444251",
-          "title": "Stage 2027 - Ingénieur Méthodes & Digitalisation – Intégration Propulsion FAL (h/f)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Toulouse-Area/Stage-2027---Ingnieur-Mthodes---Digitalisation---Intgration-Propulsion-FAL--h-f-_JR10444251"
+          "company": "Credit Agricole",
+          "first_seen": "2026-12-02",
+          "location": "Paris, France",
+          "title": "Stage Data Science H/F",
+          "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-data-science-h-f_paris"
         },
         {
-          "company": "Dassault Aviation",
-          "first_seen": "2026-12-01",
-          "location": "Mérignac",
-          "title": "Stage: Méthodologie et développement de la filière essais mastics d'étanchéité aéronautiques",
-          "url": "https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-stage-methodologie-et-developpement-de-la-filiere-essais-mastics-d-etancheite-aeronautiques_16092.aspx"
+          "company": "Credit Agricole",
+          "first_seen": "2026-12-02",
+          "location": "Paris, France",
+          "title": "STAGE - Chargé de validations des modèles H/F",
+          "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-charge-de-validations-des-modeles-h-f_paris"
         },
         {
-          "company": "Dassault Aviation",
-          "first_seen": "2026-12-01",
-          "location": "Mérignac",
-          "title": "Création d'une base de formation technique et pratique aux Essais Systèmes sur avions civils F/H",
-          "url": "https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-creation-d-une-base-de-formation-technique-et-pratique-aux-essais-systemes-sur-avions-civils-f-h_16091.aspx"
+          "company": "Credit Agricole",
+          "first_seen": "2026-12-02",
+          "location": "Paris, France",
+          "title": "STAGE – Assistant Ingénieur d'études statistiques et actuarielles H/F",
+          "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-assistant-ingenieur-d-etudes-statistiques-et-actuarielles-h-f_paris_CA_Yopmer1"
         },
         {
-          "company": "MBDA",
-          "first_seen": "2026-12-01",
-          "location": "Le Plessis Robinson (92)",
-          "title": "Stage Électronique : Modélisation et conception de filtres radiofréquences F/H",
-          "url": "https://mbda.gestmax.fr/20615/1/stage-electronique-modelisation-et-conception-de-filtres-radiofrequences-f-h?backlink=search"
+          "company": "Credit Agricole",
+          "first_seen": "2026-12-02",
+          "location": "Paris, France",
+          "title": "STAGE – Assistant Ingénieur d'études statistiques et actuarielles H/F",
+          "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-assistant-ingenieur-d-etudes-statistiques-et-actuarielles-h-f_paris"
+        },
+        {
+          "company": "Amundi",
+          "first_seen": "2026-12-02",
+          "location": "Paris",
+          "title": "Stagiaire Quantitative Specialist - ETF H/F",
+          "url": "https://jobs.amundi.com/offre-de-emploi/emploi-stagiaire-quantitative-specialist-etf-h-f_117930.aspx"
+        },
+        {
+          "company": "Amundi",
+          "first_seen": "2026-12-02",
+          "location": "Paris",
+          "title": "Stage Data Science H/F",
+          "url": "https://jobs.amundi.com/offre-de-emploi/emploi-stage-data-science-h-f_115486.aspx"
+        },
+        {
+          "company": "Amundi",
+          "first_seen": "2026-12-02",
+          "location": "Paris - Montparnasse",
+          "title": "STAGE - CHEF DE PROJET (Métiers et IA) H/F",
+          "url": "https://jobs.amundi.com/offre-de-emploi/emploi-stage-chef-de-projet-metiers-et-ia-h-f_117914.aspx"
         }
       ],
-      "new_roles_total": 9,
+      "new_roles_total": 15,
       "recent_roles": [
         {
-          "company": "Thales",
-          "first_seen": "2026-12-01",
-          "location": "Toulouse, Intern/Trainee (Fixed Term) (Trainee); R0344777; 19 - HARDWARE; Thales Alenia Space France Sas",
-          "title": "STAGE - Evaluation des technologies IA pour la vérification ASIC/FPGA",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Toulouse/STAGE---Evaluation-des-technologies-IA-pour-la-vrification-ASIC-FPGA_R0344777-1"
+          "company": "Dassault Systemes",
+          "first_seen": "2026-12-02",
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Ingénieur prototypage Mécanique - Mécatronique et gestion d'un FABLAB (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-ingenieur-prototypage-mecanique-mecatronique-et-gestion-d-un-fablab-f-h-551024"
         },
         {
-          "company": "Thales",
-          "first_seen": "2026-12-01",
-          "location": "Cristal, Intern/Trainee (Fixed Term) (Trainee); R0345525; 20 - SOFTWARE; Thales SIX GTS France S.A.S.",
-          "title": "STAGE -  IA et algorithme de gestion des ressources satellite - F / H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Cristal/STAGE----IA-et-algorithme-de-gestion-des-ressources-satellite---F---H_R0345525-1"
+          "company": "Dassault Systemes",
+          "first_seen": "2026-12-02",
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Projets Santé, Sécurité et Sûreté (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-projets-sante-securite-et-surete-f-h-551054"
         },
         {
-          "company": "Airbus",
-          "first_seen": "2026-12-01",
-          "location": "Marseille-Area, JR10444501",
-          "title": "STAGE 2027 - Cybersécurité Industrielle des Moyens de Production (f/h)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Marseille-Area/STAGE-2027---Cyberscurit-Industrielle-des-Moyens-de-Production--f-h-_JR10444501"
+          "company": "Credit Agricole",
+          "first_seen": "2026-12-02",
+          "location": "Paris, France",
+          "title": "STAGE - CHEF DE PROJET (Métiers et IA) H/F",
+          "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-chef-de-projet-metiers-et-ia-h-f_paris"
         },
         {
-          "company": "Airbus",
-          "first_seen": "2026-12-01",
-          "location": "Toulouse-Area, JR10445076",
-          "title": "STAGE 2027 - Ingénieur(e) FPGA & IA Embarquée – Spatial (H/F)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Toulouse-Area/STAGE-2027---Implmentation-d-un-rseau-de-neurone-sur-cible-FPGA_JR10445076"
+          "company": "Credit Agricole",
+          "first_seen": "2026-12-02",
+          "location": "Paris, France",
+          "title": "Stage - Assistant Chef de projet Formation IA & Digital Learning H/F",
+          "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-assistant-chef-de-projet-formation-ia-digital-learning-h-f_paris"
         },
         {
-          "company": "Airbus",
-          "first_seen": "2026-12-01",
-          "location": "Toulouse-Area, JR10445827",
-          "title": "STAGE 2027 - Stage en Analyse de Données et Digitalisation (h/f)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Toulouse-Area/STAGE-2027---Stage-en-Analyse-de-Donnes-et-Digitalisation--h-f-_JR10445827"
+          "company": "Credit Agricole",
+          "first_seen": "2026-12-02",
+          "location": "Montrouge, France",
+          "title": "Stage au sein de l'équipe de modélisation ALM de Crédit Agricole S.A. H/F juin 2027",
+          "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-au-sein-de-l-equipe-de-modelisation-alm-de-credit-agricole-s-a-h-f_montrouge"
         },
         {
-          "company": "Airbus",
-          "first_seen": "2026-12-01",
-          "location": "Toulouse-Area, JR10444251",
-          "title": "Stage 2027 - Ingénieur Méthodes & Digitalisation – Intégration Propulsion FAL (h/f)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Toulouse-Area/Stage-2027---Ingnieur-Mthodes---Digitalisation---Intgration-Propulsion-FAL--h-f-_JR10444251"
+          "company": "Credit Agricole",
+          "first_seen": "2026-12-02",
+          "location": "Paris, France",
+          "title": "Stage Data Science H/F",
+          "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-data-science-h-f_paris"
         },
         {
-          "company": "Dassault Aviation",
-          "first_seen": "2026-12-01",
-          "location": "Mérignac",
-          "title": "Stage: Méthodologie et développement de la filière essais mastics d'étanchéité aéronautiques",
-          "url": "https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-stage-methodologie-et-developpement-de-la-filiere-essais-mastics-d-etancheite-aeronautiques_16092.aspx"
+          "company": "Credit Agricole",
+          "first_seen": "2026-12-02",
+          "location": "Paris, France",
+          "title": "STAGE - Chargé de validations des modèles H/F",
+          "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-charge-de-validations-des-modeles-h-f_paris"
         },
         {
-          "company": "Dassault Aviation",
-          "first_seen": "2026-12-01",
-          "location": "Mérignac",
-          "title": "Création d'une base de formation technique et pratique aux Essais Systèmes sur avions civils F/H",
-          "url": "https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-creation-d-une-base-de-formation-technique-et-pratique-aux-essais-systemes-sur-avions-civils-f-h_16091.aspx"
+          "company": "Credit Agricole",
+          "first_seen": "2026-12-02",
+          "location": "Paris, France",
+          "title": "STAGE – Assistant Ingénieur d'études statistiques et actuarielles H/F",
+          "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-assistant-ingenieur-d-etudes-statistiques-et-actuarielles-h-f_paris_CA_Yopmer1"
         },
         {
-          "company": "Dassault Aviation",
-          "first_seen": "2026-11-29",
-          "location": "Mérignac",
-          "title": "Stage Ingénieur(e) de Production F/H",
-          "url": "https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-stage-ingenieur-e-de-production-f-h_16090.aspx"
+          "company": "Credit Agricole",
+          "first_seen": "2026-12-02",
+          "location": "Paris, France",
+          "title": "STAGE – Assistant Ingénieur d'études statistiques et actuarielles H/F",
+          "url": "https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-assistant-ingenieur-d-etudes-statistiques-et-actuarielles-h-f_paris"
         },
         {
-          "company": "MBDA",
-          "first_seen": "2026-12-01",
-          "location": "Le Plessis Robinson (92)",
-          "title": "Stage Électronique : Modélisation et conception de filtres radiofréquences F/H",
-          "url": "https://mbda.gestmax.fr/20615/1/stage-electronique-modelisation-et-conception-de-filtres-radiofrequences-f-h?backlink=search"
+          "company": "Amundi",
+          "first_seen": "2026-12-02",
+          "location": "Paris",
+          "title": "Stagiaire Quantitative Specialist - ETF H/F",
+          "url": "https://jobs.amundi.com/offre-de-emploi/emploi-stagiaire-quantitative-specialist-etf-h-f_117930.aspx"
+        },
+        {
+          "company": "Amundi",
+          "first_seen": "2026-12-02",
+          "location": "Paris",
+          "title": "Stage Data Science H/F",
+          "url": "https://jobs.amundi.com/offre-de-emploi/emploi-stage-data-science-h-f_115486.aspx"
+        },
+        {
+          "company": "Amundi",
+          "first_seen": "2026-12-02",
+          "location": "Paris - Montparnasse",
+          "title": "STAGE - CHEF DE PROJET (Métiers et IA) H/F",
+          "url": "https://jobs.amundi.com/offre-de-emploi/emploi-stage-chef-de-projet-metiers-et-ia-h-f_117914.aspx"
         }
       ],
-      "recent_roles_total": 10,
-      "scanned": 8366,
-      "stamp": "2026-12-01",
-      "unsure": 112
+      "recent_roles_total": 18,
+      "scanned": 3736,
+      "stamp": "2026-12-02",
+      "unsure": 30
     }
   },
-  "generated": "2026-12-01T06:22:30.473221+01:00"
+  "generated": "2026-12-02T13:49:55.718960+01:00"
 }

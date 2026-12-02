@@ -16,9 +16,9 @@ mistake (a French site being read as foreign).
 
 ## Stage Watch
 
-`board.html` &middot; sweep of 2026-12-01
+`board.html` &middot; sweep of 2026-12-02
 
-### Unrecognised location - 14
+### Unrecognised location - 9
 
 | Company | Title | Location |
 |---|---|---|
@@ -29,22 +29,14 @@ mistake (a French site being read as foreign).
 | Cloudflare | [Software Engineer Intern (2027)](https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197) | In-Office |
 | Cloudflare | [Software Engineer Intern (2027) - Austin, TX](https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958) | In-Office |
 | Cloudflare | [Software Engineer Intern (2027) - London, UK](https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211) | In-Office |
-| Red Hat | [Cloud Services Intern](https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Brasilia---MSO/Cloud-Services-Intern_R-059111) | Brasilia---MSO, R-059111 |
-| Red Hat | [Business Analyst Intern](https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Buenos-Aires/Business-Analyst-Intern_R-059102) | Buenos-Aires, R-059102 |
-| Red Hat | [Cloud Services Intern](https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Bogota/Cloud-Services-Intern_R-059094) | Bogota, R-059094 |
-| Red Hat | [Tech Sales Intern](https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Bogota/Tech-Sales-Intern_R-059095-1) | Bogota, R-059095 |
-| Red Hat | [Cloud Services Intern](https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Santiago/Cloud-Services-Intern_R-059108) | Santiago, R-059108 |
-| Red Hat | [Tech Sales Intern](https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Santiago/Tech-Sales-Intern_R-059107) | Santiago, R-059107 |
 | IBM | [Contractor Fulfillment Specialist - Internship](https://careers.ibm.com/careers/JobDetail?jobId=139962) | Heredia, CR |
+| IBM | [Technology Lifecycle Services - Programmer (IBMi) Intern](https://careers.ibm.com/careers/JobDetail?jobId=134965) | Heredia, CR |
 
-### Not tech - 28
+### Not tech - 25
 
 | Company | Title | Location |
 |---|---|---|
 | Datadog | [Applied Science Intern](https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440) | Paris, France |
-| Criteo | [Sales Manager Intern (start January 2027)](https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Paris/Sales-Manager-Intern--start-January-2027-_r21413) | Paris, France |
-| Criteo | [CSR (Sustainability) Internship](https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Paris/CSR--Sustainability--Internship_r21190) | Paris, France |
-| Criteo | [Research Intern](https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Paris/Research-Intern_r19935) | Paris, France |
 | Scaleway | [Administrative Customer Care Officer - Internship](https://jobs.lever.co/scaleway/c35a0a61-e30d-406f-955d-3455eb203a24) | Paris |
 | Scaleway | [Partner Marketing - Intern](https://jobs.lever.co/scaleway/de5e8b4c-0d13-4bea-8d51-2d3636d67ad8) | Paris |
 | Scaleway | [PMO - Internship](https://jobs.lever.co/scaleway/112d06fe-2f0a-4b8c-972d-c7414a0a6344) | Paris |
@@ -58,11 +50,11 @@ mistake (a French site being read as foreign).
 | Amazon / AWS | [Account Representative Intern, Early Career - 2027](https://www.amazon.jobs/en/jobs/10557604/account-representative-intern-early-career-2027) | Clichy, Ile-de-France, FRA |
 | Amazon / AWS | [Programme de stage « Pathways » 2027 pour les étudiants en MBA ou en Master d'Ingénierie](https://www.amazon.jobs/en/jobs/10544450/programme-de-stage-pathways-2027-pour-les-etudiants-en-mba-ou-en-master-d-ingenierie) | Orleans, Centre-Val de Loire, FRA |
 | Amazon / AWS | [Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027](https://www.amazon.jobs/en/jobs/10575617/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027) | Augny, Grand Est, FRA |
+| Amazon / AWS | [Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027](https://www.amazon.jobs/en/jobs/10575606/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027) | Brétigny-sur-Orge, Ile-de-France, FRA |
+| Amazon / AWS | [Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027](https://www.amazon.jobs/en/jobs/10575484/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027) | Lauwin-Planque, Hauts-de-France, FRA |
 | Amazon / AWS | [Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027](https://www.amazon.jobs/en/jobs/10575610/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027) | Boves, Hauts-de-France, FRA |
 | Amazon / AWS | [Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027](https://www.amazon.jobs/en/jobs/10575611/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027) | Lyon, Auvergne-Rhone-Alpes, FRA |
 | Amazon / AWS | [Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027](https://www.amazon.jobs/en/jobs/10574522/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027) | Beauchamp, Ile-de-France, FRA |
-| Amazon / AWS | [Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027](https://www.amazon.jobs/en/jobs/10575606/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027) | Brétigny-sur-Orge, Ile-de-France, FRA |
-| Amazon / AWS | [Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027](https://www.amazon.jobs/en/jobs/10575484/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027) | Lauwin-Planque, Hauts-de-France, FRA |
 | Amazon / AWS | [Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027](https://www.amazon.jobs/en/jobs/10575605/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027) | Senlis, Hauts-de-France, FRA |
 | Amazon / AWS | [Operations Intern - Région Nord - Start Date 2027](https://www.amazon.jobs/en/jobs/10492799/operations-intern-region-nord-start-date-2027) | Lille, Hauts-de-France, FRA |
 | Amazon / AWS | [Operations Intern - Île de France - Start Date 2027](https://www.amazon.jobs/en/jobs/10504822/operations-intern-ile-de-france-start-date-2027) | Paris, Ile-de-France, FRA |
@@ -70,42 +62,36 @@ mistake (a French site being read as foreign).
 | Amazon / AWS | [Construction Manager Intern (6 months) - 2027 (H/F)](https://www.amazon.jobs/en/jobs/10553738/construction-manager-intern-6-months-2027-h-f) | Clichy, Ile-de-France, FRA |
 | Amazon / AWS | [AWS Commercial Sales Internship](https://www.amazon.jobs/en/jobs/10587751/aws-commercial-sales-internship) | Paris, Ile-de-France, FRA |
 
-### Outside France - 679 (sample below)
+### Outside France - 663 (sample below)
 
 | Company | Title | Location |
 |---|---|---|
-| Datadog | [Research Science Intern (PhD)](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916) | New York, New York, USA |
 | Datadog | [Research Science Intern (PhD)](https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657) | New York, New York, USA; Pittsburgh, Pennsylvania, USA |
+| Datadog | [Research Science Intern (PhD)](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916) | New York, New York, USA |
 | Datadog | [Software Engineering Intern](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161) | Madrid, Spain |
-| Criteo | [Account Strategist Intern](https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Sao-Paulo/Account-Strategist-Intern_r21418) | Sao-Paulo, Brazil |
-| Criteo | [Sales Excellence Intern (start date January)](https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Barcelona/Sales-Excellence-Intern_r21250) | Barcelona, Spain |
-| Criteo | [Business Intelligence Analyst Intern](https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Barcelona/BI-Analyst-Intern_r21068) | Barcelona, Spain |
-| Criteo | [Business Intelligence Analyst Intern](https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Barcelona/BI-Analyst-Intern_r21147) | Barcelona, Spain |
-| Criteo | [Commercial Intern – SDR & Demand Support](https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/London/Commercial-Intern---SDR---Demand-Support_r21216) | London, United Kingdom |
-| Criteo | [Data Analyst Intern](https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Barcelona/Data-Analyst-Intern_r21329) | Barcelona, Spain |
-| Criteo | [Sales Strategy Analyst Intern](https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Barcelona/Sales-Strategy-Analyst-Intern_r21328) | Barcelona, Spain |
-| Criteo | [AI Data Analyst Intern](https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Barcelona/AI-Data-Analyst-Intern_r21323) | Barcelona, Spain |
-| Criteo | [Account Strategist Intern Northern Europe - Dutch or Nordic speaker](https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Barcelona/Account-Strategist-Intern-Northern-Europe---Dutch-or-Nordic-speaker_r21059) | Barcelona, Spain |
-| Criteo | [Account Strategist Intern Italy & Iberia](https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Barcelona/Account-Strategist-Intern-Italy---Iberia_r21166) | Barcelona, Spain |
-| Criteo | [Account Strategist Intern Northern Europe- start date January 2027](https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Barcelona/Account-Strategist-Intern-Northern-Europe_r21058) | Barcelona, Spain |
 | Sentry | [Software Engineer, Intern (Summer 2027)](https://jobs.ashbyhq.com/sentry/fa522ac5-fc9f-4ce1-a191-842496a235a2) | Vienna, Austria |
+| MongoDB | [2027 - AI and People Transformation Intern, NYC](https://www.mongodb.com/careers/job/?gh_jid=8346138) | New York City |
+| MongoDB | [2027 - Finance Intern, San Francisco](https://www.mongodb.com/careers/job/?gh_jid=8346144) | San Francisco |
+| MongoDB | [2027 - Software Engineering Intern, AMER](https://www.mongodb.com/careers/job/?gh_jid=8209134) | Austin; New York City; San Francisco |
+| MongoDB | [2027 - Software Engineer Intern, Dublin - 6 Month Internship](https://www.mongodb.com/careers/job/?gh_jid=8258279) | Dublin |
+| MongoDB | [2027 - Summer Software Engineer Intern, Dublin](https://www.mongodb.com/careers/job/?gh_jid=8267099) | Dublin |
+| MongoDB | [2027 - Tax Intern, New York City](https://www.mongodb.com/careers/job/?gh_jid=8301842) | New York City |
+| Snowflake | [Software Engineer Intern - Zurich (2027)](https://jobs.ashbyhq.com/snowflake/26a0ae52-97a6-4a46-9216-3c382570d89b) | CH-Zurich-Observe |
+| Snowflake | [SDR Intern - Munich](https://jobs.ashbyhq.com/snowflake/a4753822-7581-4cf3-8fcc-856f54d684b0) | Fins Only-DE-Munich-MSO |
+| Snowflake | [Software Engineer Intern - Berlin (2027)](https://jobs.ashbyhq.com/snowflake/ab028e3c-c1cf-4455-8915-8e4e6b0cc9e8) | DE-Berlin-Trion Building |
+| Snowflake | [Software Engineer Intern AI/ML - Warsaw (2027)](https://jobs.ashbyhq.com/snowflake/418a8f32-1658-47d9-9450-ed3a6e947215) | PL-Warsaw-Lixa C |
+| Snowflake | [Product Management Intern (Summer 2027)](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf) | US-CA-Menlo Park |
 
 ---
 
 ## French Tech Watch
 
-`board2.html` &middot; sweep of 2026-12-01
+`board2.html` &middot; sweep of 2026-12-02
 
-### Unrecognised location - 23
+### Unrecognised location - 14
 
 | Company | Title | Location |
 |---|---|---|
-| Murex | [Test Engineering Internship](https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Santiago/Test-Engineering-Intern_JR103328) | Santiago, JR103328; Intern |
-| Murex | [PAC (Production and Architecture) Internship](https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Santiago/PAC--Production-and-Architecture--Intership_JR103430) | Santiago, JR103430; Intern |
-| Murex | [Risk Internship](https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Santiago/Risk-Consultant_JR103431) | Santiago, JR103431; Intern |
-| Murex | [Finance Internship](https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Santiago/Finance-Intern_JR103438) | Santiago, JR103438; Intern |
-| Murex | [Operations Internship](https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Santiago/Operations-Internship_JR103329) | Santiago, JR103329; Intern |
-| Murex | [Integrations Internship](https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Santiago/Integrations-Internship_JR103327) | Santiago, JR103327; Intern |
 | OVHcloud | [Stage Talent Acquisition Specialist Industry H/F/N](https://careers.ovhcloud.com/job/ROUBAIX-Stage-Talent-Acquisition-Specialist-Industry-HFN-59100/1453958133/) | ROUBAIX |
 | OVHcloud | [Stage - Office Manager City H/F/N](https://careers.ovhcloud.com/job/ROUBAIX-Stage-Office-Manager-City-HFN-59100/1451369233/) | ROUBAIX |
 | OVHcloud | [Stage - Chef de projet documentation industrielle H/F/N](https://careers.ovhcloud.com/job/CROIX-Stage-Chef-de-projet-documentation-industrielle-HFN-59170/1449283133/) | CROIX |
@@ -120,11 +106,8 @@ mistake (a French site being read as foreign).
 | OVHcloud | [Industrial Lean Officer H/F/N](https://careers.ovhcloud.com/job/ROUBAIX-Industrial-Lean-Officer-HFN-59100/1449308133/) | ROUBAIX |
 | OVHcloud | [STAGE (4-6 mois) Ingénieur Logiciel](https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%284-6-mois%29-Ing%C3%A9nieur-Logiciel-QC-H3A-2N4/1458215733/) | MONTR%C3%89AL %28QU%C3%89BEC%29 |
 | OVHcloud | [Internship HR/Office Manager (m/f/x) - 3 Monate](https://careers.ovhcloud.com/job/K%C3%96LN-Internship-HROffice-Manager-%28mfx%29-3-Monate-50825/1398232533/) | K%C3%96LN |
-| Siemens | [Fresh Graduate Engineer - Internship (Omani National) @Siemens Mobility Oman](https://jobs.siemens.com/en_US/externaljobs/JobDetail/522447) | - |
-| Siemens | [Strategic Student Program: Digital Enterprise Software Applications Internship (Summer 2027, GSCS)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/527491) | - |
-| Siemens | [Strategic Student Program: Thermo-Mechanical Product Engineering Internship (Spring 2027, SIM STS)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/521261) | - |
 
-### Not tech - 87 (showing the first 60)
+### Not tech - 85 (showing the first 60)
 
 | Company | Title | Location |
 |---|---|---|
@@ -180,16 +163,16 @@ mistake (a French site being read as foreign).
 | Sopra Steria | [Stage de fin d'études - Consultant(e) en transformation digitale](https://jobs.smartrecruiters.com/SopraSteria1/744000149824358) | Courbevoie, fr |
 | Sopra Steria | [Stage Conseil - Transformation Digitale - Energie - IDF](https://jobs.smartrecruiters.com/SopraSteria1/744000149817260) | Courbevoie, fr |
 | Sopra Steria | [Stage Chargé(e) de Recrutement - Services Financiers - Ile-De-France](https://jobs.smartrecruiters.com/SopraSteria1/744000099047104) | Paris, fr |
+| Alten | [STAGE - Chargé de recrutement (H/F)](https://jobs.smartrecruiters.com/alten/744000164769325) | Saint-Herblain, fr |
+| Alten | [Stage - Ingénierie Documentaire (H/F)](https://jobs.smartrecruiters.com/alten/744000164544689) | Grenoble, fr |
 | Alten | [STAGE - Consultant RSE (H/F)](https://jobs.smartrecruiters.com/alten/744000163865144) | Toulouse, fr |
 | Alten | [Stage - Controle de gestion (H/F)](https://jobs.smartrecruiters.com/alten/744000162739240) | Bezons, fr |
 | Alten | [Stage Qualité – Secteur Nucléaire (ISO 9001) (H/F)](https://jobs.smartrecruiters.com/alten/744000162244664) | Grenoble, fr |
 | Alten | [Stage de fin d'étude - Chargé de recrutement H/F](https://jobs.smartrecruiters.com/alten/744000162033027) | Boulogne-Billancourt, fr |
 | Alten | [Chargé(e) de recrutement - Stage](https://jobs.smartrecruiters.com/alten/744000161264058) | Vitrolles, fr |
 | Alten | [Stage fin d'étude - Chargé d’affaires logistique/supply chain – énergie/nucléaire - 6 mois H/F](https://jobs.smartrecruiters.com/alten/744000160161160) | Sèvres, fr |
-| Alten | [Stage Qualité RH (H/F)](https://jobs.smartrecruiters.com/alten/744000159316664) | Grenoble, fr |
-| Alten | [Internship Offer – Product Owner (Project Management Tool)](https://jobs.smartrecruiters.com/alten/744000131167400) | Toulouse, fr |
 
-### Outside France - 58 (sample below)
+### Outside France - 57 (sample below)
 
 | Company | Title | Location |
 |---|---|---|
@@ -199,169 +182,139 @@ mistake (a French site being read as foreign).
 | Amadeus | [Cybersecurity Intern](https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Taguig-Metro-Manila/Cybersecurity-Intern_R31596) | Taguig-Metro-Manila, R31596 |
 | Amadeus | [Software Developer Intern](https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Taguig-Metro-Manila/Software-Developer-Intern_R31590) | Taguig-Metro-Manila, R31590 |
 | Amadeus | [Software QA Engineering Intern](https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Manila-Metro-Manila/Software-QA-Engineering-Intern_R29236) | Manila-Metro-Manila, R29236 |
-| Murex | [Test Engineer Intern](https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Mexico/Test-Engineer-Intern-2_JR103192) | Mexico, JR103192; Intern |
-| Murex | [Operations Intern](https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Mexico/Operations-Intern-2_JR103207) | Mexico, JR103207; Intern |
-| Murex | [INTERNSHIP TUNIS -  Functional Product Engineer](https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Tunis/EVERGREEN-INTERNSHIP-TUNIS---CS-Functional-Product_JR103123) | Tunis, JR103123; Intern |
-| Murex | [Trading Domain Functional Intern](https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Toronto/Trading-Domain-Functional-Intern_JR103273) | Toronto, JR103273; Intern |
 | Sopra Steria | [Stage interne communicatie](https://jobs.smartrecruiters.com/SopraSteria1/744000163274005) | Nieuwegein, nl |
-| Sopra Steria | [Internal communication internship](https://jobs.smartrecruiters.com/SopraSteria1/744000161271855) | Assago, it |
-| Sopra Steria | [IT Resilience & Development Internship](https://jobs.smartrecruiters.com/SopraSteria1/744000161044099) | Leudelange, lu |
 | Sopra Steria | [Stage ambito Testing del Software](https://jobs.smartrecruiters.com/SopraSteria1/744000158804049) | Roma, it |
 | Sopra Steria | [Stage video- en contentcreatie](https://jobs.smartrecruiters.com/SopraSteria1/744000158326163) | Nieuwegein, nl |
+| Sopra Steria | [Senior Data Management Specialist](https://jobs.smartrecruiters.com/SopraSteria1/744000158096119) | ASSAGO, it |
+| Sopra Steria | [Internship Application (Katowice)](https://jobs.smartrecruiters.com/SopraSteria1/744000150602639) | Katowice, pl |
+| Sopra Steria | [HR Recruiter Intern](https://jobs.smartrecruiters.com/SopraSteria1/744000145670589) | Singapore, sg |
+| Sopra Steria | [Praktikum Softwareentwicklung - Industriepraktikum Universität Hamburg](https://jobs.smartrecruiters.com/SopraSteria1/744000103502740) | Hamburg, de |
+| Alten | [Consultant Support FAI](https://jobs.smartrecruiters.com/alten/744000163278759) | Dakar, sn |
+| Alten | [Consultant Résiliation](https://jobs.smartrecruiters.com/alten/744000161782859) | Dakar, sn |
 
 ---
 
 ## Defence, Finance & Silicon Watch
 
-`board3.html` &middot; sweep of 2026-12-01
+`board3.html` &middot; sweep of 2026-12-02
 
-### Unrecognised location - 112 (showing the first 60)
-
-| Company | Title | Location |
-|---|---|---|
-| Thales | [STAGE - Supply Chain & Amélioration continue- F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/La-Fert-Saint-Aubin/STAGE---Supply-Chain---Amlioration-continue--F-H_R0343483) | La-Fert-Saint-Aubin, Intern/Trainee (Fixed Term) (Trainee); R0343483; 10 - INDUSTRY; Junghans T2M Sas |
-| Thales | [STAGE - Technicien amélioration continue et performance F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/La-Fert-Saint-Aubin/STAGE---Technicien-amlioration-continue-et-performance-F-H_R0345148) | La-Fert-Saint-Aubin, Intern/Trainee (Fixed Term) (Trainee); R0345148; 10 - INDUSTRY; Junghans T2M Sas |
-| Thales | [STAGE - Conception mécanique et Simulation Thermique F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/La-Fert-Saint-Aubin/STAGE---Conception-mcanique-et-Simulation-Thermique-F-H_R0342130) | La-Fert-Saint-Aubin, Intern/Trainee (Fixed Term) (Trainee); R0342130; 10 - INDUSTRY; Junghans T2M Sas |
-| Thales | [STAGE -  Ingénieur Ecoconception digitale et bas carbone (H/F)](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Helios/STAGE----Ingnieur-Ecoconception-digitale-et-bas-carbone--H-F-_R0346156-1) | Helios, Intern/Trainee (Fixed Term) (Trainee); R0346156; 15 - HSE, REAL ESTATE, SECURITY, PERSONAL ASSISTANCE, MEDICAL WELFARE; Thales Services Numériques Sas |
-| Thales | [STAGE - Ingénieur amélioration continue et performance (F/H)](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/La-Fert-Saint-Aubin/STAGE---Ingnieur-amlioration-continue-et-performance--F-H-_R0344434-1) | La-Fert-Saint-Aubin, Intern/Trainee (Fixed Term) (Trainee); R0344434; 10 - INDUSTRY; Junghans T2M Sas |
-| Thales | [Stagiaire assistant(e)  administratif(ve)](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Quebec-City/Stagiaire-assistant-e---administratif-ve-_R0342033-1) | Quebec-City, Intern/Trainee (Fixed Term) (Trainee); R0342033; 15 - HSE, REAL ESTATE, SECURITY, PERSONAL ASSISTANCE, MEDICAL WELFARE; Thales Digital Solutions Inc., Research & Technology |
-| Thales | [STAGE - Ingénieur Industrialisation (F/H)](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/La-Fert-Saint-Aubin/STAGE---Ingnieur-Industrialisation--F-H-_R0345142-1) | La-Fert-Saint-Aubin, Intern/Trainee (Fixed Term) (Trainee); R0345142; 10 - INDUSTRY; Junghans T2M Sas |
-| Thales | [STAGE - Technicien Méthodes Industrielles (F/H)](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/La-Fert-Saint-Aubin/STAGE---Technicien-Mthodes-Industrielles--F-H-_R0345137-1) | La-Fert-Saint-Aubin, Intern/Trainee (Fixed Term) (Trainee); R0345137; 10 - INDUSTRY; Junghans T2M Sas |
-| Airbus | [STAGE 2027 - Ingénieur qualité de la chaîne d'approvisionnement  (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Rochefort/STAGE-2027---Ingnieur-qualit-de-la-chane-d-approvisionnement---ALL-GENDER-_JR10443791) | Rochefort, JR10443791 |
-| Airbus | [#DISCOVER  2027-2028 Maintenance support to New Production Line  in Illescas Plant Internship](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Illescas/XMLNAME--DISCOVER--2027-2028-Maintenance-support-to-New-Production-Line--in-Illescas-Plant-Internship_JR10459828) | Illescas, JR10459828 |
-| Airbus | [STAGE 2027 - Gestion  de Projet IA & Performance Qualité Client (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Gestion--de-Projet-IA---Performance-Qualit-Client--H-F--ALL-GENDER-_JR10446043) | Saint-Nazaire-Area, JR10446043 |
-| Airbus | [STAGE 2027 - Stage en gestion de projet IA  & Innovation Qualité  (H/F)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Assistant-Chef-de-Projet-IA---Innovation-Qualit----ALL-GENDER-_JR10432177) | Saint-Nazaire-Area, JR10432177 |
-| Airbus | [STAGE 2027 - Stage en Amélioration Continue & Formation Terrain (Dojo A350(ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Intgration---Digitalisation-Formation--ALL-GENDER-_JR10440793) | Saint-Nazaire-Area, JR10440793 |
-| Airbus | [STAGE 2027 - Ingénieur amélioration continue : optimisation des équipements d'atelier (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-amlioration-continue---optimisation-des-quipements-d-atelier--ALL-GENDER-_JR10446715) | Saint-Nazaire-Area, JR10446715 |
-| Airbus | [STAGE 2027 - Ingénieur en innovation digitale (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Rochefort/STAGE-2027---Ingnieur-en-innovation-digitale--ALL-GENDER-_JR10438049) | Rochefort, JR10438049 |
-| Airbus | [STAGE 2027 - Développeur Fullstack & Ingénieur AI – Outillage FinOps pour les Clouds Souverains](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Antibes-Area/STAGE-2027---Dveloppeur-Fullstack---Ingnieur-AI---Outillage-FinOps-pour-les-Clouds-Souverains_JR10434929) | Antibes-Area, JR10434929 |
-| Airbus | [STAGE 2027 – Ingénieur Génie Civil (All gender)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Rochefort/STAGE-2027---Gestion-de-Projet-btiments--ALL-GENDER-_JR10446262) | Rochefort, JR10446262 |
-| Airbus | [STAGE 2027 - Amélioration de la Performance Industrielle A350 (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Amlioration-de-la-Performance-Industrielle-A350--ALL-GENDER-_JR10441562) | Saint-Nazaire-Area, JR10441562 |
-| Airbus | [STAGE 2027 - Gestion de Projet IA & Innovation Qualité - Structure A350 (H/F)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Gestion-de-Projet-IA---Innovation-Qualit---Structure-A350--ALL-GENDER-_JR10437937) | Saint-Nazaire-Area, JR10437937 |
-| Airbus | [STAGE 2027 - Gestionnaire de projets RH (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Maulte-Area/STAGE-2027---Gestionnaire-de-projets-RH--ALL-GENDER-_JR10436405) | Maulte-Area, JR10436405 |
-| Airbus | [STAGE 2027 -Analyste données et performance supply chain Cabin Interior  (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Rochefort/STAGE-2027---Gestion-de-la-Performance-de-la-Supply-Chain-Rechange-Cabin-Interior---ALL-GENDER-_JR10436539) | Rochefort, JR10436539 |
-| Airbus | [STAGE 2027 - Ingénieur Hygiène, Sécurité et Environnement (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Rochefort/STAGE-2027---Ingnieur-Hygine--Scurit-et-Environnement--ALL-GENDER-_JR10443686) | Rochefort, JR10443686 |
-| Airbus | [STAGE 2027 - Ingénieur en planification industrielle (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Maulte-Area/STAGE-2027---Ingnieur-en-planification-industrielle--ALL-GENDER-_JR10446010) | Maulte-Area, JR10446010 |
-| Airbus | [STAGE 2027 - Ingénieur en Transformation Digitale :  Projet Qualité International (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-en-Transformation-Digitale----Projet-Qualit-International--ALL-GENDER-_JR10447005) | Saint-Nazaire-Area, JR10447005 |
-| Airbus | [STAGE 2027 - Ingénieur Prévention des Risques Industriels (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Maulte-Area/STAGE-2027---Ingnieur-Prvention-des-Risques-Industriels--ALL-GENDER-_JR10450783) | Maulte-Area, JR10450783 |
-| Airbus | [STAGE 2027 - Ingénieur en production : industrialisation de pièces élémentaires (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-en-production---industrialisation-de-pices-lmentaires--ALL-GENDER-_JR10446757) | Saint-Nazaire-Area, JR10446757 |
-| Airbus | [STAGE 2027 - Ingénieur assurance qualité (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-assurance-qualit--ALL-GENDER-_JR10447014) | Saint-Nazaire-Area, JR10447014 |
-| Airbus | [STAGE  2027 -  Ingénieur Logistique (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE--2027----Ingnieur-Logistique--ALL-GENDER-_JR10447026) | Saint-Nazaire-Area, JR10447026 |
-| Airbus | [STAGE 2027 - Ingénieur Amélioration continue (h/f)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Le-Billone/STAGE-2027---Ingnieur-Amlioration-continue--h-f-_JR10439563) | Le-Billone, JR10439563 |
-| Airbus | [STAGE 2027 - Gestion de Projets Chaîne d'Approvisionnement (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Gestion-de-Projets-Chane-d-Approvisionnement--ALL-GENDER-_JR10441732) | Saint-Nazaire-Area, JR10441732 |
-| Airbus | [#DISCOVER I 2027-2028 Internship Industrial Logistic & Planning & Scheduling & Digital Operations  Cadiz](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/El-Puerto-Sta-Maria/XMLNAME--DISCOVER-I-2027-2028-Internship-Industrial-Logistic---Planning---Scheduling---Digital-Operations--Cadiz_JR10456406) | El-Puerto-Sta-Maria, JR10456406 |
-| Airbus | [STAGE 2027 - Systèmes de production industriels et simulation de flux  (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Systmes-de-production-industriels-et-simulation-de-flux---ALL-GENDER-_JR10449528) | Saint-Nazaire-Area, JR10449528 |
-| Airbus | [STAGE 2027 - Digitalisation outils Assurance Qualité transverse (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Rochefort/STAGE-2027---Digitalisation-outils-Assurance-Qualit-transverse--ALL-GENDER-_JR10446284) | Rochefort, JR10446284 |
-| Airbus | [Stage 2027 - Technicien Amélioration Continue (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Maulte-Area/Stage-2027---Ingnieur-en-Amlioration-Continue--ALL-GENDER-_JR10438609) | Maulte-Area, JR10438609 |
-| Airbus | [Stage 2027 - Technicien Amélioration Continue (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Maulte-Area/Stage-2027---Ingnieur-en-Amlioration-Continue--ALL-GENDER-_JR10438601) | Maulte-Area, JR10438601 |
-| Airbus | [Stage 2027 - Technicien Amélioration Continue (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Maulte-Area/Stage-2027---Stagiaire-Amlioration-Continue--ALL-GENDER-_JR10438594) | Maulte-Area, JR10438594 |
-| Airbus | [STAGE 2027 – Ingénieur des Processus & Gouvernance Outillage de Production (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-des-Processus---Gouvernance-Outillage-de-Production--ALL-GENDER-_JR10446433) | Saint-Nazaire-Area, JR10446433 |
-| Airbus | [#DISCOVER I 2027-2028 Composite Process Engineer Internship](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/El-Puerto-Sta-Maria/XMLNAME--DISCOVER-I-2027-2028-Composite-Process-Engineer-Internship_JR10456435) | El-Puerto-Sta-Maria, JR10456435 |
-| Airbus | [#DISCOVER I 2027-2028 Internship Industrial Supply Chain & Digital Operations Internship](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/El-Puerto-Sta-Maria/XMLNAME--DISCOVER-I-2027-2028-Internship-Industrial-Supply-Chain---Digital-Operations-Internship_JR10456421) | El-Puerto-Sta-Maria, JR10456421 |
-| Airbus | [#Discover I 2027-2028 Industrial Maintenance Intern](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Illescas/XMLNAME--Discover-I-2027-2028-Industrial-Maintenance-Intern_JR10455975) | Illescas, JR10455975 |
-| Airbus | [#DISCOVER I 2027-2028 Internship ME Industrial Robotics & Automation-Illescas](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Illescas/XMLNAME--DISCOVER-I-2027-2028-Internship-ME-Industrial-Robotics---Automation-Illescas_JR10456526) | Illescas, JR10456526 |
-| Airbus | [#DISCOVER I 2027/2028 Supply Chain Illescas Internship](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Illescas/XMLNAME--DISCOVER-I-2027-2028-Supply-Chain-Illescas-Internship_JR10455207) | Illescas, JR10455207 |
-| Airbus | [STAGE 2027 - Stage en Contrôle de gestion (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Rochefort/STAGE-2027---Stage-en-Contrle-de-gestion--ALL-GENDER-_JR10448473) | Rochefort, JR10448473 |
-| Airbus | [STAGE 2027 – Ingénieur Amélioration Continue en production (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Rochefort/STAGE-2027---Ingnieur-Amlioration-Continue-en-production--ALL-GENDER-_JR10430316) | Rochefort, JR10430316 |
-| Airbus | [#DISCOVER I 2027-2028 Composite Process Engineer Intern](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/El-Puerto-Sta-Maria/XMLNAME--DISCOVER-I-2027-2028-Composite-Process-Engineer-Intern_JR10456446) | El-Puerto-Sta-Maria, JR10456446 |
-| Airbus | [STAGE 2027 - Ingénieur Support Technique Systèmes Avion (A350) (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-Support-Technique-Systmes-Avion--A350---ALL-GENDER-_JR10446396) | Saint-Nazaire-Area, JR10446396 |
-| Airbus | [STAGE 2027 - Ingénieur Production (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-Production--ALL-GENDER-_JR10445832) | Saint-Nazaire-Area, JR10445832 |
-| Airbus | [STAGE 2027 - Ingénieur de production (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-de-production--ALL-GENDER-_JR10440261) | Saint-Nazaire-Area, JR10440261 |
-| Airbus | [#Discover I 2027-2028 A350 WLC Performance Support Internship](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Illescas/XMLNAME--Discover-I-2027-2028-A350-WLC-Performance-Support-Internship_JR10456471) | Illescas, JR10456471 |
-| Airbus | [STAGE 2027 – Déploiement de l'intelligence artificielle dans les métiers programme (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Dploiement-de-l-intelligence-artificielle-dans-les-mtiers-programme--ALL-GENDER-_JR10437705) | Saint-Nazaire-Area, JR10437705 |
-| Airbus | [STAGE 2027 - Ingénieur Support Industrialisation A350 (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-Support-Industrialisation-Panoplies-de-Fixations-A350--ALL-GENDER-_JR10445666) | Saint-Nazaire-Area, JR10445666 |
-| Airbus | [STAGE 2027 - Ingénieur assurance qualité (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-assurance-qualit--ALL-GENDER-_JR10447008) | Saint-Nazaire-Area, JR10447008 |
-| Airbus | [#XPLORER 2027 Finance Controlling Airbus Cádiz intern](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/El-Puerto-Sta-Maria/XMLNAME--XPLORER-2026-Finance-Controlling-Airbus-Cdiz_JR10455689) | El-Puerto-Sta-Maria, JR10455689 |
-| Airbus | [STAGE 2027 - Ingénieur Performance Opérationnelle et Digitalisation (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-Performance-Oprationnelle-et-Digitalisation--ALL-GENDER-_JR10440253) | Saint-Nazaire-Area, JR10440253 |
-| Airbus | [STAGE 2027 - Ingénieur en logistique industrielle et optimisation des flux (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Maulte-Area/STAGE-2027---Ingnieur-en-logistique-industrielle-et-optimisation-des-flux--ALL-GENDER-_JR10450070) | Maulte-Area, JR10450070 |
-| Airbus | [STAGE 2027 - Ingénieur supply chain (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-supply-chain--ALL-GENDER-_JR10443321) | Saint-Nazaire-Area, JR10443321 |
-| Airbus | [STAGE 2027 - Ingénieur projet supply chain (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Rochefort/STAGE-2027---Ingnieur-projet-supply-chain--ALL-GENDER-_JR10447119) | Rochefort, JR10447119 |
-| Airbus | [STAGE 2027 - Ingénieur méthodes et Lean Manufacturing (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-Mthodes---Lean-Manufacturing--ALL-GENDER-_JR10444848) | Saint-Nazaire-Area, JR10444848 |
-| Airbus | [STAGE 2027 - Support Ressources Humaines (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Support-Ressources-Humaines--ALL-GENDER-_JR10442868) | Saint-Nazaire-Area, JR10442868 |
-| Airbus | [STAGE 2027 - IA & Transformation Digital Supply Chain  (ALL GENDER)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---IA---Transformation-Digital-Supply-Chain---ALL-GENDER-_JR10447093) | Saint-Nazaire-Area, JR10447093 |
-
-### Not tech - 773 (showing the first 60)
+### Unrecognised location - 30
 
 | Company | Title | Location |
 |---|---|---|
-| Thales | [STAGE - Technicien Méthodes logistiques - F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Chatellerault/STAGE---Technicien-Mthodes-logistiques---F-H_R0342742-1) | Chatellerault, Intern/Trainee (Fixed Term) (Trainee); R0342742; 07 - CUSTOMER SERVICE; Thales Avs France Sas |
-| Thales | [Stagiaire Communication Handicap & Inclusion (H/F)](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Meudon/Stagiaire-Communication-Handicap---Inclusion--H-F-_R0349855-1) | Meudon, Intern/Trainee (Fixed Term) (Trainee); R0349855; 12 - HUMAN RESOURCES; Thales |
-| Thales | [STAGE – Méthodes et amélioration des processus de conception mécanique – F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bordeaux/STAGE---Ingnieur-mthodes-et-amlioration-des-processus-de-conception-mcanique---F-H_R0347780-1) | Bordeaux, Intern/Trainee (Fixed Term) (Trainee); R0347780; 11 - FINANCE; Thales Avs France Sas |
-| Thales | [Stagiaire Legal M&A](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Meudon/Stagiaire-Legal-M-A_R0349858) | Meudon, Intern/Trainee (Fixed Term) (Trainee); R0349858; 13 - LEGAL, CONTRACTS & COMPLIANCE; Thales |
-| Thales | [STAGE - Technicien Support Industriel - F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Chatellerault/STAGE---Ingnieur-Support-Industriel---F-H_R0345430-1) | Chatellerault, Intern/Trainee (Fixed Term) (Trainee); R0345430; 10 - INDUSTRY; Thales Avs France Sas |
-| Thales | [Stage – Community Manager – (H/F)](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Cannes/Stage---Community-Manager----H-F-_R0345570) | Cannes, Intern/Trainee (Fixed Term) (Trainee); R0345570; 10 - INDUSTRY; Thales Alenia Space France Sas |
-| Thales | [STAGE - Cyber et Gestion des risques – H/F](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Vlizy-Villacoublay/STAGE---Cyber-et-Gestion-des-risques---H-F_R0345304-1) | Vlizy-Villacoublay, Intern/Trainee (Fixed Term) (Trainee); R0345304; 13 - LEGAL, CONTRACTS & COMPLIANCE; Thales Global Services Sas |
-| Thales | [STAGE - HSE - F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Pont-Audemer/STAGE---HSE---F-H_R0340435-1) | Pont-Audemer, Intern/Trainee (Fixed Term) (Trainee); R0340435; 15 - HSE, REAL ESTATE, SECURITY, PERSONAL ASSISTANCE, MEDICAL WELFARE; Thales DIS France SAS |
-| Thales | [STAGE - Communication Interne - F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Meudon/STAGE---Communication-Interne---F-H_R0349692-1) | Meudon, Intern/Trainee (Fixed Term) (Trainee); R0349692; 14 - COMMUNICATIONS; Thales |
-| Thales | [STAGE – Juriste en propriété industrielle (H/F) - 6 mois](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Palaiseau/STAGE---Juriste-en-proprit-industrielle--H-F----6-mois_R0343318-1) | Palaiseau, Intern/Trainee (Fixed Term) (Trainee); R0343318; 13 - LEGAL, CONTRACTS & COMPLIANCE; Thales |
-| Thales | [Stage - Suivi du processus d’avionnage multi-sites F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Elancourt/Stage---Suivi-du-processus-d-avionnage-multi-sites_R0344414-1) | Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0344414; 18 - SYSTEM; Thales Dms France Sas |
-| Thales | [Stagiaire en Amélioration Continue – Lean Manufacturing F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Elancourt/Stagiaire-en-Amlioration-Continue---Lean-Manufacturing_R0348096-1) | Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0348096; 10 - INDUSTRY; Thales Las France Sas |
-| Thales | [STAGE – Assistant qualité laboratoire & accréditation ISO 17025 – F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bordeaux/STAGE---Assistant-qualit-laboratoire---accrditation-ISO-17025---F-H_R0345788-1) | Bordeaux, Intern/Trainee (Fixed Term) (Trainee); R0345788; 19 - HARDWARE; Thales Avs France Sas |
-| Thales | [STAGE - Chargé de Communications DSI - F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Gennevilliers/STAGE---Charg-de-Communications-DSI---F-H_R0343283) | Gennevilliers, Intern/Trainee (Fixed Term) (Trainee); R0343283; 16 - IS-IT; Thales SIX GTS France S.A.S. |
-| Thales | [Stage - Étude de nouveaux moyens de calibration et de caractérisation rapide en usine d'une antenne AESA  H/F](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Elancourt/Stage---tude-de-nouveaux-moyens-de-calibration-et-de-caractrisation-rapide-en-usine-d-une-antenne-AESA--H-F_R0348476-1) | Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0348476; 19 - HARDWARE; Thales Dms France Sas |
-| Thales | [STAGE – Contrôle de gestion Achats & performance des processus Finance – F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bordeaux/STAGE---Contrle-de-gestion-Achats---performance-des-processus-Finance---F-H---_R0347167-1) | Bordeaux, Intern/Trainee (Fixed Term) (Trainee); R0347167; 11 - FINANCE; Thales Avs France Sas |
-| Thales | [STAGE - Communication et Graphisme – H/F](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Vlizy-Villacoublay/STAGE---Communication-et-Graphisme---H-F_R0342914-1) | Vlizy-Villacoublay, Intern/Trainee (Fixed Term) (Trainee); R0342914; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales Global Services Sas |
-| Thales | [STAGE - Designer – H/F](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Vlizy-Villacoublay/STAGE---Designer---H-F_R0342677-1) | Vlizy-Villacoublay, Intern/Trainee (Fixed Term) (Trainee); R0342677; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales Global Services Sas |
-| Thales | [Stage Stratégie & Marketing - Politique Produit et digitalisation](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Meudon/Stage-Stratgie---Marketing---Politique-Produit-et-digitalisation_R0349060-1) | Meudon, Intern/Trainee (Fixed Term) (Trainee); R0349060; 02 - STRATEGY, MARKETING, SALES; Thales |
-| Thales | [STAGE – Analyste fonctionnel Finance & ERP – F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bordeaux/STAGE---Analyste-fonctionnel-Finance---ERP---F-H_R0343379-1) | Bordeaux, Intern/Trainee (Fixed Term) (Trainee); R0343379; 11 - FINANCE; Thales Avs France Sas |
-| Thales | [STAGE – Caractérisation de colles et résines pour applications aéronautiques – F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Moirans/STAGE---Caractrisation-de-colles-et-rsines-pour-applications-aronautiques---F-H_R0349256-1) | Moirans, Intern/Trainee (Fixed Term) (Trainee); R0349256; 16 - IS-IT; Thales Avs France Sas |
-| Thales | [STAGE – Supply Chain industrielle & amélioration continue – F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Moirans/STAGE---Supply-Chain-industrielle---amlioration-continue---F-H_R0348262-1) | Moirans, Intern/Trainee (Fixed Term) (Trainee); R0348262; 10 - INDUSTRY; Thales Avs France Sas |
-| Thales | [STAGE – Dessinateur / Projeteur mécanique pour viseurs de casque pilote – F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bordeaux/STAGE---Dessinateur---Projeteur-mcanique-pour-viseurs-de-casque-pilote---F-H_R0347806) | Bordeaux, Intern/Trainee (Fixed Term) (Trainee); R0347806; 11 - FINANCE; Thales Avs France Sas |
-| Thales | [STAGE - Gestion et amélioration des processus de maintenance  F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Orlans/STAGE---Mise-en-place-d-une-GMAO-F-H_R0341668-1) | Orlans, Intern/Trainee (Fixed Term) (Trainee); R0341668; 10 - INDUSTRY; Thales Las France Sas |
-| Thales | [STAGE - Chef de projet Junior (F/H)](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Elancourt/STAGE---Chef-de-projet-Junior--F-H-_R0343624-1) | Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0343624; 03 - BID & PROJECT MANAGEMENT; Thales Services Numériques Sas |
-| Thales | [STAGE - AI marketing & Community management – H/F](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Vlizy-Villacoublay/STAGE---AI-marketing---Community-management---H-F_R0342963-1) | Vlizy-Villacoublay, Intern/Trainee (Fixed Term) (Trainee); R0342963; 02 - STRATEGY, MARKETING, SALES; Thales Global Services Sas |
-| Thales | [Stage : AI Marketing & Agent Builder F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Gmenos/Stage---Developpement-outils-IA-F-H_R0344911-1) | Gmenos, Intern/Trainee (Fixed Term) (Trainee); R0344911; 02 - STRATEGY, MARKETING, SALES; Thales DIS France SAS |
-| Thales | [STAGE - Conception, Développement et Communication d'un Serious Game mettant en œuvre des cartes à jouer  - F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Elancourt/STAGE---Ralisation-d-un-Serious-Games-dans-le-domaine-de-l-architecure-logicielle---F-H_R0344113-1) | Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0344113; 20 - SOFTWARE; Thales Las France Sas |
-| Thales | [STAGE- Chargé de Communication Evènementielle et Relations Media - F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Toulouse/STAGE--Charg-de-Communication-Evnementielle-et-Relations-Media---F-H_R0348171-1) | Toulouse, Intern/Trainee (Fixed Term) (Trainee); R0348171; 14 - COMMUNICATIONS; Thales Alenia Space France Sas |
-| Thales | [STAGE - Community Manager Interne – H/F](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Vlizy-Villacoublay/STAGE---Community-Manager-Interne---H-F_R0342354) | Vlizy-Villacoublay, Intern/Trainee (Fixed Term) (Trainee); R0342354; 14 - COMMUNICATIONS; Thales Global Services Sas |
-| Thales | [STAGE - Chargé(e) de Marketing Stratégique & Marketing Produits Radio - F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Gennevilliers/STAGE---Stratgie---Marketing-Produit-de-Radio-Communications---F-H_R0346098-1) | Gennevilliers, Intern/Trainee (Fixed Term) (Trainee); R0346098; 02 - STRATEGY, MARKETING, SALES; Thales SIX GTS France S.A.S. |
-| Thales | [STAGE - Designer Industriel – H/F](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Vlizy-Villacoublay/STAGE---Designer-Industriel---H-F_R0342394-2) | Vlizy-Villacoublay, Intern/Trainee (Fixed Term) (Trainee); R0342394; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales Global Services Sas |
-| Thales | [STAGE – Amélioration d’un banc de caractérisation sous rayons X pour l’imagerie médicale – F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Moirans/STAGE---Amlioration-d-un-banc-de-caractrisation-sous-rayons-X-pour-l-imagerie-mdicale---F-H_R0348131-1) | Moirans, Intern/Trainee (Fixed Term) (Trainee); R0348131; 16 - IS-IT; Trixell |
-| Thales | [STAGE - Simulateur aérothermique - F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Elancourt/STAGE---Simulateur-arothermique---F-H_R0345169-1) | Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0345169; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales Las France Sas |
-| Thales | [STAGE - Ingénierie Laser - F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Elancourt/STAGE---Ingnierie-Laser---F-H_R0344346-1) | Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0344346; 19 - HARDWARE; Thales Las France Sas |
-| Thales | [STAGE - Etude solutions communication et localisation drones - F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Site-client---Buroplus-2-Elancourt/STAGE---Etude-solutions-communication-et-localisation-drones---F-H_R0344874-1) | Site-client---Buroplus-2-Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0344874; 18 - SYSTEM; Thales Las France Sas |
-| Thales | [STAGE -  Analyse et Décodage de Protocoles Internet - F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Gennevilliers/STAGE----Analyse-et-Dcodage-de-Protocoles-Internet---F-H_R0343269-1) | Gennevilliers, Intern/Trainee (Fixed Term) (Trainee); R0343269; 20 - SOFTWARE; Thales SIX GTS France S.A.S. |
-| Thales | [STAGE - Etude solution guidage collaborative multi - drones - F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Site-client---Buroplus-2-Elancourt/STAGE---Etude-solution-guidage-collaborative-multi---drones---F-H_R0344471-1) | Site-client---Buroplus-2-Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0344471; 18 - SYSTEM; Thales Las France Sas |
-| Thales | [Stage - Droit public des affaires - F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Elancourt/Stage---Droit-public-des-affaires---F-H_R0347675-1) | Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0347675; 13 - LEGAL, CONTRACTS & COMPLIANCE; Thales Dms France Sas |
-| Thales | [STAGE - Offres - F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Rungis/STAGE---Offres---F-H_R0348204-1) | Rungis, Intern/Trainee (Fixed Term) (Trainee); R0348204; 03 - BID & PROJECT MANAGEMENT; Thales Las France Sas |
-| Thales | [Stagiaire Droit Résolution des Litiges et Contentieux](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Meudon/Stagiaire-Droit-Rsolution-des-Litiges-et-Contentieux_R0348446-1) | Meudon, Intern/Trainee (Fixed Term) (Trainee); R0348446; 13 - LEGAL, CONTRACTS & COMPLIANCE; Thales |
-| Thales | [STAGE - Etablissement de lois de vieillissement des matériaux pour les écrans de cockpits aéroportés - F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Moirans/STAGE---Etablissement-de-lois-de-vieillissement-des-matriaux-pour-les-crans-de-cockpits-aroports---F-H_R0346654-1) | Moirans, Intern/Trainee (Fixed Term) (Trainee); R0346654; 19 - HARDWARE; Thales Avs France Sas |
-| Thales | [STAGE - Mise au point d'un critère de déformation opto-mécanique pour la conception d'écrans LCD - F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Moirans/STAGE---Mise-au-point-d-un-critre-de-dformation-opto-mcanique-pour-la-conception-d-crans-LCD---F-H_R0346653-2) | Moirans, Intern/Trainee (Fixed Term) (Trainee); R0346653; 19 - HARDWARE; Thales Avs France Sas |
-| Thales | [STAGE – Etude sur les répéteurs quantiques basés sur la correction d’erreurs (H/F)](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Palaiseau/STAGE---Etude-sur-les-rpteurs-quantiques-bass-sur-la-correction-d-erreurs--H-F-_R0343660) | Palaiseau, Intern/Trainee (Fixed Term) (Trainee); R0343660; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales SIX GTS France S.A.S. |
-| Thales | [STAGE – Audit de confiance et détection d'incohérences dans l'espace latent (J-space) d'un agent LLM d'analyse tactique (H/F)](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Palaiseau/STAGE---Audit-de-confiance-et-dtection-d-incohrences-dans-l-espace-latent--J-space--d-un-agent-LLM-d-analyse-tactique--H-F-_R0343653) | Palaiseau, Intern/Trainee (Fixed Term) (Trainee); R0343653; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales SIX GTS France S.A.S. |
-| Thales | [STAGE – Building block multi trajet – F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Elancourt/STAGE---Building-block-multi-trajet---F-H_R0345131-1) | Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0345131; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales Las France Sas |
-| Thales | [STAGE - Détection et pistage - F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Elancourt/STAGE---Dtection-et-pistage---F-H_R0345152) | Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0345152; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales Las France Sas |
-| Thales | [STAGE - Agent d'analyse de performance - F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Elancourt/STAGE---Agent-d-analyse-de-performance---F-H_R0345147-1) | Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0345147; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales Las France Sas |
-| Thales | [Stage - Technicien – Community Manager – (H/F)](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Cannes/Stage---Technicien---Community-Manager----H-F-_R0345579-1) | Cannes, Intern/Trainee (Fixed Term) (Trainee); R0345579; 10 - INDUSTRY; Thales Alenia Space France Sas |
-| Thales | [STAGE – Self-Supervised Pre-Training and Domain Adaptation for Longitudinal EEG Biometric Authentication (H/F)](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Palaiseau/STAGE---Self-Supervised-Pre-Training-and-Domain-Adaptation-for-Longitudinal-EEG-Biometric-Authentication--H-F-_R0343661) | Palaiseau, Intern/Trainee (Fixed Term) (Trainee); R0343661; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales SIX GTS France S.A.S. |
-| Thales | [STAGE – Codecs audio neuronaux : imposer une structure dans les jetons pour l’interprétabilité et le contrôle(H/F)](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Palaiseau/STAGE---Codecs-audio-neuronaux---imposer-une-structure-dans-les-jetons-pour-l-interprtabilit-et-le-contrle-H-F-_R0343657) | Palaiseau, Intern/Trainee (Fixed Term) (Trainee); R0343657; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales SIX GTS France S.A.S. |
-| Thales | [Stage – Génération de bruits acoustiques (H/F)](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Palaiseau/Stage---Gnration-de-bruits-acoustiques--H-F-_R0342506-1) | Palaiseau, Intern/Trainee (Fixed Term) (Trainee); R0342506; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales Dms France Sas |
-| Thales | [STAGE – Autoresearch appliqué au débruitage/compression audio  (H/F) –](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Palaiseau/STAGE---Autoresearch-appliqu-au-dbruitage-compression-audio---H-F---_R0343656) | Palaiseau, Intern/Trainee (Fixed Term) (Trainee); R0343656; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales SIX GTS France S.A.S. |
-| Thales | [STAGE - Métrologie F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Vlizy-Villacoublay/STAGE---Mtrologie-F-H_R0341970-1) | Vlizy-Villacoublay, Intern/Trainee (Fixed Term) (Trainee); R0341970; 16 - IS-IT; Thales Avs France Sas |
-| Thales | [STAGE - Laboratoire - Traction- F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Vlizy-Villacoublay/STAGE---Laboratoire---Traction--F-H_R0342708-1) | Vlizy-Villacoublay, Intern/Trainee (Fixed Term) (Trainee); R0342708; 19 - HARDWARE; Thales Avs France Sas |
-| Thales | [STAGE - Optimisation du référentiel qualité du secteur Contrôle Galvanoplastie - F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Toulouse/STAGE---Optimisation-du-rfrentiel-qualit-du-secteur-Contrle-Galvanoplastie---F-H_R0346097-1) | Toulouse, Intern/Trainee (Fixed Term) (Trainee); R0346097; 10 - INDUSTRY; Thales Alenia Space France Sas |
-| Thales | [STAGE - Ingénieur commercial industriel, contexte international - F/H](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Grenoble/STAGE---Ingnieur-Commercial-Industrie---F-H_R0344151-1) | Grenoble, Intern/Trainee (Fixed Term) (Trainee); R0344151; 02 - STRATEGY, MARKETING, SALES; Thales Services Numériques Sas |
-| Thales | [STAGE – Organisation, processus et pilotage de l’activité de conseil – H/F](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Meudon/STAGE---Organisation--processus-et-pilotage-de-l-activit-de-conseil---H-F_R0346268-1) | Meudon, Intern/Trainee (Fixed Term) (Trainee); R0346268; 11 - FINANCE; Thales Global Services Sas |
-| Thales | [STAGE - Brasage et soudage de pièces complexes – H/F](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Meudon/STAGE---Brasage-et-soudage-de-pices-complexes---H-F_R0311399-1) | Meudon, Intern/Trainee (Fixed Term) (Trainee); R0311399; 10 - INDUSTRY; Thales Global Services Sas |
-| Thales | [STAGE - Chargé de communication et de gestion de contenu interne – H/F](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Vlizy-Villacoublay/STAGE---Charg-de-communication-et-de-gestion-de-contenu-interne---H-F_R0347084-1) | Vlizy-Villacoublay, Intern/Trainee (Fixed Term) (Trainee); R0347084; 16 - IS-IT; Thales Global Services Sas |
+| Dassault Aviation | [Stage Ingénieur en production F/H](https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-stage-ingenieur-en-production-f-h_15991.aspx) | - |
+| Dassault Aviation | [Déploiement du SPO (Solution Performance Organisation) F/H](https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-deploiement-du-spo-solution-performance-organisation-f-h_15738.aspx) | - |
+| Dassault Aviation | [Amélioration continue - Qualité - Stage F/H](https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-amelioration-continue-qualite-stage-f-h_15028.aspx) | - |
+| HPE | [Network Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/San-Juan-Puerto-Rico-Puerto-Rico/Network-Engineering-Intern_1218251/apply) | San Juan, Puerto Rico |
+| HPE | [Technical Writing Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Technical-Writing-Intern_1214060/apply) | Heredia, Heredia, Costa Rica |
+| HPE | [Document Control Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Document-Control-Intern_1210991/apply) | Heredia, Heredia, Costa Rica |
+| HPE | [Data Analytics Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Data-Analytics-Intern_1210982/apply) | Heredia, Heredia, Costa Rica |
+| HPE | [Software Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Software-Intern_1215275-1/apply) | Aguadilla, Puerto Rico |
+| HPE | [Intern - Bachelor's Tech](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelor-s-Tech_1216552/apply) | Heredia, Heredia, Costa Rica |
+| HPE | [Intern - Bachelors Tech](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214221/apply) | Heredia, Heredia, Costa Rica |
+| HPE | [Software Engineering(Systems) Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Software-Engineering-Systems--Intern_1210981/apply) | Heredia, Heredia, Costa Rica |
+| HPE | [Supply Chain Planning Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Supply-Chain-Planning-Intern_1212998/apply) | Heredia, Heredia, Costa Rica |
+| HPE | [Intern - Bachelors Tech](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214087/apply) | Heredia, Heredia, Costa Rica |
+| HPE | [Intern - Bachelors Tech](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214079/apply) | Heredia, Heredia, Costa Rica |
+| HPE | [Intern - Bachelors Tech](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214078/apply) | Heredia, Heredia, Costa Rica |
+| HPE | [Intern - Bachelors Tech](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214086/apply) | Heredia, Heredia, Costa Rica |
+| HPE | [Software Engineering(Systems) Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Software-Engineering-Systems--Intern_1210993/apply) | Heredia, Heredia, Costa Rica |
+| HPE | [Intern - Bachelors Tech](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214080/apply) | Heredia, Heredia, Costa Rica |
+| HPE | [Storage Hardware Operations Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Storage-Hardware-Operations-Intern_1210994/apply) | Heredia, Heredia, Costa Rica |
+| HPE | [VLSI Engineer Internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/VLSI-Engineer-Internship_1214036/apply) | Heredia, Heredia, Costa Rica |
+| HPE | [Cloud Developer Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Cloud-Developer-Intern_1215274-1/apply) | Aguadilla, Puerto Rico |
+| HPE | [Storage NPI Program Management Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Storage-NPI-Program-Management-Intern_1210990/apply) | Heredia, Heredia, Costa Rica |
+| HPE | [Embedded Software Engineer Internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Embedded-Software-Engineer-Internship_1214117/apply) | Heredia, Heredia, Costa Rica |
+| HPE | [Contract Administrator (Internship)](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Contract-Administrator--Internship-_1213007/apply) | Heredia, Heredia, Costa Rica |
+| HPE | [Data Sience internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Data-Sience-internship_1214255/apply) | Aguadilla, Puerto Rico |
+| HPE | [Product software development - Internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Product-software-development---Internship_1213045/apply) | Aguadilla, Puerto Rico |
+| HPE | [Procurement operation analyst - Internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Procurement-operation-analyst---Internship_1213035/apply) | Aguadilla, Puerto Rico |
+| HPE | [Software development - internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Software-development---internship_1213413/apply) | Aguadilla, Puerto Rico |
+| HPE | [Systems/Software Testing Engineer Cloud & On-Premise Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/San-Juan-Puerto-Rico-Puerto-Rico/Systems-Software-Testing-Engineer-Cloud---On-Premise-Intern_1218105/apply) | San Juan, Puerto Rico |
+| HPE | [AI & Automation Intern – Product Engineering / NPI](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Kutna-Hora-Czech-Republic/AI---Automation-Intern---Product-Engineering---NPI_1216274/apply) | Kutna Hora, Czechia |
 
-### Outside France - 570 (sample below)
+### Not tech - 529 (showing the first 60)
 
 | Company | Title | Location |
 |---|---|---|
-| Thales | [IT Security Intern – Process Automation & Analytics](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Singapore/IT-Security-Intern---Process-Automation---Analytics_R0345662) | Singapore, Intern/Trainee (Fixed Term) (Trainee); R0345662; 15 - HSE, REAL ESTATE, SECURITY, PERSONAL ASSISTANCE, MEDICAL WELFARE; Thales DIS (Singapore) Pte. Ltd. |
-| Thales | [Talent Acquisition Intern (Jan 2027 intake)](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/SINGAPORE/Talent-Acquisition-Intern--Jan-2027-intake-_R0339956) | SINGAPORE, Intern/Trainee (Fixed Term) (Trainee); R0339956; 15 - HSE, REAL ESTATE, SECURITY, PERSONAL ASSISTANCE, MEDICAL WELFARE; Thales DIS (Singapore) Pte. Ltd. |
-| Thales | [Cryptography Bill of Material (CBOM) and Post-Quantum Cryptography (PQC) Internship (6 months full time)](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Praha/Cryptography-Bill-of-Material--CBOM--and-Post-Quantum-Cryptography--PQC--Internship--6-months-full-time-_R0340929-1) | Praha, Intern/Trainee (Fixed Term) (Trainee); R0340929; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales DIS Czech Republic s.r.o. |
-| Thales | [STAGE MARKETING / DÉVELOPPEMENT DES ACTIVITES SERVICES (H/F)](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Charleroi/Stagiaire-Marketing---Analyse-de-march_R0348434) | Charleroi, Intern/Trainee (Fixed Term) (Trainee); R0348434; 02 - STRATEGY, MARKETING, SALES; Thales Alenia Space Belgium |
-| Thales | [Industrialization & Maintenance Intern](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Singapore/Industrialization---Maintenance-Intern_R0340756) | Singapore, Intern/Trainee (Fixed Term) (Trainee); R0340756; 15 - HSE, REAL ESTATE, SECURITY, PERSONAL ASSISTANCE, MEDICAL WELFARE; Thales Solutions Asia Pte. Ltd. |
-| Thales | [Communications Intern (Jan 2027 Intake)](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Singapore/Communications-Intern_R0338806) | Singapore, Intern/Trainee (Fixed Term) (Trainee); R0338806; 14 - COMMUNICATIONS; Thales Solutions Asia Pte. Ltd. |
-| Thales | [STAGE AI-Driven Automation of Satellite Electronic Analyses - LEUVEN](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Leuven/STAGE-AI-Driven-Automation-of-Satellite-Electronic-Analyses---LEUVEN_R0336637) | Leuven, Intern/Trainee (Fixed Term) (Trainee); R0336637; 20 - SOFTWARE; Thales Alenia Space Belgium |
-| Thales | [QML Research Intern](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Singapore/QML-Research-Intern_R0347859) | Singapore, Intern/Trainee (Fixed Term) (Trainee); R0347859; 15 - HSE, REAL ESTATE, SECURITY, PERSONAL ASSISTANCE, MEDICAL WELFARE; Thales Solutions Asia Pte. Ltd. |
-| Thales | [TechPub Intern](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bangalore/TechPub-Intern_R0347993) | Bangalore, Intern/Trainee (Fixed Term) (Trainee); R0347993; 19 - HARDWARE |
-| Thales | [Stage-/afstudeeropdracht - HBO -Thales Naval Game  - Game Artist](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Hengelo/Stage--afstudeeropdracht---HBO--Thales-Naval-Game----Game-Artist_R0310567) | Hengelo, Intern/Trainee (Fixed Term) (Trainee); R0310567; 08 - QUALITY & CUSTOMER SATISFACTION |
-| Thales | [Stage-/afstudeeropdracht - HBO -Thales Naval Game  - Game Developer](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Hengelo/Stage--afstudeeropdracht---HBO--Thales-Naval-Game----Game-Developer_R0310566) | Hengelo, Intern/Trainee (Fixed Term) (Trainee); R0310566; 08 - QUALITY & CUSTOMER SATISFACTION |
-| Thales | [Mechanical Intern](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bangalore/Mechanical-Intern_R0347954) | Bangalore, Intern/Trainee (Fixed Term) (Trainee); R0347954; 19 - HARDWARE |
-| Thales | [Embedded Software Intern](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bangalore/Embedded-Software-Intern_R0347902) | Bangalore, Intern/Trainee (Fixed Term) (Trainee); R0347902; 19 - HARDWARE |
-| Thales | [Hardware Intern](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bangalore/Hardware-Intern_R0347897) | Bangalore, Intern/Trainee (Fixed Term) (Trainee); R0347897; 19 - HARDWARE |
-| Thales | [Software Intern](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bangalore/Software-Intern_R0347867) | Bangalore, Intern/Trainee (Fixed Term) (Trainee); R0347867; 20 - SOFTWARE |
+| Dassault Systemes | [STAGE - Modernisation Solution Authentification (F/H)](https://www.3ds.com/careers/jobs/stage-modernisation-solution-authentification-f-h-550993) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE – Chargé de projet Export Compliance - 2027 (F/H)](https://www.3ds.com/careers/jobs/stage-charge-de-projet-export-compliance-2027-f-h-549100) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [Stage de Recherche sur les Imaginaires Socio-techniques (F/H)](https://www.3ds.com/careers/jobs/stage-de-recherche-sur-les-imaginaires-socio-techniques-f-h-549987) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Chargé de projets RH & IA (F/H)](https://www.3ds.com/careers/jobs/stage-charge-de-projets-rh-ia-f-h-550136) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE- Junior Business Development F/H](https://www.3ds.com/careers/jobs/stage-junior-business-development-f-h-550959) | France, Saint-Cloud |
+| Dassault Systemes | [STAGE - Financial Planning & Analysis (FP&A) (F/H)](https://www.3ds.com/careers/jobs/stage-financial-planning-analysis-fp-a-f-h-549910) | France, Paris |
+| Dassault Systemes | [STAGE - Analyste des partenariats stratégiques - JUIN 2027 (F/H)](https://www.3ds.com/careers/jobs/stage-analyste-des-partenariats-strategiques-juin-2027-f-h-550793) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Marketing & Communication de l'offre de formation (F/H)](https://www.3ds.com/careers/jobs/stage-marketing-communication-de-l-offre-de-formation-f-h-550200) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Fiscaliste (F/H) - Juillet 2027](https://www.3ds.com/careers/jobs/stage-fiscaliste-f-h-juillet-2027-549101) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Analyste des partenariats stratégiques (F/H)](https://www.3ds.com/careers/jobs/stage-analyste-des-partenariats-strategiques-f-h-550794) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Marketing Value Experience (F/H)](https://www.3ds.com/careers/jobs/stage-marketing-value-experience-f-h-550426) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Commercial - DELMIA (F/H)](https://www.3ds.com/careers/jobs/stage-commercial-delmia-f-h-550632) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Prix de transfert - Juillet 2027 (F/H)](https://www.3ds.com/careers/jobs/stage-prix-de-transfert-juillet-2027-f-h-549898) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Développement durable et Business development (F/H)](https://www.3ds.com/careers/jobs/stage-developpement-durable-et-business-development-f-h-550620) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Chargé de Campagnes Marketing Digital (F/H)](https://www.3ds.com/careers/jobs/stage-charge-de-campagnes-marketing-digital-f-h-550621) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Transformation des Processus et des Opérations (F/H)](https://www.3ds.com/careers/jobs/stage-transformation-des-processus-et-des-operations-f-h-550550) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Gouvernance des plateformes de messagerie (F/H)](https://www.3ds.com/careers/jobs/stage-gouvernance-des-plateformes-de-messagerie-f-h-550506) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE – Analyste FP&A (F/H)](https://www.3ds.com/careers/jobs/stage-analyste-fp-a-f-h-549786) | France, Paris |
+| Dassault Systemes | [STAGE - Graphiste F/H](https://www.3ds.com/careers/jobs/stage-graphiste-f-h-550483) | France, Saint-Cloud |
+| Dassault Systemes | [STAGE – Spécialiste de la gestion des rémunérations - Ventes & Services EMEA (F/H)](https://www.3ds.com/careers/jobs/stage-specialiste-de-la-gestion-des-remunerations-ventes-services-emea-f-h-550162) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - User Experience Génèrative via un companion Virtuel (F/H)](https://www.3ds.com/careers/jobs/stage-user-experience-generative-via-un-companion-virtuel-f-h-549936) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Chargé de programme Marketing (F/H)](https://www.3ds.com/careers/jobs/stage-charge-de-programme-marketing-f-h-550399) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Chargé de communication digitale (F/H)](https://www.3ds.com/careers/jobs/stage-charge-de-communication-digitale-f-h-550194) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE – Chargé de projets SIRH & Processus RH (F/H)](https://www.3ds.com/careers/jobs/stage-charge-de-projets-sirh-processus-rh-f-h-550323) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE- Développement commercial (F/H)](https://www.3ds.com/careers/jobs/stage-developpement-commercial-f-h-550269) | France, Vélizy Villacoublay |
+| Dassault Systemes | [STAGE - Outillage des processus de gestion de projet - Aéronautique  (F/H)](https://www.3ds.com/careers/jobs/stage-outillage-des-processus-de-gestion-de-projet-aeronautique-f-h-549921) | France, Colomiers |
+| Dassault Systemes | [STAGE - Contrôle interne et risque (F/H)](https://www.3ds.com/careers/jobs/stage-controle-interne-et-risque-f-h-549988) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE – Assistant Relations Presse et Communication (F/H)](https://www.3ds.com/careers/jobs/stage-assistant-relations-presse-et-communication-f-h-549804) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Opérations juridiques (F/H)](https://www.3ds.com/careers/jobs/stage-operations-juridiques-f-h-549488) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Rédacteur Technique - DELMIA (F/H)](https://www.3ds.com/careers/jobs/stage-redacteur-technique-delmia-f-h-549947) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE – Conformité au Cyber Resilience Act via 3DEXPERIENCE (F/H)](https://www.3ds.com/careers/jobs/stage-conformite-au-cyber-resilience-act-via-3dexperience-f-h-549207) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE – Acheteur prestations intellectuelles (F/H)](https://www.3ds.com/careers/jobs/stage-acheteur-prestations-intellectuelles-f-h-549771) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Commercial Junior - Automobile (F/H)](https://www.3ds.com/careers/jobs/stage-commercial-junior-automobile-f-h-550062) | France, Meudon La Foret |
+| Dassault Systemes | [STAGE - Ingénieur Consultant (F/H) - Avant-vente/ Après-vente (Systems Engineering)](https://www.3ds.com/careers/jobs/stage-ingenieur-consultant-f-h-avant-vente-apres-vente-systems-engineering-549960) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Ingénieur Consultant (F/H) - Avant-vente/ Après-vente (CATIA, VR)](https://www.3ds.com/careers/jobs/stage-ingenieur-consultant-f-h-avant-vente-apres-vente-catia-vr-549961) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Chargé d'affaires publiques et réglementaires (F/H)](https://www.3ds.com/careers/jobs/stage-charge-d-affaires-publiques-et-reglementaires-f-h-549907) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Assistant Chef de Projet Solutions Industrielles (F/H)](https://www.3ds.com/careers/jobs/stage-assistant-chef-de-projet-solutions-industrielles-f-h-549811) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Chef de projet marketing digital (F/H)](https://www.3ds.com/careers/jobs/stage-chef-de-projet-marketing-digital-f-h-549797) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE – Analyste Business & Stratégie Grands Comptes (F/H)](https://www.3ds.com/careers/jobs/stage-analyste-business-strategie-grands-comptes-f-h-549707) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Chargé de Marketing Operations & Lead Management (F/H)](https://www.3ds.com/careers/jobs/stage-charge-de-marketing-operations-lead-management-f-h-549798) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Chargé de marketing (F/H)](https://www.3ds.com/careers/jobs/stage-charge-de-marketing-f-h-548955) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Ingénieur technico-commercial CATIA (F/H) - Aix-en-Provence](https://www.3ds.com/careers/jobs/stage-ingenieur-technico-commercial-catia-f-h-aix-en-provence-549246) | France, Aix en Provence |
+| Dassault Systemes | [STAGE - Assistant Tech-Sales (F/H)](https://www.3ds.com/careers/jobs/stage-assistant-tech-sales-f-h-549411) | France, Paris |
+| Dassault Systemes | [STAGE – Analyste en gestion des risques - GRC (F/H)](https://www.3ds.com/careers/jobs/stage-analyste-en-gestion-des-risques-grc-f-h-549514) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Chargé de Planification Stratégique (F/H)](https://www.3ds.com/careers/jobs/stage-charge-de-planification-strategique-f-h-549714) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Ingénieur Avant-vente CATIA AI Engineering (F/H)](https://www.3ds.com/careers/jobs/stage-ingenieur-avant-vente-catia-ai-engineering-f-h-549698) | France, Aix en Provence |
+| Dassault Systemes | [STAGE – Chargé de communication interne et projets RSE (F/H)](https://www.3ds.com/careers/jobs/stage-charge-de-communication-interne-et-projets-rse-f-h-549503) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Construction d’un modèle de décision médicale partagée en intégrant le jumeau numérique/virtuel du patient (F/H)](https://www.3ds.com/careers/jobs/stage-construction-d-un-modele-de-decision-medicale-partagee-en-integrant-le-jumeau-numerique-virtuel-du-patient-f-h-549383) | France, Valbonne |
+| Dassault Systemes | [STAGE – Communication Marque Employeur (F/H)](https://www.3ds.com/careers/jobs/stage-communication-marque-employeur-f-h-549331) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE – Marketing opérationnel & digital (F/H)](https://www.3ds.com/careers/jobs/stage-marketing-operationnel-digital-f-h-549191) | France, Meudon La Foret |
+| Dassault Systemes | [STAGE - Business Developper (F/H)](https://www.3ds.com/careers/jobs/stage-business-developper-f-h-549188) | France, Meudon La Foret |
+| Dassault Systemes | [STAGE - Fiscaliste (F/H)](https://www.3ds.com/careers/jobs/stage-fiscaliste-f-h-549045) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE – Chargé de Marketing & Innovation 3DEXPERIENCE Lab (F/H)](https://www.3ds.com/careers/jobs/stage-charge-de-marketing-innovation-3dexperience-lab-f-h-549040) | France, Vélizy-Villacoublay |
+| Societe Generale | [STAGE - CONSEILLER CLIENTELE ESSENTIEL](https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-essentiel-829-fr) | Marseille, France |
+| Societe Generale | [STAGE - CONSEILLER CLIENTELE ESSENTIEL](https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-essentiel-779-fr) | Marseille, France |
+| Societe Generale | [Stage conseiller clientèle particulier](https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-particulier-476-fr) | Perpignan, France |
+| Societe Generale | [STAGE ASSISTANT BANQUIER PATRIMONIAL](https://careers.societegenerale.com/offres-d-emploi/stage-assistant-banquier-patrimonial-735-fr) | Lyon, France |
+| Societe Generale | [STAGE - CONSEILLER CLIENTELE ESSENTIEL](https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-essentiel-737-fr) | Paris, France |
+| Societe Generale | [STAGE - CONSEILLER CLIENTELE ESSENTIEL](https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-essentiel-786-fr) | Saint-Denis – France, France |
+| Societe Generale | [STAGE - CONSEILLER CLIENTELE ESSENTIEL](https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-essentiel-782-fr) | Meaux, France |
+
+### Outside France - 288 (sample below)
+
+| Company | Title | Location |
+|---|---|---|
+| Dassault Systemes | [STAGE : Équipe du soutien technique à la clientèle INTERNSHIP: Technical Customer Support Team](https://www.3ds.com/careers/jobs/stage-equipe-du-soutien-technique-a-la-clientele-internship-technical-customer-support-team-550888) | Canada, QC, Montreal |
+| Dassault Systemes | [Software Consultant Intern](https://www.3ds.com/careers/jobs/software-consultant-intern-550801) | Poland, Krakow |
+| Dassault Systemes | [INTERNSHIP - V+R Scientist](https://www.3ds.com/careers/jobs/internship-v-r-scientist-550894) | United States, CA, San Diego |
+| Dassault Systemes | [INTERNSHIP: Industry Process Consultant](https://www.3ds.com/careers/jobs/internship-industry-process-consultant-550909) | United States, OH, Mason |
+| Dassault Systemes | [INTERNSHIP - LATAM Commercial Excellence](https://www.3ds.com/careers/jobs/internship-latam-commercial-excellence-549623) | Brazil, SP, Sao Paulo |
+| Dassault Systemes | [INTERNSHIP - Data Science](https://www.3ds.com/careers/jobs/internship-data-science-550524) | United States, MA, Waltham |
+| Dassault Systemes | [INTERNSHIP: Advocacy Marketing (Jan. '27)](https://www.3ds.com/careers/jobs/internship-advocacy-marketing-jan-27-550253) | United States, MA, Waltham |
+| Dassault Systemes | [Intern (m/f/d) – AI-Driven Optimization & Generative 3D MODSIM (Master's Thesis Option)](https://www.3ds.com/careers/jobs/intern-m-f-d-ai-driven-optimization-generative-3d-modsim-master-s-thesis-option-550790) | Germany, Hamburg |
+| Dassault Systemes | [Intern (m/f/d) AI Development Engineer](https://www.3ds.com/careers/jobs/intern-m-f-d-ai-development-engineer-550622) | Germany, Munich |
+| Dassault Systemes | [Intern (m/f/d) – AI-Driven Optimization & Generative 3D MODSIM (Master's Thesis Option)](https://www.3ds.com/careers/jobs/intern-m-f-d-ai-driven-optimization-generative-3d-modsim-master-s-thesis-option-550700) | Germany, Karlsruhe |
+| Dassault Systemes | [INTERNSHIP - CFD QA Software Engineer](https://www.3ds.com/careers/jobs/internship-cfd-qa-software-engineer-550213) | United States, MA, Waltham |
+| Dassault Systemes | [IT Support Intern](https://www.3ds.com/careers/jobs/it-support-intern-550516) | Italy, MI, Segrate |
+| Dassault Systemes | [INTERNSHIP - BIOVIA Social](https://www.3ds.com/careers/jobs/internship-biovia-social-550124) | United States, CA, San Diego |
+| Dassault Systemes | [INTERNSHIP - LATAM Project Management](https://www.3ds.com/careers/jobs/internship-latam-project-management-549507) | Brazil, SP, Sao Paulo |
+| Dassault Systemes | [AI & Supply Chain Optimization Intern](https://www.3ds.com/careers/jobs/ai-supply-chain-optimization-intern-549235) | Netherlands, 's-Hertogenbosch |
 

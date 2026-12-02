@@ -2,14 +2,8 @@
   "boards": {
     "board.html": {
       "board": "Stage Watch",
-      "foreign_count": 679,
+      "foreign_count": 663,
       "foreign_sample": [
-        {
-          "company": "Datadog",
-          "location": "New York, New York, USA",
-          "title": "Research Science Intern (PhD)",
-          "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916"
-        },
         {
           "company": "Datadog",
           "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
@@ -18,81 +12,87 @@
         },
         {
           "company": "Datadog",
+          "location": "New York, New York, USA",
+          "title": "Research Science Intern (PhD)",
+          "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916"
+        },
+        {
+          "company": "Datadog",
           "location": "Madrid, Spain",
           "title": "Software Engineering Intern",
           "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161"
-        },
-        {
-          "company": "Criteo",
-          "location": "Sao-Paulo, Brazil",
-          "title": "Account Strategist Intern",
-          "url": "https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Sao-Paulo/Account-Strategist-Intern_r21418"
-        },
-        {
-          "company": "Criteo",
-          "location": "Barcelona, Spain",
-          "title": "Sales Excellence Intern (start date January)",
-          "url": "https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Barcelona/Sales-Excellence-Intern_r21250"
-        },
-        {
-          "company": "Criteo",
-          "location": "Barcelona, Spain",
-          "title": "Business Intelligence Analyst Intern",
-          "url": "https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Barcelona/BI-Analyst-Intern_r21068"
-        },
-        {
-          "company": "Criteo",
-          "location": "Barcelona, Spain",
-          "title": "Business Intelligence Analyst Intern",
-          "url": "https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Barcelona/BI-Analyst-Intern_r21147"
-        },
-        {
-          "company": "Criteo",
-          "location": "London, United Kingdom",
-          "title": "Commercial Intern – SDR & Demand Support",
-          "url": "https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/London/Commercial-Intern---SDR---Demand-Support_r21216"
-        },
-        {
-          "company": "Criteo",
-          "location": "Barcelona, Spain",
-          "title": "Data Analyst Intern",
-          "url": "https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Barcelona/Data-Analyst-Intern_r21329"
-        },
-        {
-          "company": "Criteo",
-          "location": "Barcelona, Spain",
-          "title": "Sales Strategy Analyst Intern",
-          "url": "https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Barcelona/Sales-Strategy-Analyst-Intern_r21328"
-        },
-        {
-          "company": "Criteo",
-          "location": "Barcelona, Spain",
-          "title": "AI Data Analyst Intern",
-          "url": "https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Barcelona/AI-Data-Analyst-Intern_r21323"
-        },
-        {
-          "company": "Criteo",
-          "location": "Barcelona, Spain",
-          "title": "Account Strategist Intern Northern Europe - Dutch or Nordic speaker",
-          "url": "https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Barcelona/Account-Strategist-Intern-Northern-Europe---Dutch-or-Nordic-speaker_r21059"
-        },
-        {
-          "company": "Criteo",
-          "location": "Barcelona, Spain",
-          "title": "Account Strategist Intern Italy & Iberia",
-          "url": "https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Barcelona/Account-Strategist-Intern-Italy---Iberia_r21166"
-        },
-        {
-          "company": "Criteo",
-          "location": "Barcelona, Spain",
-          "title": "Account Strategist Intern Northern Europe- start date January 2027",
-          "url": "https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Barcelona/Account-Strategist-Intern-Northern-Europe_r21058"
         },
         {
           "company": "Sentry",
           "location": "Vienna, Austria",
           "title": "Software Engineer, Intern (Summer 2027)",
           "url": "https://jobs.ashbyhq.com/sentry/fa522ac5-fc9f-4ce1-a191-842496a235a2"
+        },
+        {
+          "company": "MongoDB",
+          "location": "New York City",
+          "title": "2027 - AI and People Transformation Intern, NYC",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8346138"
+        },
+        {
+          "company": "MongoDB",
+          "location": "San Francisco",
+          "title": "2027 - Finance Intern, San Francisco",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8346144"
+        },
+        {
+          "company": "MongoDB",
+          "location": "Austin; New York City; San Francisco",
+          "title": "2027 - Software Engineering Intern, AMER",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8209134"
+        },
+        {
+          "company": "MongoDB",
+          "location": "Dublin",
+          "title": "2027 - Software Engineer Intern, Dublin - 6 Month Internship",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8258279"
+        },
+        {
+          "company": "MongoDB",
+          "location": "Dublin",
+          "title": "2027 - Summer Software Engineer Intern, Dublin",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8267099"
+        },
+        {
+          "company": "MongoDB",
+          "location": "New York City",
+          "title": "2027 - Tax Intern, New York City",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8301842"
+        },
+        {
+          "company": "Snowflake",
+          "location": "CH-Zurich-Observe",
+          "title": "Software Engineer Intern - Zurich (2027)",
+          "url": "https://jobs.ashbyhq.com/snowflake/26a0ae52-97a6-4a46-9216-3c382570d89b"
+        },
+        {
+          "company": "Snowflake",
+          "location": "Fins Only-DE-Munich-MSO",
+          "title": "SDR Intern - Munich ",
+          "url": "https://jobs.ashbyhq.com/snowflake/a4753822-7581-4cf3-8fcc-856f54d684b0"
+        },
+        {
+          "company": "Snowflake",
+          "location": "DE-Berlin-Trion Building",
+          "title": "Software Engineer Intern - Berlin (2027)",
+          "url": "https://jobs.ashbyhq.com/snowflake/ab028e3c-c1cf-4455-8915-8e4e6b0cc9e8"
+        },
+        {
+          "company": "Snowflake",
+          "location": "PL-Warsaw-Lixa C",
+          "title": "Software Engineer Intern AI/ML - Warsaw (2027)",
+          "url": "https://jobs.ashbyhq.com/snowflake/418a8f32-1658-47d9-9450-ed3a6e947215"
+        },
+        {
+          "company": "Snowflake",
+          "location": "US-CA-Menlo Park",
+          "title": "Product Management Intern (Summer 2027)",
+          "url": "https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf"
         }
       ],
       "non_tech": [
@@ -102,27 +102,6 @@
           "location": "Paris, France",
           "title": "Applied Science Intern",
           "url": "https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440"
-        },
-        {
-          "company": "Criteo",
-          "is_new": false,
-          "location": "Paris, France",
-          "title": "Sales Manager Intern (start January 2027)",
-          "url": "https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Paris/Sales-Manager-Intern--start-January-2027-_r21413"
-        },
-        {
-          "company": "Criteo",
-          "is_new": false,
-          "location": "Paris, France",
-          "title": "CSR (Sustainability) Internship",
-          "url": "https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Paris/CSR--Sustainability--Internship_r21190"
-        },
-        {
-          "company": "Criteo",
-          "is_new": false,
-          "location": "Paris, France",
-          "title": "Research Intern",
-          "url": "https://criteo.wd3.myworkdayjobs.com/en-US/Criteo_Career_Site/job/Paris/Research-Intern_r19935"
         },
         {
           "company": "Scaleway",
@@ -147,7 +126,7 @@
         },
         {
           "company": "Scaleway",
-          "is_new": true,
+          "is_new": false,
           "location": "Paris",
           "title": "Scaleway x Mines Paris (MSIT)",
           "url": "https://jobs.lever.co/scaleway/28f9f071-88f0-434e-bbc1-513f1350935a"
@@ -218,6 +197,20 @@
         {
           "company": "Amazon / AWS",
           "is_new": false,
+          "location": "Brétigny-sur-Orge, Ile-de-France, FRA",
+          "title": "Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027",
+          "url": "https://www.amazon.jobs/en/jobs/10575606/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
+        },
+        {
+          "company": "Amazon / AWS",
+          "is_new": false,
+          "location": "Lauwin-Planque, Hauts-de-France, FRA",
+          "title": "Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027",
+          "url": "https://www.amazon.jobs/en/jobs/10575484/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
+        },
+        {
+          "company": "Amazon / AWS",
+          "is_new": false,
           "location": "Boves, Hauts-de-France, FRA",
           "title": "Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027",
           "url": "https://www.amazon.jobs/en/jobs/10575610/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
@@ -235,20 +228,6 @@
           "location": "Beauchamp, Ile-de-France, FRA",
           "title": "Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027",
           "url": "https://www.amazon.jobs/en/jobs/10574522/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
-        },
-        {
-          "company": "Amazon / AWS",
-          "is_new": false,
-          "location": "Brétigny-sur-Orge, Ile-de-France, FRA",
-          "title": "Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027",
-          "url": "https://www.amazon.jobs/en/jobs/10575606/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
-        },
-        {
-          "company": "Amazon / AWS",
-          "is_new": false,
-          "location": "Lauwin-Planque, Hauts-de-France, FRA",
-          "title": "Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027",
-          "url": "https://www.amazon.jobs/en/jobs/10575484/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
         },
         {
           "company": "Amazon / AWS",
@@ -293,8 +272,8 @@
           "url": "https://www.amazon.jobs/en/jobs/10587751/aws-commercial-sales-internship"
         }
       ],
-      "non_tech_total": 28,
-      "stamp": "2026-12-01",
+      "non_tech_total": 25,
+      "stamp": "2026-12-02",
       "unknown_location": [
         {
           "company": "Cloudflare",
@@ -346,60 +325,25 @@
           "url": "https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211"
         },
         {
-          "company": "Red Hat",
-          "is_new": true,
-          "location": "Brasilia---MSO, R-059111",
-          "title": "Cloud Services Intern",
-          "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Brasilia---MSO/Cloud-Services-Intern_R-059111"
-        },
-        {
-          "company": "Red Hat",
-          "is_new": false,
-          "location": "Buenos-Aires, R-059102",
-          "title": "Business Analyst Intern",
-          "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Buenos-Aires/Business-Analyst-Intern_R-059102"
-        },
-        {
-          "company": "Red Hat",
-          "is_new": false,
-          "location": "Bogota, R-059094",
-          "title": "Cloud Services Intern",
-          "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Bogota/Cloud-Services-Intern_R-059094"
-        },
-        {
-          "company": "Red Hat",
-          "is_new": false,
-          "location": "Bogota, R-059095",
-          "title": "Tech Sales Intern",
-          "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Bogota/Tech-Sales-Intern_R-059095-1"
-        },
-        {
-          "company": "Red Hat",
-          "is_new": false,
-          "location": "Santiago, R-059108",
-          "title": "Cloud Services Intern",
-          "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Santiago/Cloud-Services-Intern_R-059108"
-        },
-        {
-          "company": "Red Hat",
-          "is_new": false,
-          "location": "Santiago, R-059107",
-          "title": "Tech Sales Intern",
-          "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Santiago/Tech-Sales-Intern_R-059107"
-        },
-        {
           "company": "IBM",
           "is_new": false,
           "location": "Heredia, CR",
           "title": "Contractor Fulfillment Specialist - Internship",
           "url": "https://careers.ibm.com/careers/JobDetail?jobId=139962"
+        },
+        {
+          "company": "IBM",
+          "is_new": true,
+          "location": "Heredia, CR",
+          "title": "Technology Lifecycle Services - Programmer (IBMi) Intern",
+          "url": "https://careers.ibm.com/careers/JobDetail?jobId=134965"
         }
       ],
-      "unknown_location_total": 14
+      "unknown_location_total": 9
     },
     "board2.html": {
       "board": "French Tech Watch",
-      "foreign_count": 58,
+      "foreign_count": 57,
       "foreign_sample": [
         {
           "company": "Back Market",
@@ -438,46 +382,10 @@
           "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Manila-Metro-Manila/Software-QA-Engineering-Intern_R29236"
         },
         {
-          "company": "Murex",
-          "location": "Mexico, JR103192; Intern",
-          "title": "Test Engineer Intern",
-          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Mexico/Test-Engineer-Intern-2_JR103192"
-        },
-        {
-          "company": "Murex",
-          "location": "Mexico, JR103207; Intern",
-          "title": "Operations Intern",
-          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Mexico/Operations-Intern-2_JR103207"
-        },
-        {
-          "company": "Murex",
-          "location": "Tunis, JR103123; Intern",
-          "title": "INTERNSHIP TUNIS -  Functional Product Engineer",
-          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Tunis/EVERGREEN-INTERNSHIP-TUNIS---CS-Functional-Product_JR103123"
-        },
-        {
-          "company": "Murex",
-          "location": "Toronto, JR103273; Intern",
-          "title": "Trading Domain Functional Intern",
-          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Toronto/Trading-Domain-Functional-Intern_JR103273"
-        },
-        {
           "company": "Sopra Steria",
           "location": "Nieuwegein, nl",
           "title": "Stage interne communicatie ",
           "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163274005"
-        },
-        {
-          "company": "Sopra Steria",
-          "location": "Assago, it",
-          "title": "Internal communication internship",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000161271855"
-        },
-        {
-          "company": "Sopra Steria",
-          "location": "Leudelange, lu",
-          "title": "IT Resilience & Development Internship",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000161044099"
         },
         {
           "company": "Sopra Steria",
@@ -490,6 +398,42 @@
           "location": "Nieuwegein, nl",
           "title": "Stage video- en contentcreatie ",
           "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000158326163"
+        },
+        {
+          "company": "Sopra Steria",
+          "location": "ASSAGO, it",
+          "title": " Senior Data Management Specialist",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000158096119"
+        },
+        {
+          "company": "Sopra Steria",
+          "location": "Katowice, pl",
+          "title": "Internship Application (Katowice)",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000150602639"
+        },
+        {
+          "company": "Sopra Steria",
+          "location": "Singapore, sg",
+          "title": "HR Recruiter Intern ",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000145670589"
+        },
+        {
+          "company": "Sopra Steria",
+          "location": "Hamburg, de",
+          "title": "Praktikum Softwareentwicklung - Industriepraktikum Universität Hamburg",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000103502740"
+        },
+        {
+          "company": "Alten",
+          "location": "Dakar, sn",
+          "title": "Consultant Support FAI",
+          "url": "https://jobs.smartrecruiters.com/alten/744000163278759"
+        },
+        {
+          "company": "Alten",
+          "location": "Dakar, sn",
+          "title": "Consultant Résiliation ",
+          "url": "https://jobs.smartrecruiters.com/alten/744000161782859"
         }
       ],
       "non_tech": [
@@ -859,6 +803,20 @@
         },
         {
           "company": "Alten",
+          "is_new": true,
+          "location": "Saint-Herblain, fr",
+          "title": "STAGE - Chargé de recrutement (H/F)",
+          "url": "https://jobs.smartrecruiters.com/alten/744000164769325"
+        },
+        {
+          "company": "Alten",
+          "is_new": true,
+          "location": "Grenoble, fr",
+          "title": "Stage - Ingénierie Documentaire (H/F)",
+          "url": "https://jobs.smartrecruiters.com/alten/744000164544689"
+        },
+        {
+          "company": "Alten",
           "is_new": false,
           "location": "Toulouse, fr",
           "title": "STAGE - Consultant RSE (H/F)",
@@ -898,1132 +856,845 @@
           "location": "Sèvres, fr",
           "title": "Stage fin d'étude - Chargé d’affaires logistique/supply chain – énergie/nucléaire - 6 mois H/F",
           "url": "https://jobs.smartrecruiters.com/alten/744000160161160"
-        },
-        {
-          "company": "Alten",
-          "is_new": false,
-          "location": "Grenoble, fr",
-          "title": "Stage Qualité RH (H/F)",
-          "url": "https://jobs.smartrecruiters.com/alten/744000159316664"
-        },
-        {
-          "company": "Alten",
-          "is_new": false,
-          "location": "Toulouse, fr",
-          "title": "Internship Offer – Product Owner (Project Management Tool)",
-          "url": "https://jobs.smartrecruiters.com/alten/744000131167400"
         }
       ],
-      "non_tech_total": 87,
-      "stamp": "2026-12-01",
+      "non_tech_total": 85,
+      "stamp": "2026-12-02",
       "unknown_location": [
         {
-          "company": "Murex",
-          "is_new": false,
-          "location": "Santiago, JR103328; Intern",
-          "title": "Test Engineering Internship",
-          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Santiago/Test-Engineering-Intern_JR103328"
-        },
-        {
-          "company": "Murex",
-          "is_new": false,
-          "location": "Santiago, JR103430; Intern",
-          "title": "PAC (Production and Architecture) Internship",
-          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Santiago/PAC--Production-and-Architecture--Intership_JR103430"
-        },
-        {
-          "company": "Murex",
-          "is_new": false,
-          "location": "Santiago, JR103431; Intern",
-          "title": "Risk Internship",
-          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Santiago/Risk-Consultant_JR103431"
-        },
-        {
-          "company": "Murex",
-          "is_new": false,
-          "location": "Santiago, JR103438; Intern",
-          "title": "Finance Internship",
-          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Santiago/Finance-Intern_JR103438"
-        },
-        {
-          "company": "Murex",
-          "is_new": false,
-          "location": "Santiago, JR103329; Intern",
-          "title": "Operations Internship",
-          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Santiago/Operations-Internship_JR103329"
-        },
-        {
-          "company": "Murex",
-          "is_new": false,
-          "location": "Santiago, JR103327; Intern",
-          "title": "Integrations Internship",
-          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Santiago/Integrations-Internship_JR103327"
-        },
-        {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "ROUBAIX",
           "title": "Stage Talent Acquisition Specialist Industry H/F/N",
           "url": "https://careers.ovhcloud.com/job/ROUBAIX-Stage-Talent-Acquisition-Specialist-Industry-HFN-59100/1453958133/"
         },
         {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "ROUBAIX",
           "title": "Stage - Office Manager City H/F/N",
           "url": "https://careers.ovhcloud.com/job/ROUBAIX-Stage-Office-Manager-City-HFN-59100/1451369233/"
         },
         {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "CROIX",
           "title": "Stage - Chef de projet documentation industrielle H/F/N",
           "url": "https://careers.ovhcloud.com/job/CROIX-Stage-Chef-de-projet-documentation-industrielle-HFN-59170/1449283133/"
         },
         {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
           "title": "STAGE ( 4-6 mois)Développeur Logiciel H/F/N",
           "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%28-4-6-mois%29D%C3%A9veloppeur-Logiciel-HFN-QC-H3A-2N4/1457360133/"
         },
         {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
           "title": "STAGE (4-6 mois) Ingénieur Logiciel",
           "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%284-6-mois%29-Ing%C3%A9nieur-Logiciel-QC-H3A-2N4/1456987433/"
         },
         {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
           "title": "STAGE ( 4-6mois) Ingénieur Logiciel H/F/N",
           "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%28-4-6mois%29-Ing%C3%A9nieur-Logiciel-HFN-QC-H3A-2N4/1457011033/"
         },
         {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
           "title": "STAGE Représentant des ventes",
           "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-Repr%C3%A9sentant-des-ventes-QC-H3A-2N4/1459899233/"
         },
         {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "ROUBAIX",
           "title": "Compensation Specialist H/F/N",
           "url": "https://careers.ovhcloud.com/job/ROUBAIX-Compensation-Specialist-HFN-59100/1460300533/"
         },
         {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
           "title": "STAGE International Marketing Coordinator",
           "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-International-Marketing-Coordinator-QC-H3A-2N4/1459894633/"
         },
         {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "ROUBAIX",
           "title": "Stage - Développeur FullStack & IA appliquée au test F/H/N",
           "url": "https://careers.ovhcloud.com/job/ROUBAIX-Stage-D%C3%A9veloppeur-FullStack-&-IA-appliqu%C3%A9e-au-test-FHN-59100/1450224733/"
         },
         {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "CROIX",
           "title": "STAGE fin d'études - Ingénieur R&D refroidissement liquide/diphasique H/F/N",
           "url": "https://careers.ovhcloud.com/job/CROIX-STAGE-fin-d&apos;%C3%A9tudes-Ing%C3%A9nieur-R&D-refroidissement-liquidediphasique-HFN-59170/1448204533/"
         },
         {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "ROUBAIX",
           "title": "Industrial Lean Officer H/F/N",
           "url": "https://careers.ovhcloud.com/job/ROUBAIX-Industrial-Lean-Officer-HFN-59100/1449308133/"
         },
         {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
           "title": "STAGE (4-6 mois) Ingénieur Logiciel",
           "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%284-6-mois%29-Ing%C3%A9nieur-Logiciel-QC-H3A-2N4/1458215733/"
         },
         {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "K%C3%96LN",
           "title": "Internship HR/Office Manager (m/f/x) - 3 Monate",
           "url": "https://careers.ovhcloud.com/job/K%C3%96LN-Internship-HROffice-Manager-%28mfx%29-3-Monate-50825/1398232533/"
-        },
-        {
-          "company": "Siemens",
-          "is_new": false,
-          "location": "",
-          "title": "Fresh Graduate Engineer - Internship (Omani National) @Siemens Mobility Oman",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/522447"
-        },
-        {
-          "company": "Siemens",
-          "is_new": true,
-          "location": "",
-          "title": "Strategic Student Program: Digital Enterprise Software Applications Internship (Summer 2027, GSCS)",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527491"
-        },
-        {
-          "company": "Siemens",
-          "is_new": true,
-          "location": "",
-          "title": "Strategic Student Program: Thermo-Mechanical Product Engineering Internship (Spring 2027, SIM STS)",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/521261"
         }
       ],
-      "unknown_location_total": 23
+      "unknown_location_total": 14
     },
     "board3.html": {
       "board": "Defence, Finance & Silicon Watch",
-      "foreign_count": 570,
+      "foreign_count": 288,
       "foreign_sample": [
         {
-          "company": "Thales",
-          "location": "Singapore, Intern/Trainee (Fixed Term) (Trainee); R0345662; 15 - HSE, REAL ESTATE, SECURITY, PERSONAL ASSISTANCE, MEDICAL WELFARE; Thales DIS (Singapore) Pte. Ltd.",
-          "title": "IT Security Intern – Process Automation & Analytics",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Singapore/IT-Security-Intern---Process-Automation---Analytics_R0345662"
+          "company": "Dassault Systemes",
+          "location": "Canada, QC, Montreal",
+          "title": "STAGE : Équipe du soutien technique à la clientèle INTERNSHIP: Technical Customer Support Team",
+          "url": "https://www.3ds.com/careers/jobs/stage-equipe-du-soutien-technique-a-la-clientele-internship-technical-customer-support-team-550888"
         },
         {
-          "company": "Thales",
-          "location": "SINGAPORE, Intern/Trainee (Fixed Term) (Trainee); R0339956; 15 - HSE, REAL ESTATE, SECURITY, PERSONAL ASSISTANCE, MEDICAL WELFARE; Thales DIS (Singapore) Pte. Ltd.",
-          "title": "Talent Acquisition Intern (Jan 2027 intake)",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/SINGAPORE/Talent-Acquisition-Intern--Jan-2027-intake-_R0339956"
+          "company": "Dassault Systemes",
+          "location": "Poland, Krakow",
+          "title": "Software Consultant Intern",
+          "url": "https://www.3ds.com/careers/jobs/software-consultant-intern-550801"
         },
         {
-          "company": "Thales",
-          "location": "Praha, Intern/Trainee (Fixed Term) (Trainee); R0340929; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales DIS Czech Republic s.r.o.",
-          "title": "Cryptography Bill of Material (CBOM) and Post-Quantum Cryptography (PQC) Internship (6 months full time)",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Praha/Cryptography-Bill-of-Material--CBOM--and-Post-Quantum-Cryptography--PQC--Internship--6-months-full-time-_R0340929-1"
+          "company": "Dassault Systemes",
+          "location": "United States, CA, San Diego",
+          "title": "INTERNSHIP - V+R Scientist",
+          "url": "https://www.3ds.com/careers/jobs/internship-v-r-scientist-550894"
         },
         {
-          "company": "Thales",
-          "location": "Charleroi, Intern/Trainee (Fixed Term) (Trainee); R0348434; 02 - STRATEGY, MARKETING, SALES; Thales Alenia Space Belgium",
-          "title": "STAGE MARKETING / DÉVELOPPEMENT DES ACTIVITES SERVICES (H/F)",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Charleroi/Stagiaire-Marketing---Analyse-de-march_R0348434"
+          "company": "Dassault Systemes",
+          "location": "United States, OH, Mason",
+          "title": "INTERNSHIP: Industry Process Consultant",
+          "url": "https://www.3ds.com/careers/jobs/internship-industry-process-consultant-550909"
         },
         {
-          "company": "Thales",
-          "location": "Singapore, Intern/Trainee (Fixed Term) (Trainee); R0340756; 15 - HSE, REAL ESTATE, SECURITY, PERSONAL ASSISTANCE, MEDICAL WELFARE; Thales Solutions Asia Pte. Ltd.",
-          "title": "Industrialization & Maintenance Intern",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Singapore/Industrialization---Maintenance-Intern_R0340756"
+          "company": "Dassault Systemes",
+          "location": "Brazil, SP, Sao Paulo",
+          "title": "INTERNSHIP - LATAM Commercial Excellence",
+          "url": "https://www.3ds.com/careers/jobs/internship-latam-commercial-excellence-549623"
         },
         {
-          "company": "Thales",
-          "location": "Singapore, Intern/Trainee (Fixed Term) (Trainee); R0338806; 14 - COMMUNICATIONS; Thales Solutions Asia Pte. Ltd.",
-          "title": "Communications Intern (Jan 2027 Intake)",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Singapore/Communications-Intern_R0338806"
+          "company": "Dassault Systemes",
+          "location": "United States, MA, Waltham",
+          "title": "INTERNSHIP - Data Science",
+          "url": "https://www.3ds.com/careers/jobs/internship-data-science-550524"
         },
         {
-          "company": "Thales",
-          "location": "Leuven, Intern/Trainee (Fixed Term) (Trainee); R0336637; 20 - SOFTWARE; Thales Alenia Space Belgium",
-          "title": "STAGE AI-Driven Automation of Satellite Electronic Analyses - LEUVEN",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Leuven/STAGE-AI-Driven-Automation-of-Satellite-Electronic-Analyses---LEUVEN_R0336637"
+          "company": "Dassault Systemes",
+          "location": "United States, MA, Waltham",
+          "title": "INTERNSHIP: Advocacy Marketing (Jan. '27)  ",
+          "url": "https://www.3ds.com/careers/jobs/internship-advocacy-marketing-jan-27-550253"
         },
         {
-          "company": "Thales",
-          "location": "Singapore, Intern/Trainee (Fixed Term) (Trainee); R0347859; 15 - HSE, REAL ESTATE, SECURITY, PERSONAL ASSISTANCE, MEDICAL WELFARE; Thales Solutions Asia Pte. Ltd.",
-          "title": "QML Research Intern",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Singapore/QML-Research-Intern_R0347859"
+          "company": "Dassault Systemes",
+          "location": "Germany, Hamburg",
+          "title": "Intern (m/f/d) – AI-Driven Optimization & Generative 3D MODSIM (Master's Thesis Option)",
+          "url": "https://www.3ds.com/careers/jobs/intern-m-f-d-ai-driven-optimization-generative-3d-modsim-master-s-thesis-option-550790"
         },
         {
-          "company": "Thales",
-          "location": "Bangalore, Intern/Trainee (Fixed Term) (Trainee); R0347993; 19 - HARDWARE",
-          "title": "TechPub Intern",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bangalore/TechPub-Intern_R0347993"
+          "company": "Dassault Systemes",
+          "location": "Germany, Munich",
+          "title": "Intern (m/f/d) AI Development Engineer",
+          "url": "https://www.3ds.com/careers/jobs/intern-m-f-d-ai-development-engineer-550622"
         },
         {
-          "company": "Thales",
-          "location": "Hengelo, Intern/Trainee (Fixed Term) (Trainee); R0310567; 08 - QUALITY & CUSTOMER SATISFACTION",
-          "title": "Stage-/afstudeeropdracht - HBO -Thales Naval Game  - Game Artist",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Hengelo/Stage--afstudeeropdracht---HBO--Thales-Naval-Game----Game-Artist_R0310567"
+          "company": "Dassault Systemes",
+          "location": "Germany, Karlsruhe",
+          "title": "Intern (m/f/d) – AI-Driven Optimization & Generative 3D MODSIM (Master's Thesis Option)",
+          "url": "https://www.3ds.com/careers/jobs/intern-m-f-d-ai-driven-optimization-generative-3d-modsim-master-s-thesis-option-550700"
         },
         {
-          "company": "Thales",
-          "location": "Hengelo, Intern/Trainee (Fixed Term) (Trainee); R0310566; 08 - QUALITY & CUSTOMER SATISFACTION",
-          "title": "Stage-/afstudeeropdracht - HBO -Thales Naval Game  - Game Developer",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Hengelo/Stage--afstudeeropdracht---HBO--Thales-Naval-Game----Game-Developer_R0310566"
+          "company": "Dassault Systemes",
+          "location": "United States, MA, Waltham",
+          "title": "INTERNSHIP - CFD QA Software Engineer",
+          "url": "https://www.3ds.com/careers/jobs/internship-cfd-qa-software-engineer-550213"
         },
         {
-          "company": "Thales",
-          "location": "Bangalore, Intern/Trainee (Fixed Term) (Trainee); R0347954; 19 - HARDWARE",
-          "title": "Mechanical Intern",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bangalore/Mechanical-Intern_R0347954"
+          "company": "Dassault Systemes",
+          "location": "Italy, MI, Segrate",
+          "title": "IT Support Intern",
+          "url": "https://www.3ds.com/careers/jobs/it-support-intern-550516"
         },
         {
-          "company": "Thales",
-          "location": "Bangalore, Intern/Trainee (Fixed Term) (Trainee); R0347902; 19 - HARDWARE",
-          "title": "Embedded Software Intern",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bangalore/Embedded-Software-Intern_R0347902"
+          "company": "Dassault Systemes",
+          "location": "United States, CA, San Diego",
+          "title": "INTERNSHIP - BIOVIA Social ",
+          "url": "https://www.3ds.com/careers/jobs/internship-biovia-social-550124"
         },
         {
-          "company": "Thales",
-          "location": "Bangalore, Intern/Trainee (Fixed Term) (Trainee); R0347897; 19 - HARDWARE",
-          "title": "Hardware Intern",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bangalore/Hardware-Intern_R0347897"
+          "company": "Dassault Systemes",
+          "location": "Brazil, SP, Sao Paulo",
+          "title": "INTERNSHIP - LATAM Project Management ",
+          "url": "https://www.3ds.com/careers/jobs/internship-latam-project-management-549507"
         },
         {
-          "company": "Thales",
-          "location": "Bangalore, Intern/Trainee (Fixed Term) (Trainee); R0347867; 20 - SOFTWARE",
-          "title": "Software Intern",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bangalore/Software-Intern_R0347867"
+          "company": "Dassault Systemes",
+          "location": "Netherlands, 's-Hertogenbosch",
+          "title": "AI & Supply Chain Optimization Intern",
+          "url": "https://www.3ds.com/careers/jobs/ai-supply-chain-optimization-intern-549235"
         }
       ],
       "non_tech": [
         {
-          "company": "Thales",
-          "is_new": false,
-          "location": "Chatellerault, Intern/Trainee (Fixed Term) (Trainee); R0342742; 07 - CUSTOMER SERVICE; Thales Avs France Sas",
-          "title": "STAGE - Technicien Méthodes logistiques - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Chatellerault/STAGE---Technicien-Mthodes-logistiques---F-H_R0342742-1"
+          "company": "Dassault Systemes",
+          "is_new": true,
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Modernisation Solution Authentification (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-modernisation-solution-authentification-f-h-550993"
         },
         {
-          "company": "Thales",
-          "is_new": false,
-          "location": "Meudon, Intern/Trainee (Fixed Term) (Trainee); R0349855; 12 - HUMAN RESOURCES; Thales",
-          "title": "Stagiaire Communication Handicap & Inclusion (H/F)",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Meudon/Stagiaire-Communication-Handicap---Inclusion--H-F-_R0349855-1"
+          "company": "Dassault Systemes",
+          "is_new": true,
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE – Chargé de projet Export Compliance - 2027 (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-charge-de-projet-export-compliance-2027-f-h-549100"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Bordeaux, Intern/Trainee (Fixed Term) (Trainee); R0347780; 11 - FINANCE; Thales Avs France Sas",
-          "title": "STAGE – Méthodes et amélioration des processus de conception mécanique – F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bordeaux/STAGE---Ingnieur-mthodes-et-amlioration-des-processus-de-conception-mcanique---F-H_R0347780-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "Stage de Recherche sur les Imaginaires Socio-techniques (F/H) ",
+          "url": "https://www.3ds.com/careers/jobs/stage-de-recherche-sur-les-imaginaires-socio-techniques-f-h-549987"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Meudon, Intern/Trainee (Fixed Term) (Trainee); R0349858; 13 - LEGAL, CONTRACTS & COMPLIANCE; Thales",
-          "title": "Stagiaire Legal M&A",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Meudon/Stagiaire-Legal-M-A_R0349858"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Chargé de projets RH & IA (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-charge-de-projets-rh-ia-f-h-550136"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Chatellerault, Intern/Trainee (Fixed Term) (Trainee); R0345430; 10 - INDUSTRY; Thales Avs France Sas",
-          "title": "STAGE - Technicien Support Industriel - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Chatellerault/STAGE---Ingnieur-Support-Industriel---F-H_R0345430-1"
+          "location": "France, Saint-Cloud",
+          "title": "STAGE- Junior Business Development F/H",
+          "url": "https://www.3ds.com/careers/jobs/stage-junior-business-development-f-h-550959"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Cannes, Intern/Trainee (Fixed Term) (Trainee); R0345570; 10 - INDUSTRY; Thales Alenia Space France Sas",
-          "title": "Stage – Community Manager – (H/F)",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Cannes/Stage---Community-Manager----H-F-_R0345570"
+          "location": "France, Paris",
+          "title": "STAGE - Financial Planning & Analysis (FP&A) (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-financial-planning-analysis-fp-a-f-h-549910"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Vlizy-Villacoublay, Intern/Trainee (Fixed Term) (Trainee); R0345304; 13 - LEGAL, CONTRACTS & COMPLIANCE; Thales Global Services Sas",
-          "title": "STAGE - Cyber et Gestion des risques – H/F",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Vlizy-Villacoublay/STAGE---Cyber-et-Gestion-des-risques---H-F_R0345304-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Analyste des partenariats stratégiques - JUIN 2027 (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-analyste-des-partenariats-strategiques-juin-2027-f-h-550793"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Pont-Audemer, Intern/Trainee (Fixed Term) (Trainee); R0340435; 15 - HSE, REAL ESTATE, SECURITY, PERSONAL ASSISTANCE, MEDICAL WELFARE; Thales DIS France SAS",
-          "title": "STAGE - HSE - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Pont-Audemer/STAGE---HSE---F-H_R0340435-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Marketing & Communication de l'offre de formation (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-marketing-communication-de-l-offre-de-formation-f-h-550200"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Meudon, Intern/Trainee (Fixed Term) (Trainee); R0349692; 14 - COMMUNICATIONS; Thales",
-          "title": "STAGE - Communication Interne - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Meudon/STAGE---Communication-Interne---F-H_R0349692-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Fiscaliste (F/H) - Juillet 2027",
+          "url": "https://www.3ds.com/careers/jobs/stage-fiscaliste-f-h-juillet-2027-549101"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Palaiseau, Intern/Trainee (Fixed Term) (Trainee); R0343318; 13 - LEGAL, CONTRACTS & COMPLIANCE; Thales",
-          "title": "STAGE – Juriste en propriété industrielle (H/F) - 6 mois",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Palaiseau/STAGE---Juriste-en-proprit-industrielle--H-F----6-mois_R0343318-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Analyste des partenariats stratégiques (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-analyste-des-partenariats-strategiques-f-h-550794"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0344414; 18 - SYSTEM; Thales Dms France Sas",
-          "title": "Stage - Suivi du processus d’avionnage multi-sites F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Elancourt/Stage---Suivi-du-processus-d-avionnage-multi-sites_R0344414-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Marketing Value Experience (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-marketing-value-experience-f-h-550426"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0348096; 10 - INDUSTRY; Thales Las France Sas",
-          "title": "Stagiaire en Amélioration Continue – Lean Manufacturing F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Elancourt/Stagiaire-en-Amlioration-Continue---Lean-Manufacturing_R0348096-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Commercial - DELMIA (F/H) ",
+          "url": "https://www.3ds.com/careers/jobs/stage-commercial-delmia-f-h-550632"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Bordeaux, Intern/Trainee (Fixed Term) (Trainee); R0345788; 19 - HARDWARE; Thales Avs France Sas",
-          "title": "STAGE – Assistant qualité laboratoire & accréditation ISO 17025 – F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bordeaux/STAGE---Assistant-qualit-laboratoire---accrditation-ISO-17025---F-H_R0345788-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Prix de transfert - Juillet 2027 (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-prix-de-transfert-juillet-2027-f-h-549898"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Gennevilliers, Intern/Trainee (Fixed Term) (Trainee); R0343283; 16 - IS-IT; Thales SIX GTS France S.A.S.",
-          "title": "STAGE - Chargé de Communications DSI - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Gennevilliers/STAGE---Charg-de-Communications-DSI---F-H_R0343283"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Développement durable et Business development (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-developpement-durable-et-business-development-f-h-550620"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0348476; 19 - HARDWARE; Thales Dms France Sas",
-          "title": "Stage - Étude de nouveaux moyens de calibration et de caractérisation rapide en usine d'une antenne AESA  H/F",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Elancourt/Stage---tude-de-nouveaux-moyens-de-calibration-et-de-caractrisation-rapide-en-usine-d-une-antenne-AESA--H-F_R0348476-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Chargé de Campagnes Marketing Digital (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-charge-de-campagnes-marketing-digital-f-h-550621"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Bordeaux, Intern/Trainee (Fixed Term) (Trainee); R0347167; 11 - FINANCE; Thales Avs France Sas",
-          "title": "STAGE – Contrôle de gestion Achats & performance des processus Finance – F/H   ",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bordeaux/STAGE---Contrle-de-gestion-Achats---performance-des-processus-Finance---F-H---_R0347167-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Transformation des Processus et des Opérations (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-transformation-des-processus-et-des-operations-f-h-550550"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Vlizy-Villacoublay, Intern/Trainee (Fixed Term) (Trainee); R0342914; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales Global Services Sas",
-          "title": "STAGE - Communication et Graphisme – H/F",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Vlizy-Villacoublay/STAGE---Communication-et-Graphisme---H-F_R0342914-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Gouvernance des plateformes de messagerie (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-gouvernance-des-plateformes-de-messagerie-f-h-550506"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Vlizy-Villacoublay, Intern/Trainee (Fixed Term) (Trainee); R0342677; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales Global Services Sas",
-          "title": "STAGE - Designer – H/F",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Vlizy-Villacoublay/STAGE---Designer---H-F_R0342677-1"
+          "location": "France, Paris",
+          "title": "STAGE – Analyste FP&A (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-analyste-fp-a-f-h-549786"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Meudon, Intern/Trainee (Fixed Term) (Trainee); R0349060; 02 - STRATEGY, MARKETING, SALES; Thales",
-          "title": "Stage Stratégie & Marketing - Politique Produit et digitalisation",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Meudon/Stage-Stratgie---Marketing---Politique-Produit-et-digitalisation_R0349060-1"
+          "location": "France, Saint-Cloud",
+          "title": "STAGE - Graphiste F/H",
+          "url": "https://www.3ds.com/careers/jobs/stage-graphiste-f-h-550483"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Bordeaux, Intern/Trainee (Fixed Term) (Trainee); R0343379; 11 - FINANCE; Thales Avs France Sas",
-          "title": "STAGE – Analyste fonctionnel Finance & ERP – F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bordeaux/STAGE---Analyste-fonctionnel-Finance---ERP---F-H_R0343379-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE – Spécialiste de la gestion des rémunérations - Ventes & Services EMEA (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-specialiste-de-la-gestion-des-remunerations-ventes-services-emea-f-h-550162"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Moirans, Intern/Trainee (Fixed Term) (Trainee); R0349256; 16 - IS-IT; Thales Avs France Sas",
-          "title": "STAGE – Caractérisation de colles et résines pour applications aéronautiques – F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Moirans/STAGE---Caractrisation-de-colles-et-rsines-pour-applications-aronautiques---F-H_R0349256-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - User Experience Génèrative via un companion Virtuel (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-user-experience-generative-via-un-companion-virtuel-f-h-549936"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Moirans, Intern/Trainee (Fixed Term) (Trainee); R0348262; 10 - INDUSTRY; Thales Avs France Sas",
-          "title": "STAGE – Supply Chain industrielle & amélioration continue – F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Moirans/STAGE---Supply-Chain-industrielle---amlioration-continue---F-H_R0348262-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Chargé de programme Marketing (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-charge-de-programme-marketing-f-h-550399"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Bordeaux, Intern/Trainee (Fixed Term) (Trainee); R0347806; 11 - FINANCE; Thales Avs France Sas",
-          "title": "STAGE – Dessinateur / Projeteur mécanique pour viseurs de casque pilote – F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Bordeaux/STAGE---Dessinateur---Projeteur-mcanique-pour-viseurs-de-casque-pilote---F-H_R0347806"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Chargé de communication digitale (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-charge-de-communication-digitale-f-h-550194"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Orlans, Intern/Trainee (Fixed Term) (Trainee); R0341668; 10 - INDUSTRY; Thales Las France Sas",
-          "title": "STAGE - Gestion et amélioration des processus de maintenance  F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Orlans/STAGE---Mise-en-place-d-une-GMAO-F-H_R0341668-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE – Chargé de projets SIRH & Processus RH (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-charge-de-projets-sirh-processus-rh-f-h-550323"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0343624; 03 - BID & PROJECT MANAGEMENT; Thales Services Numériques Sas",
-          "title": "STAGE - Chef de projet Junior (F/H)",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Elancourt/STAGE---Chef-de-projet-Junior--F-H-_R0343624-1"
+          "location": "France, Vélizy Villacoublay",
+          "title": "STAGE- Développement commercial (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-developpement-commercial-f-h-550269"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Vlizy-Villacoublay, Intern/Trainee (Fixed Term) (Trainee); R0342963; 02 - STRATEGY, MARKETING, SALES; Thales Global Services Sas",
-          "title": "STAGE - AI marketing & Community management – H/F",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Vlizy-Villacoublay/STAGE---AI-marketing---Community-management---H-F_R0342963-1"
+          "location": "France, Colomiers",
+          "title": "STAGE - Outillage des processus de gestion de projet - Aéronautique  (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-outillage-des-processus-de-gestion-de-projet-aeronautique-f-h-549921"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Gmenos, Intern/Trainee (Fixed Term) (Trainee); R0344911; 02 - STRATEGY, MARKETING, SALES; Thales DIS France SAS",
-          "title": "Stage : AI Marketing & Agent Builder F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Gmenos/Stage---Developpement-outils-IA-F-H_R0344911-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Contrôle interne et risque (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-controle-interne-et-risque-f-h-549988"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0344113; 20 - SOFTWARE; Thales Las France Sas",
-          "title": "STAGE - Conception, Développement et Communication d'un Serious Game mettant en œuvre des cartes à jouer  - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Elancourt/STAGE---Ralisation-d-un-Serious-Games-dans-le-domaine-de-l-architecure-logicielle---F-H_R0344113-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE – Assistant Relations Presse et Communication (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-assistant-relations-presse-et-communication-f-h-549804"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Toulouse, Intern/Trainee (Fixed Term) (Trainee); R0348171; 14 - COMMUNICATIONS; Thales Alenia Space France Sas",
-          "title": "STAGE- Chargé de Communication Evènementielle et Relations Media - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Toulouse/STAGE--Charg-de-Communication-Evnementielle-et-Relations-Media---F-H_R0348171-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Opérations juridiques (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-operations-juridiques-f-h-549488"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Vlizy-Villacoublay, Intern/Trainee (Fixed Term) (Trainee); R0342354; 14 - COMMUNICATIONS; Thales Global Services Sas",
-          "title": "STAGE - Community Manager Interne – H/F",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Vlizy-Villacoublay/STAGE---Community-Manager-Interne---H-F_R0342354"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Rédacteur Technique - DELMIA (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-redacteur-technique-delmia-f-h-549947"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Gennevilliers, Intern/Trainee (Fixed Term) (Trainee); R0346098; 02 - STRATEGY, MARKETING, SALES; Thales SIX GTS France S.A.S.",
-          "title": "STAGE - Chargé(e) de Marketing Stratégique & Marketing Produits Radio - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Gennevilliers/STAGE---Stratgie---Marketing-Produit-de-Radio-Communications---F-H_R0346098-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE – Conformité au Cyber Resilience Act via 3DEXPERIENCE (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-conformite-au-cyber-resilience-act-via-3dexperience-f-h-549207"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Vlizy-Villacoublay, Intern/Trainee (Fixed Term) (Trainee); R0342394; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales Global Services Sas",
-          "title": "STAGE - Designer Industriel – H/F",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Vlizy-Villacoublay/STAGE---Designer-Industriel---H-F_R0342394-2"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE – Acheteur prestations intellectuelles (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-acheteur-prestations-intellectuelles-f-h-549771"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Moirans, Intern/Trainee (Fixed Term) (Trainee); R0348131; 16 - IS-IT; Trixell",
-          "title": "STAGE – Amélioration d’un banc de caractérisation sous rayons X pour l’imagerie médicale – F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Moirans/STAGE---Amlioration-d-un-banc-de-caractrisation-sous-rayons-X-pour-l-imagerie-mdicale---F-H_R0348131-1"
+          "location": "France, Meudon La Foret",
+          "title": "STAGE - Commercial Junior - Automobile (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-commercial-junior-automobile-f-h-550062"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0345169; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales Las France Sas",
-          "title": "STAGE - Simulateur aérothermique - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Elancourt/STAGE---Simulateur-arothermique---F-H_R0345169-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Ingénieur Consultant (F/H) - Avant-vente/ Après-vente (Systems Engineering)",
+          "url": "https://www.3ds.com/careers/jobs/stage-ingenieur-consultant-f-h-avant-vente-apres-vente-systems-engineering-549960"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0344346; 19 - HARDWARE; Thales Las France Sas",
-          "title": "STAGE - Ingénierie Laser - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Elancourt/STAGE---Ingnierie-Laser---F-H_R0344346-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Ingénieur Consultant (F/H) - Avant-vente/ Après-vente (CATIA, VR) ",
+          "url": "https://www.3ds.com/careers/jobs/stage-ingenieur-consultant-f-h-avant-vente-apres-vente-catia-vr-549961"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Site-client---Buroplus-2-Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0344874; 18 - SYSTEM; Thales Las France Sas",
-          "title": "STAGE - Etude solutions communication et localisation drones - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Site-client---Buroplus-2-Elancourt/STAGE---Etude-solutions-communication-et-localisation-drones---F-H_R0344874-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Chargé d'affaires publiques et réglementaires (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-charge-d-affaires-publiques-et-reglementaires-f-h-549907"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Gennevilliers, Intern/Trainee (Fixed Term) (Trainee); R0343269; 20 - SOFTWARE; Thales SIX GTS France S.A.S.",
-          "title": "STAGE -  Analyse et Décodage de Protocoles Internet - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Gennevilliers/STAGE----Analyse-et-Dcodage-de-Protocoles-Internet---F-H_R0343269-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Assistant Chef de Projet Solutions Industrielles (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-assistant-chef-de-projet-solutions-industrielles-f-h-549811"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Site-client---Buroplus-2-Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0344471; 18 - SYSTEM; Thales Las France Sas",
-          "title": "STAGE - Etude solution guidage collaborative multi - drones - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Site-client---Buroplus-2-Elancourt/STAGE---Etude-solution-guidage-collaborative-multi---drones---F-H_R0344471-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Chef de projet marketing digital (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-chef-de-projet-marketing-digital-f-h-549797"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0347675; 13 - LEGAL, CONTRACTS & COMPLIANCE; Thales Dms France Sas",
-          "title": "Stage - Droit public des affaires - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Elancourt/Stage---Droit-public-des-affaires---F-H_R0347675-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE – Analyste Business & Stratégie Grands Comptes (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-analyste-business-strategie-grands-comptes-f-h-549707"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Rungis, Intern/Trainee (Fixed Term) (Trainee); R0348204; 03 - BID & PROJECT MANAGEMENT; Thales Las France Sas",
-          "title": "STAGE - Offres - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Rungis/STAGE---Offres---F-H_R0348204-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Chargé de Marketing Operations & Lead Management (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-charge-de-marketing-operations-lead-management-f-h-549798"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Meudon, Intern/Trainee (Fixed Term) (Trainee); R0348446; 13 - LEGAL, CONTRACTS & COMPLIANCE; Thales",
-          "title": "Stagiaire Droit Résolution des Litiges et Contentieux",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Meudon/Stagiaire-Droit-Rsolution-des-Litiges-et-Contentieux_R0348446-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Chargé de marketing (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-charge-de-marketing-f-h-548955"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Moirans, Intern/Trainee (Fixed Term) (Trainee); R0346654; 19 - HARDWARE; Thales Avs France Sas",
-          "title": "STAGE - Etablissement de lois de vieillissement des matériaux pour les écrans de cockpits aéroportés - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Moirans/STAGE---Etablissement-de-lois-de-vieillissement-des-matriaux-pour-les-crans-de-cockpits-aroports---F-H_R0346654-1"
+          "location": "France, Aix en Provence",
+          "title": "STAGE - Ingénieur technico-commercial CATIA (F/H) - Aix-en-Provence",
+          "url": "https://www.3ds.com/careers/jobs/stage-ingenieur-technico-commercial-catia-f-h-aix-en-provence-549246"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Moirans, Intern/Trainee (Fixed Term) (Trainee); R0346653; 19 - HARDWARE; Thales Avs France Sas",
-          "title": "STAGE - Mise au point d'un critère de déformation opto-mécanique pour la conception d'écrans LCD - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Moirans/STAGE---Mise-au-point-d-un-critre-de-dformation-opto-mcanique-pour-la-conception-d-crans-LCD---F-H_R0346653-2"
+          "location": "France, Paris",
+          "title": "STAGE - Assistant Tech-Sales (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-assistant-tech-sales-f-h-549411"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Palaiseau, Intern/Trainee (Fixed Term) (Trainee); R0343660; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales SIX GTS France S.A.S.",
-          "title": "STAGE – Etude sur les répéteurs quantiques basés sur la correction d’erreurs (H/F)",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Palaiseau/STAGE---Etude-sur-les-rpteurs-quantiques-bass-sur-la-correction-d-erreurs--H-F-_R0343660"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE – Analyste en gestion des risques - GRC (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-analyste-en-gestion-des-risques-grc-f-h-549514"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Palaiseau, Intern/Trainee (Fixed Term) (Trainee); R0343653; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales SIX GTS France S.A.S.",
-          "title": "STAGE – Audit de confiance et détection d'incohérences dans l'espace latent (J-space) d'un agent LLM d'analyse tactique (H/F)",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Palaiseau/STAGE---Audit-de-confiance-et-dtection-d-incohrences-dans-l-espace-latent--J-space--d-un-agent-LLM-d-analyse-tactique--H-F-_R0343653"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Chargé de Planification Stratégique (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-charge-de-planification-strategique-f-h-549714"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0345131; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales Las France Sas",
-          "title": "STAGE – Building block multi trajet – F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Elancourt/STAGE---Building-block-multi-trajet---F-H_R0345131-1"
+          "location": "France, Aix en Provence",
+          "title": "STAGE - Ingénieur Avant-vente CATIA AI Engineering (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-ingenieur-avant-vente-catia-ai-engineering-f-h-549698"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0345152; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales Las France Sas",
-          "title": "STAGE - Détection et pistage - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Elancourt/STAGE---Dtection-et-pistage---F-H_R0345152"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE – Chargé de communication interne et projets RSE (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-charge-de-communication-interne-et-projets-rse-f-h-549503"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Elancourt, Intern/Trainee (Fixed Term) (Trainee); R0345147; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales Las France Sas",
-          "title": "STAGE - Agent d'analyse de performance - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Elancourt/STAGE---Agent-d-analyse-de-performance---F-H_R0345147-1"
+          "location": "France, Valbonne",
+          "title": "STAGE - Construction d’un modèle de décision médicale partagée en intégrant le jumeau numérique/virtuel du patient (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-construction-d-un-modele-de-decision-medicale-partagee-en-integrant-le-jumeau-numerique-virtuel-du-patient-f-h-549383"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Cannes, Intern/Trainee (Fixed Term) (Trainee); R0345579; 10 - INDUSTRY; Thales Alenia Space France Sas",
-          "title": "Stage - Technicien – Community Manager – (H/F)",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Cannes/Stage---Technicien---Community-Manager----H-F-_R0345579-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE – Communication Marque Employeur (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-communication-marque-employeur-f-h-549331"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Palaiseau, Intern/Trainee (Fixed Term) (Trainee); R0343661; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales SIX GTS France S.A.S.",
-          "title": "STAGE – Self-Supervised Pre-Training and Domain Adaptation for Longitudinal EEG Biometric Authentication (H/F)",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Palaiseau/STAGE---Self-Supervised-Pre-Training-and-Domain-Adaptation-for-Longitudinal-EEG-Biometric-Authentication--H-F-_R0343661"
+          "location": "France, Meudon La Foret",
+          "title": "STAGE – Marketing opérationnel & digital (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-marketing-operationnel-digital-f-h-549191"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Palaiseau, Intern/Trainee (Fixed Term) (Trainee); R0343657; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales SIX GTS France S.A.S.",
-          "title": "STAGE – Codecs audio neuronaux : imposer une structure dans les jetons pour l’interprétabilité et le contrôle(H/F)",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Palaiseau/STAGE---Codecs-audio-neuronaux---imposer-une-structure-dans-les-jetons-pour-l-interprtabilit-et-le-contrle-H-F-_R0343657"
+          "location": "France, Meudon La Foret",
+          "title": "STAGE - Business Developper (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-business-developper-f-h-549188"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Palaiseau, Intern/Trainee (Fixed Term) (Trainee); R0342506; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales Dms France Sas",
-          "title": "Stage – Génération de bruits acoustiques (H/F)",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Palaiseau/Stage---Gnration-de-bruits-acoustiques--H-F-_R0342506-1"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE - Fiscaliste (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-fiscaliste-f-h-549045"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Systemes",
           "is_new": false,
-          "location": "Palaiseau, Intern/Trainee (Fixed Term) (Trainee); R0343656; 21 - ENGINEERING AND TECHNICAL SPECIALTIES; Thales SIX GTS France S.A.S.",
-          "title": "STAGE – Autoresearch appliqué au débruitage/compression audio  (H/F) –",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Palaiseau/STAGE---Autoresearch-appliqu-au-dbruitage-compression-audio---H-F---_R0343656"
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE – Chargé de Marketing & Innovation 3DEXPERIENCE Lab (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-charge-de-marketing-innovation-3dexperience-lab-f-h-549040"
         },
         {
-          "company": "Thales",
-          "is_new": false,
-          "location": "Vlizy-Villacoublay, Intern/Trainee (Fixed Term) (Trainee); R0341970; 16 - IS-IT; Thales Avs France Sas",
-          "title": "STAGE - Métrologie F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Vlizy-Villacoublay/STAGE---Mtrologie-F-H_R0341970-1"
+          "company": "Societe Generale",
+          "is_new": true,
+          "location": "Marseille, France",
+          "title": "STAGE - CONSEILLER CLIENTELE ESSENTIEL",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-essentiel-829-fr"
         },
         {
-          "company": "Thales",
-          "is_new": false,
-          "location": "Vlizy-Villacoublay, Intern/Trainee (Fixed Term) (Trainee); R0342708; 19 - HARDWARE; Thales Avs France Sas",
-          "title": "STAGE - Laboratoire - Traction- F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Vlizy-Villacoublay/STAGE---Laboratoire---Traction--F-H_R0342708-1"
+          "company": "Societe Generale",
+          "is_new": true,
+          "location": "Marseille, France",
+          "title": "STAGE - CONSEILLER CLIENTELE ESSENTIEL",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-essentiel-779-fr"
         },
         {
-          "company": "Thales",
-          "is_new": false,
-          "location": "Toulouse, Intern/Trainee (Fixed Term) (Trainee); R0346097; 10 - INDUSTRY; Thales Alenia Space France Sas",
-          "title": "STAGE - Optimisation du référentiel qualité du secteur Contrôle Galvanoplastie - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Toulouse/STAGE---Optimisation-du-rfrentiel-qualit-du-secteur-Contrle-Galvanoplastie---F-H_R0346097-1"
+          "company": "Societe Generale",
+          "is_new": true,
+          "location": "Perpignan, France",
+          "title": "Stage conseiller clientèle particulier",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-particulier-476-fr"
         },
         {
-          "company": "Thales",
-          "is_new": false,
-          "location": "Grenoble, Intern/Trainee (Fixed Term) (Trainee); R0344151; 02 - STRATEGY, MARKETING, SALES; Thales Services Numériques Sas",
-          "title": "STAGE - Ingénieur commercial industriel, contexte international - F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Grenoble/STAGE---Ingnieur-Commercial-Industrie---F-H_R0344151-1"
+          "company": "Societe Generale",
+          "is_new": true,
+          "location": "Lyon, France",
+          "title": "STAGE ASSISTANT BANQUIER PATRIMONIAL",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/stage-assistant-banquier-patrimonial-735-fr"
         },
         {
-          "company": "Thales",
-          "is_new": false,
-          "location": "Meudon, Intern/Trainee (Fixed Term) (Trainee); R0346268; 11 - FINANCE; Thales Global Services Sas",
-          "title": "STAGE – Organisation, processus et pilotage de l’activité de conseil – H/F",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Meudon/STAGE---Organisation--processus-et-pilotage-de-l-activit-de-conseil---H-F_R0346268-1"
+          "company": "Societe Generale",
+          "is_new": true,
+          "location": "Paris, France",
+          "title": "STAGE - CONSEILLER CLIENTELE ESSENTIEL",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-essentiel-737-fr"
         },
         {
-          "company": "Thales",
-          "is_new": false,
-          "location": "Meudon, Intern/Trainee (Fixed Term) (Trainee); R0311399; 10 - INDUSTRY; Thales Global Services Sas",
-          "title": "STAGE - Brasage et soudage de pièces complexes – H/F",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Meudon/STAGE---Brasage-et-soudage-de-pices-complexes---H-F_R0311399-1"
+          "company": "Societe Generale",
+          "is_new": true,
+          "location": "Saint-Denis – France, France",
+          "title": "STAGE - CONSEILLER CLIENTELE ESSENTIEL",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-essentiel-786-fr"
         },
         {
-          "company": "Thales",
-          "is_new": false,
-          "location": "Vlizy-Villacoublay, Intern/Trainee (Fixed Term) (Trainee); R0347084; 16 - IS-IT; Thales Global Services Sas",
-          "title": "STAGE - Chargé de communication et de gestion de contenu interne – H/F",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Vlizy-Villacoublay/STAGE---Charg-de-communication-et-de-gestion-de-contenu-interne---H-F_R0347084-1"
+          "company": "Societe Generale",
+          "is_new": true,
+          "location": "Meaux, France",
+          "title": "STAGE - CONSEILLER CLIENTELE ESSENTIEL",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-essentiel-782-fr"
         }
       ],
-      "non_tech_total": 773,
-      "stamp": "2026-12-01",
+      "non_tech_total": 529,
+      "stamp": "2026-12-02",
       "unknown_location": [
         {
-          "company": "Thales",
+          "company": "Dassault Aviation",
           "is_new": false,
-          "location": "La-Fert-Saint-Aubin, Intern/Trainee (Fixed Term) (Trainee); R0343483; 10 - INDUSTRY; Junghans T2M Sas",
-          "title": "STAGE - Supply Chain & Amélioration continue- F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/La-Fert-Saint-Aubin/STAGE---Supply-Chain---Amlioration-continue--F-H_R0343483"
+          "location": "",
+          "title": "Stage Ingénieur en production F/H",
+          "url": "https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-stage-ingenieur-en-production-f-h_15991.aspx"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Aviation",
           "is_new": false,
-          "location": "La-Fert-Saint-Aubin, Intern/Trainee (Fixed Term) (Trainee); R0345148; 10 - INDUSTRY; Junghans T2M Sas",
-          "title": "STAGE - Technicien amélioration continue et performance F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/La-Fert-Saint-Aubin/STAGE---Technicien-amlioration-continue-et-performance-F-H_R0345148"
+          "location": "",
+          "title": "Déploiement du SPO (Solution Performance Organisation) F/H",
+          "url": "https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-deploiement-du-spo-solution-performance-organisation-f-h_15738.aspx"
         },
         {
-          "company": "Thales",
+          "company": "Dassault Aviation",
           "is_new": false,
-          "location": "La-Fert-Saint-Aubin, Intern/Trainee (Fixed Term) (Trainee); R0342130; 10 - INDUSTRY; Junghans T2M Sas",
-          "title": "STAGE - Conception mécanique et Simulation Thermique F/H",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/La-Fert-Saint-Aubin/STAGE---Conception-mcanique-et-Simulation-Thermique-F-H_R0342130"
+          "location": "",
+          "title": "Amélioration continue - Qualité - Stage F/H",
+          "url": "https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-amelioration-continue-qualite-stage-f-h_15028.aspx"
         },
         {
-          "company": "Thales",
+          "company": "HPE",
           "is_new": false,
-          "location": "Helios, Intern/Trainee (Fixed Term) (Trainee); R0346156; 15 - HSE, REAL ESTATE, SECURITY, PERSONAL ASSISTANCE, MEDICAL WELFARE; Thales Services Numériques Sas",
-          "title": "STAGE -  Ingénieur Ecoconception digitale et bas carbone (H/F)",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Helios/STAGE----Ingnieur-Ecoconception-digitale-et-bas-carbone--H-F-_R0346156-1"
+          "location": "San Juan, Puerto Rico",
+          "title": "Network Engineering Intern",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/San-Juan-Puerto-Rico-Puerto-Rico/Network-Engineering-Intern_1218251/apply"
         },
         {
-          "company": "Thales",
+          "company": "HPE",
           "is_new": false,
-          "location": "La-Fert-Saint-Aubin, Intern/Trainee (Fixed Term) (Trainee); R0344434; 10 - INDUSTRY; Junghans T2M Sas",
-          "title": "STAGE - Ingénieur amélioration continue et performance (F/H)",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/La-Fert-Saint-Aubin/STAGE---Ingnieur-amlioration-continue-et-performance--F-H-_R0344434-1"
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "Technical Writing Intern",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Technical-Writing-Intern_1214060/apply"
         },
         {
-          "company": "Thales",
+          "company": "HPE",
           "is_new": false,
-          "location": "Quebec-City, Intern/Trainee (Fixed Term) (Trainee); R0342033; 15 - HSE, REAL ESTATE, SECURITY, PERSONAL ASSISTANCE, MEDICAL WELFARE; Thales Digital Solutions Inc., Research & Technology",
-          "title": "Stagiaire assistant(e)  administratif(ve)",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Quebec-City/Stagiaire-assistant-e---administratif-ve-_R0342033-1"
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "Document Control Intern",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Document-Control-Intern_1210991/apply"
         },
         {
-          "company": "Thales",
+          "company": "HPE",
           "is_new": false,
-          "location": "La-Fert-Saint-Aubin, Intern/Trainee (Fixed Term) (Trainee); R0345142; 10 - INDUSTRY; Junghans T2M Sas",
-          "title": "STAGE - Ingénieur Industrialisation (F/H)",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/La-Fert-Saint-Aubin/STAGE---Ingnieur-Industrialisation--F-H-_R0345142-1"
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "Data Analytics Intern",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Data-Analytics-Intern_1210982/apply"
         },
         {
-          "company": "Thales",
+          "company": "HPE",
           "is_new": false,
-          "location": "La-Fert-Saint-Aubin, Intern/Trainee (Fixed Term) (Trainee); R0345137; 10 - INDUSTRY; Junghans T2M Sas",
-          "title": "STAGE - Technicien Méthodes Industrielles (F/H)",
-          "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/La-Fert-Saint-Aubin/STAGE---Technicien-Mthodes-Industrielles--F-H-_R0345137-1"
+          "location": "Aguadilla, Puerto Rico",
+          "title": "Software Intern",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Software-Intern_1215275-1/apply"
         },
         {
-          "company": "Airbus",
-          "is_new": true,
-          "location": "Rochefort, JR10443791",
-          "title": "STAGE 2027 - Ingénieur qualité de la chaîne d'approvisionnement  (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Rochefort/STAGE-2027---Ingnieur-qualit-de-la-chane-d-approvisionnement---ALL-GENDER-_JR10443791"
-        },
-        {
-          "company": "Airbus",
-          "is_new": true,
-          "location": "Illescas, JR10459828",
-          "title": "#DISCOVER  2027-2028 Maintenance support to New Production Line  in Illescas Plant Internship",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Illescas/XMLNAME--DISCOVER--2027-2028-Maintenance-support-to-New-Production-Line--in-Illescas-Plant-Internship_JR10459828"
-        },
-        {
-          "company": "Airbus",
+          "company": "HPE",
           "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10446043",
-          "title": "STAGE 2027 - Gestion  de Projet IA & Performance Qualité Client (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Gestion--de-Projet-IA---Performance-Qualit-Client--H-F--ALL-GENDER-_JR10446043"
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "Intern - Bachelor's Tech",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelor-s-Tech_1216552/apply"
         },
         {
-          "company": "Airbus",
+          "company": "HPE",
           "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10432177",
-          "title": "STAGE 2027 - Stage en gestion de projet IA  & Innovation Qualité  (H/F)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Assistant-Chef-de-Projet-IA---Innovation-Qualit----ALL-GENDER-_JR10432177"
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "Intern - Bachelors Tech",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214221/apply"
         },
         {
-          "company": "Airbus",
+          "company": "HPE",
           "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10440793",
-          "title": "STAGE 2027 - Stage en Amélioration Continue & Formation Terrain (Dojo A350(ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Intgration---Digitalisation-Formation--ALL-GENDER-_JR10440793"
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "Software Engineering(Systems) Intern",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Software-Engineering-Systems--Intern_1210981/apply"
         },
         {
-          "company": "Airbus",
+          "company": "HPE",
           "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10446715",
-          "title": "STAGE 2027 - Ingénieur amélioration continue : optimisation des équipements d'atelier (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-amlioration-continue---optimisation-des-quipements-d-atelier--ALL-GENDER-_JR10446715"
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "Supply Chain Planning Intern",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Supply-Chain-Planning-Intern_1212998/apply"
         },
         {
-          "company": "Airbus",
+          "company": "HPE",
           "is_new": false,
-          "location": "Rochefort, JR10438049",
-          "title": "STAGE 2027 - Ingénieur en innovation digitale (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Rochefort/STAGE-2027---Ingnieur-en-innovation-digitale--ALL-GENDER-_JR10438049"
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "Intern - Bachelors Tech",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214087/apply"
         },
         {
-          "company": "Airbus",
+          "company": "HPE",
           "is_new": false,
-          "location": "Antibes-Area, JR10434929",
-          "title": "STAGE 2027 - Développeur Fullstack & Ingénieur AI – Outillage FinOps pour les Clouds Souverains",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Antibes-Area/STAGE-2027---Dveloppeur-Fullstack---Ingnieur-AI---Outillage-FinOps-pour-les-Clouds-Souverains_JR10434929"
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "Intern - Bachelors Tech",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214079/apply"
         },
         {
-          "company": "Airbus",
+          "company": "HPE",
           "is_new": false,
-          "location": "Rochefort, JR10446262",
-          "title": "STAGE 2027 – Ingénieur Génie Civil (All gender)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Rochefort/STAGE-2027---Gestion-de-Projet-btiments--ALL-GENDER-_JR10446262"
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "Intern - Bachelors Tech",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214078/apply"
         },
         {
-          "company": "Airbus",
+          "company": "HPE",
           "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10441562",
-          "title": "STAGE 2027 - Amélioration de la Performance Industrielle A350 (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Amlioration-de-la-Performance-Industrielle-A350--ALL-GENDER-_JR10441562"
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "Intern - Bachelors Tech",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214086/apply"
         },
         {
-          "company": "Airbus",
+          "company": "HPE",
           "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10437937",
-          "title": "STAGE 2027 - Gestion de Projet IA & Innovation Qualité - Structure A350 (H/F)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Gestion-de-Projet-IA---Innovation-Qualit---Structure-A350--ALL-GENDER-_JR10437937"
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "Software Engineering(Systems) Intern",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Software-Engineering-Systems--Intern_1210993/apply"
         },
         {
-          "company": "Airbus",
+          "company": "HPE",
           "is_new": false,
-          "location": "Maulte-Area, JR10436405",
-          "title": "STAGE 2027 - Gestionnaire de projets RH (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Maulte-Area/STAGE-2027---Gestionnaire-de-projets-RH--ALL-GENDER-_JR10436405"
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "Intern - Bachelors Tech",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214080/apply"
         },
         {
-          "company": "Airbus",
+          "company": "HPE",
           "is_new": false,
-          "location": "Rochefort, JR10436539",
-          "title": "STAGE 2027 -Analyste données et performance supply chain Cabin Interior  (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Rochefort/STAGE-2027---Gestion-de-la-Performance-de-la-Supply-Chain-Rechange-Cabin-Interior---ALL-GENDER-_JR10436539"
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "Storage Hardware Operations Intern",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Storage-Hardware-Operations-Intern_1210994/apply"
         },
         {
-          "company": "Airbus",
+          "company": "HPE",
           "is_new": false,
-          "location": "Rochefort, JR10443686",
-          "title": "STAGE 2027 - Ingénieur Hygiène, Sécurité et Environnement (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Rochefort/STAGE-2027---Ingnieur-Hygine--Scurit-et-Environnement--ALL-GENDER-_JR10443686"
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "VLSI Engineer Internship",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/VLSI-Engineer-Internship_1214036/apply"
         },
         {
-          "company": "Airbus",
+          "company": "HPE",
           "is_new": false,
-          "location": "Maulte-Area, JR10446010",
-          "title": "STAGE 2027 - Ingénieur en planification industrielle (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Maulte-Area/STAGE-2027---Ingnieur-en-planification-industrielle--ALL-GENDER-_JR10446010"
+          "location": "Aguadilla, Puerto Rico",
+          "title": "Cloud Developer Intern",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Cloud-Developer-Intern_1215274-1/apply"
         },
         {
-          "company": "Airbus",
+          "company": "HPE",
           "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10447005",
-          "title": "STAGE 2027 - Ingénieur en Transformation Digitale :  Projet Qualité International (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-en-Transformation-Digitale----Projet-Qualit-International--ALL-GENDER-_JR10447005"
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "Storage NPI Program Management Intern",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Storage-NPI-Program-Management-Intern_1210990/apply"
         },
         {
-          "company": "Airbus",
+          "company": "HPE",
           "is_new": false,
-          "location": "Maulte-Area, JR10450783",
-          "title": "STAGE 2027 - Ingénieur Prévention des Risques Industriels (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Maulte-Area/STAGE-2027---Ingnieur-Prvention-des-Risques-Industriels--ALL-GENDER-_JR10450783"
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "Embedded Software Engineer Internship",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Embedded-Software-Engineer-Internship_1214117/apply"
         },
         {
-          "company": "Airbus",
+          "company": "HPE",
           "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10446757",
-          "title": "STAGE 2027 - Ingénieur en production : industrialisation de pièces élémentaires (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-en-production---industrialisation-de-pices-lmentaires--ALL-GENDER-_JR10446757"
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "Contract Administrator (Internship)",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Contract-Administrator--Internship-_1213007/apply"
         },
         {
-          "company": "Airbus",
+          "company": "HPE",
           "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10447014",
-          "title": "STAGE 2027 - Ingénieur assurance qualité (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-assurance-qualit--ALL-GENDER-_JR10447014"
+          "location": "Aguadilla, Puerto Rico",
+          "title": "Data Sience internship",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Data-Sience-internship_1214255/apply"
         },
         {
-          "company": "Airbus",
+          "company": "HPE",
           "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10447026",
-          "title": "STAGE  2027 -  Ingénieur Logistique (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE--2027----Ingnieur-Logistique--ALL-GENDER-_JR10447026"
+          "location": "Aguadilla, Puerto Rico",
+          "title": "Product software development - Internship",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Product-software-development---Internship_1213045/apply"
         },
         {
-          "company": "Airbus",
+          "company": "HPE",
           "is_new": false,
-          "location": "Le-Billone, JR10439563",
-          "title": "STAGE 2027 - Ingénieur Amélioration continue (h/f)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Le-Billone/STAGE-2027---Ingnieur-Amlioration-continue--h-f-_JR10439563"
+          "location": "Aguadilla, Puerto Rico",
+          "title": "Procurement operation analyst - Internship",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Procurement-operation-analyst---Internship_1213035/apply"
         },
         {
-          "company": "Airbus",
+          "company": "HPE",
           "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10441732",
-          "title": "STAGE 2027 - Gestion de Projets Chaîne d'Approvisionnement (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Gestion-de-Projets-Chane-d-Approvisionnement--ALL-GENDER-_JR10441732"
+          "location": "Aguadilla, Puerto Rico",
+          "title": "Software development - internship",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Software-development---internship_1213413/apply"
         },
         {
-          "company": "Airbus",
+          "company": "HPE",
           "is_new": false,
-          "location": "El-Puerto-Sta-Maria, JR10456406",
-          "title": "#DISCOVER I 2027-2028 Internship Industrial Logistic & Planning & Scheduling & Digital Operations  Cadiz",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/El-Puerto-Sta-Maria/XMLNAME--DISCOVER-I-2027-2028-Internship-Industrial-Logistic---Planning---Scheduling---Digital-Operations--Cadiz_JR10456406"
+          "location": "San Juan, Puerto Rico",
+          "title": "Systems/Software Testing Engineer Cloud & On-Premise Intern",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/San-Juan-Puerto-Rico-Puerto-Rico/Systems-Software-Testing-Engineer-Cloud---On-Premise-Intern_1218105/apply"
         },
         {
-          "company": "Airbus",
+          "company": "HPE",
           "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10449528",
-          "title": "STAGE 2027 - Systèmes de production industriels et simulation de flux  (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Systmes-de-production-industriels-et-simulation-de-flux---ALL-GENDER-_JR10449528"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Rochefort, JR10446284",
-          "title": "STAGE 2027 - Digitalisation outils Assurance Qualité transverse (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Rochefort/STAGE-2027---Digitalisation-outils-Assurance-Qualit-transverse--ALL-GENDER-_JR10446284"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Maulte-Area, JR10438609",
-          "title": "Stage 2027 - Technicien Amélioration Continue (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Maulte-Area/Stage-2027---Ingnieur-en-Amlioration-Continue--ALL-GENDER-_JR10438609"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Maulte-Area, JR10438601",
-          "title": "Stage 2027 - Technicien Amélioration Continue (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Maulte-Area/Stage-2027---Ingnieur-en-Amlioration-Continue--ALL-GENDER-_JR10438601"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Maulte-Area, JR10438594",
-          "title": "Stage 2027 - Technicien Amélioration Continue (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Maulte-Area/Stage-2027---Stagiaire-Amlioration-Continue--ALL-GENDER-_JR10438594"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10446433",
-          "title": "STAGE 2027 – Ingénieur des Processus & Gouvernance Outillage de Production (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-des-Processus---Gouvernance-Outillage-de-Production--ALL-GENDER-_JR10446433"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "El-Puerto-Sta-Maria, JR10456435",
-          "title": "#DISCOVER I 2027-2028 Composite Process Engineer Internship",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/El-Puerto-Sta-Maria/XMLNAME--DISCOVER-I-2027-2028-Composite-Process-Engineer-Internship_JR10456435"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "El-Puerto-Sta-Maria, JR10456421",
-          "title": "#DISCOVER I 2027-2028 Internship Industrial Supply Chain & Digital Operations Internship",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/El-Puerto-Sta-Maria/XMLNAME--DISCOVER-I-2027-2028-Internship-Industrial-Supply-Chain---Digital-Operations-Internship_JR10456421"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Illescas, JR10455975",
-          "title": "#Discover I 2027-2028 Industrial Maintenance Intern",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Illescas/XMLNAME--Discover-I-2027-2028-Industrial-Maintenance-Intern_JR10455975"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Illescas, JR10456526",
-          "title": "#DISCOVER I 2027-2028 Internship ME Industrial Robotics & Automation-Illescas",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Illescas/XMLNAME--DISCOVER-I-2027-2028-Internship-ME-Industrial-Robotics---Automation-Illescas_JR10456526"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Illescas, JR10455207",
-          "title": "#DISCOVER I 2027/2028 Supply Chain Illescas Internship",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Illescas/XMLNAME--DISCOVER-I-2027-2028-Supply-Chain-Illescas-Internship_JR10455207"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Rochefort, JR10448473",
-          "title": "STAGE 2027 - Stage en Contrôle de gestion (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Rochefort/STAGE-2027---Stage-en-Contrle-de-gestion--ALL-GENDER-_JR10448473"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Rochefort, JR10430316",
-          "title": "STAGE 2027 – Ingénieur Amélioration Continue en production (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Rochefort/STAGE-2027---Ingnieur-Amlioration-Continue-en-production--ALL-GENDER-_JR10430316"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "El-Puerto-Sta-Maria, JR10456446",
-          "title": "#DISCOVER I 2027-2028 Composite Process Engineer Intern",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/El-Puerto-Sta-Maria/XMLNAME--DISCOVER-I-2027-2028-Composite-Process-Engineer-Intern_JR10456446"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10446396",
-          "title": "STAGE 2027 - Ingénieur Support Technique Systèmes Avion (A350) (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-Support-Technique-Systmes-Avion--A350---ALL-GENDER-_JR10446396"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10445832",
-          "title": "STAGE 2027 - Ingénieur Production (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-Production--ALL-GENDER-_JR10445832"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10440261",
-          "title": "STAGE 2027 - Ingénieur de production (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-de-production--ALL-GENDER-_JR10440261"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Illescas, JR10456471",
-          "title": "#Discover I 2027-2028 A350 WLC Performance Support Internship",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Illescas/XMLNAME--Discover-I-2027-2028-A350-WLC-Performance-Support-Internship_JR10456471"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10437705",
-          "title": "STAGE 2027 – Déploiement de l'intelligence artificielle dans les métiers programme (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Dploiement-de-l-intelligence-artificielle-dans-les-mtiers-programme--ALL-GENDER-_JR10437705"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10445666",
-          "title": "STAGE 2027 - Ingénieur Support Industrialisation A350 (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-Support-Industrialisation-Panoplies-de-Fixations-A350--ALL-GENDER-_JR10445666"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10447008",
-          "title": "STAGE 2027 - Ingénieur assurance qualité (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-assurance-qualit--ALL-GENDER-_JR10447008"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "El-Puerto-Sta-Maria, JR10455689",
-          "title": "#XPLORER 2027 Finance Controlling Airbus Cádiz intern",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/El-Puerto-Sta-Maria/XMLNAME--XPLORER-2026-Finance-Controlling-Airbus-Cdiz_JR10455689"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10440253",
-          "title": "STAGE 2027 - Ingénieur Performance Opérationnelle et Digitalisation (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-Performance-Oprationnelle-et-Digitalisation--ALL-GENDER-_JR10440253"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Maulte-Area, JR10450070",
-          "title": "STAGE 2027 - Ingénieur en logistique industrielle et optimisation des flux (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Maulte-Area/STAGE-2027---Ingnieur-en-logistique-industrielle-et-optimisation-des-flux--ALL-GENDER-_JR10450070"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10443321",
-          "title": "STAGE 2027 - Ingénieur supply chain (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-supply-chain--ALL-GENDER-_JR10443321"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Rochefort, JR10447119",
-          "title": "STAGE 2027 - Ingénieur projet supply chain (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Rochefort/STAGE-2027---Ingnieur-projet-supply-chain--ALL-GENDER-_JR10447119"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10444848",
-          "title": "STAGE 2027 - Ingénieur méthodes et Lean Manufacturing (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Ingnieur-Mthodes---Lean-Manufacturing--ALL-GENDER-_JR10444848"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10442868",
-          "title": "STAGE 2027 - Support Ressources Humaines (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Support-Ressources-Humaines--ALL-GENDER-_JR10442868"
-        },
-        {
-          "company": "Airbus",
-          "is_new": false,
-          "location": "Saint-Nazaire-Area, JR10447093",
-          "title": "STAGE 2027 - IA & Transformation Digital Supply Chain  (ALL GENDER)",
-          "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Saint-Nazaire-Area/STAGE-2027---IA---Transformation-Digital-Supply-Chain---ALL-GENDER-_JR10447093"
+          "location": "Kutna Hora, Czechia",
+          "title": "AI & Automation Intern – Product Engineering / NPI",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Kutna-Hora-Czech-Republic/AI---Automation-Intern---Product-Engineering---NPI_1216274/apply"
         }
       ],
-      "unknown_location_total": 112
+      "unknown_location_total": 30
     }
   },
-  "generated": "2026-12-01T06:22:30.473221+01:00"
+  "generated": "2026-12-02T13:49:55.718960+01:00"
 }
