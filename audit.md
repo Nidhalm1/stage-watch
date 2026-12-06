@@ -16,7 +16,7 @@ mistake (a French site being read as foreign).
 
 ## Stage Watch
 
-`board.html` &middot; sweep of 2026-12-05
+`board.html` &middot; sweep of 2026-12-06
 
 ### Unrecognised location - 8
 
@@ -84,20 +84,30 @@ mistake (a French site being read as foreign).
 
 ## French Tech Watch
 
-`board2.html` &middot; sweep of 2026-12-05
+`board2.html` &middot; sweep of 2026-12-06
 
-### Unrecognised location - 6
+### Unrecognised location - 16
 
 | Company | Title | Location |
 |---|---|---|
-| Siemens | [Electromechanical Design Intern (12 Months)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/527606) | - |
-| Siemens | [User Researcher Intern - Strategic Student Program](https://jobs.siemens.com/en_US/externaljobs/JobDetail/528110) | - |
-| Siemens | [Fresh Graduate Engineer - Internship (Omani National) @Siemens Mobility Oman](https://jobs.siemens.com/en_US/externaljobs/JobDetail/522447) | - |
+| OVHcloud | [Stage Talent Acquisition Specialist Industry H/F/N](https://careers.ovhcloud.com/job/ROUBAIX-Stage-Talent-Acquisition-Specialist-Industry-HFN-59100/1453958133/) | ROUBAIX |
+| OVHcloud | [Stage - Office Manager City H/F/N](https://careers.ovhcloud.com/job/ROUBAIX-Stage-Office-Manager-City-HFN-59100/1451369233/) | ROUBAIX |
+| OVHcloud | [Stage - Chef de projet documentation industrielle H/F/N](https://careers.ovhcloud.com/job/CROIX-Stage-Chef-de-projet-documentation-industrielle-HFN-59170/1449283133/) | CROIX |
+| OVHcloud | [STAGE ( 4-6 mois)Développeur Logiciel H/F/N](https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%28-4-6-mois%29D%C3%A9veloppeur-Logiciel-HFN-QC-H3A-2N4/1457360133/) | MONTR%C3%89AL %28QU%C3%89BEC%29 |
+| OVHcloud | [STAGE (4-6 mois) Ingénieur Logiciel](https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%284-6-mois%29-Ing%C3%A9nieur-Logiciel-QC-H3A-2N4/1456987433/) | MONTR%C3%89AL %28QU%C3%89BEC%29 |
+| OVHcloud | [STAGE ( 4-6mois) Ingénieur Logiciel H/F/N](https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%28-4-6mois%29-Ing%C3%A9nieur-Logiciel-HFN-QC-H3A-2N4/1457011033/) | MONTR%C3%89AL %28QU%C3%89BEC%29 |
+| OVHcloud | [STAGE Représentant des ventes](https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-Repr%C3%A9sentant-des-ventes-QC-H3A-2N4/1459899233/) | MONTR%C3%89AL %28QU%C3%89BEC%29 |
+| OVHcloud | [Compensation Specialist H/F/N](https://careers.ovhcloud.com/job/ROUBAIX-Compensation-Specialist-HFN-59100/1460300533/) | ROUBAIX |
+| OVHcloud | [Stage - Développeur FullStack & IA appliquée au test F/H/N](https://careers.ovhcloud.com/job/ROUBAIX-Stage-D%C3%A9veloppeur-FullStack-&-IA-appliqu%C3%A9e-au-test-FHN-59100/1450224733/) | ROUBAIX |
+| OVHcloud | [STAGE fin d'études - Ingénieur R&D refroidissement liquide/diphasique H/F/N](https://careers.ovhcloud.com/job/CROIX-STAGE-fin-d&apos;%C3%A9tudes-Ing%C3%A9nieur-R&D-refroidissement-liquidediphasique-HFN-59170/1448204533/) | CROIX |
+| OVHcloud | [Industrial Lean Officer H/F/N](https://careers.ovhcloud.com/job/ROUBAIX-Industrial-Lean-Officer-HFN-59100/1449308133/) | ROUBAIX |
+| OVHcloud | [STAGE (4-6 mois) Ingénieur Logiciel](https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%284-6-mois%29-Ing%C3%A9nieur-Logiciel-QC-H3A-2N4/1458215733/) | MONTR%C3%89AL %28QU%C3%89BEC%29 |
+| OVHcloud | [Internship HR/Office Manager (m/f/x) - 3 Monate](https://careers.ovhcloud.com/job/K%C3%96LN-Internship-HROffice-Manager-%28mfx%29-3-Monate-50825/1398232533/) | K%C3%96LN |
+| Siemens | [Intern – Commissioning Engineer](https://jobs.siemens.com/en_US/externaljobs/JobDetail/524118) | - |
+| Siemens | [eMobility Experience Program Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/531289) | - |
 | Siemens | [Strategic Student Program: Digital Enterprise Software Applications Internship (Summer 2027, GSCS)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/527491) | - |
-| Siemens | [Scientific ML for Fluid Dynamics Simulations Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/531764) | - |
-| Siemens | [System Simulation and AI-driven Design Engineer - Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/531763) | - |
 
-### Not tech - 78 (showing the first 60)
+### Not tech - 76 (showing the first 60)
 
 | Company | Title | Location |
 |---|---|---|
@@ -156,13 +166,13 @@ mistake (a French site being read as foreign).
 | Alten | [Stage Qualité – Secteur Nucléaire (ISO 9001) (H/F)](https://jobs.smartrecruiters.com/alten/744000162244664) | Grenoble, fr |
 | Alten | [Stage de fin d'étude - Chargé de recrutement H/F](https://jobs.smartrecruiters.com/alten/744000162033027) | Boulogne-Billancourt, fr |
 | Alten | [Chargé(e) de recrutement - Stage](https://jobs.smartrecruiters.com/alten/744000161264058) | Vitrolles, fr |
-| Alten | [Stage fin d'étude - Chargé d’affaires logistique/supply chain – énergie/nucléaire - 6 mois H/F](https://jobs.smartrecruiters.com/alten/744000160161160) | Sèvres, fr |
 | Alten | [Internship Offer – Product Owner (Project Management Tool)](https://jobs.smartrecruiters.com/alten/744000131167400) | Toulouse, fr |
 | Ubisoft | [Stage - 6 mois - Level Artist (F/H/NB) [AAA Project] - Janvier 2027](https://jobs.smartrecruiters.com/Ubisoft2/744000163854970) | Annecy, fr |
 | Ubisoft | [Stage - 6 mois - Level Designer (F/H/NB) [AAA Project]  - Janvier 2027](https://jobs.smartrecruiters.com/Ubisoft2/744000163855239) | Annecy, fr |
 | Ubisoft | [R&D Assistant - Neural Compositing for Real-Time Graphics - INTERNSHIP (F/M/NB)](https://jobs.smartrecruiters.com/Ubisoft2/744000161854669) | Bordeaux, fr |
+| Ubisoft | [R&D Assistant - Neural Appearance for Real-Time Graphics - INTERNSHIP (F/M/NB)](https://jobs.smartrecruiters.com/Ubisoft2/744000161854529) | Bordeaux, fr |
 
-### Outside France - 54 (sample below)
+### Outside France - 56 (sample below)
 
 | Company | Title | Location |
 |---|---|---|
@@ -186,7 +196,7 @@ mistake (a French site being read as foreign).
 
 ## Defence, Finance & Silicon Watch
 
-`board3.html` &middot; sweep of 2026-12-05
+`board3.html` &middot; sweep of 2026-12-06
 
 ### Unrecognised location - 29
 
@@ -199,30 +209,30 @@ mistake (a French site being read as foreign).
 | HPE | [Document Control Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Document-Control-Intern_1210991/apply) | Heredia, Heredia, Costa Rica |
 | HPE | [Data Analytics Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Data-Analytics-Intern_1210982/apply) | Heredia, Heredia, Costa Rica |
 | HPE | [Software Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Software-Intern_1215275-1/apply) | Aguadilla, Puerto Rico |
-| HPE | [VLSI Engineer Internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/VLSI-Engineer-Internship_1214036/apply) | Heredia, Heredia, Costa Rica |
 | HPE | [Intern - Bachelor's Tech](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelor-s-Tech_1216552/apply) | Heredia, Heredia, Costa Rica |
 | HPE | [Intern - Bachelors Tech](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214221/apply) | Heredia, Heredia, Costa Rica |
 | HPE | [Software Engineering(Systems) Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Software-Engineering-Systems--Intern_1210981/apply) | Heredia, Heredia, Costa Rica |
 | HPE | [Supply Chain Planning Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Supply-Chain-Planning-Intern_1212998/apply) | Heredia, Heredia, Costa Rica |
-| HPE | [Intern - Bachelors Tech](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214087/apply) | Heredia, Heredia, Costa Rica |
-| HPE | [Intern - Bachelors Tech](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214079/apply) | Heredia, Heredia, Costa Rica |
 | HPE | [Intern - Bachelors Tech](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214078/apply) | Heredia, Heredia, Costa Rica |
-| HPE | [Intern - Bachelors Tech](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214086/apply) | Heredia, Heredia, Costa Rica |
 | HPE | [Software Engineering(Systems) Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Software-Engineering-Systems--Intern_1210993/apply) | Heredia, Heredia, Costa Rica |
+| HPE | [Intern - Bachelors Tech](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214086/apply) | Heredia, Heredia, Costa Rica |
+| HPE | [Intern - Bachelors Tech](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214079/apply) | Heredia, Heredia, Costa Rica |
+| HPE | [Intern - Bachelors Tech](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214087/apply) | Heredia, Heredia, Costa Rica |
 | HPE | [Intern - Bachelors Tech](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214080/apply) | Heredia, Heredia, Costa Rica |
+| HPE | [VLSI Engineer Internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/VLSI-Engineer-Internship_1214036/apply) | Heredia, Heredia, Costa Rica |
 | HPE | [Storage Hardware Operations Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Storage-Hardware-Operations-Intern_1210994/apply) | Heredia, Heredia, Costa Rica |
 | HPE | [Cloud Developer Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Cloud-Developer-Intern_1215274-1/apply) | Aguadilla, Puerto Rico |
 | HPE | [Embedded Software Engineer Internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Embedded-Software-Engineer-Internship_1214117/apply) | Heredia, Heredia, Costa Rica |
-| HPE | [Storage NPI Program Management Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Storage-NPI-Program-Management-Intern_1210990/apply) | Heredia, Heredia, Costa Rica |
 | HPE | [Contract Administrator (Internship)](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Contract-Administrator--Internship-_1213007/apply) | Heredia, Heredia, Costa Rica |
 | HPE | [Data Sience internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Data-Sience-internship_1214255/apply) | Aguadilla, Puerto Rico |
-| HPE | [Product software development - Internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Product-software-development---Internship_1213045/apply) | Aguadilla, Puerto Rico |
 | HPE | [Procurement operation analyst - Internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Procurement-operation-analyst---Internship_1213035/apply) | Aguadilla, Puerto Rico |
+| HPE | [Product software development - Internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Product-software-development---Internship_1213045/apply) | Aguadilla, Puerto Rico |
 | HPE | [Software development - internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Software-development---internship_1213413/apply) | Aguadilla, Puerto Rico |
 | HPE | [Systems/Software Testing Engineer Cloud & On-Premise Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/San-Juan-Puerto-Rico-Puerto-Rico/Systems-Software-Testing-Engineer-Cloud---On-Premise-Intern_1218105/apply) | San Juan, Puerto Rico |
 | HPE | [AI & Automation Intern – Product Engineering / NPI](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Kutna-Hora-Czech-Republic/AI---Automation-Intern---Product-Engineering---NPI_1216274/apply) | Kutna Hora, Czechia |
+| HPE | [Storage NPI Program Management Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Storage-NPI-Program-Management-Intern_1210990/apply) | Heredia, Heredia, Costa Rica |
 
-### Not tech - 515 (showing the first 60)
+### Not tech - 513 (showing the first 60)
 
 | Company | Title | Location |
 |---|---|---|
@@ -269,12 +279,12 @@ mistake (a French site being read as foreign).
 | Dassault Systemes | [STAGE – Analyste en gestion des risques - GRC (F/H)](https://www.3ds.com/careers/jobs/stage-analyste-en-gestion-des-risques-grc-f-h-549514) | France, Vélizy-Villacoublay |
 | Dassault Systemes | [STAGE - Chargé de Planification Stratégique (F/H)](https://www.3ds.com/careers/jobs/stage-charge-de-planification-strategique-f-h-549714) | France, Vélizy-Villacoublay |
 | Dassault Systemes | [STAGE - Ingénieur Avant-vente CATIA AI Engineering (F/H)](https://www.3ds.com/careers/jobs/stage-ingenieur-avant-vente-catia-ai-engineering-f-h-549698) | France, Aix en Provence |
-| Dassault Systemes | [STAGE – Chargé de communication interne et projets RSE (F/H)](https://www.3ds.com/careers/jobs/stage-charge-de-communication-interne-et-projets-rse-f-h-549503) | France, Vélizy-Villacoublay |
-| Dassault Systemes | [STAGE - Construction d’un modèle de décision médicale partagée en intégrant le jumeau numérique/virtuel du patient (F/H)](https://www.3ds.com/careers/jobs/stage-construction-d-un-modele-de-decision-medicale-partagee-en-integrant-le-jumeau-numerique-virtuel-du-patient-f-h-549383) | France, Valbonne |
-| Dassault Systemes | [STAGE – Communication Marque Employeur (F/H)](https://www.3ds.com/careers/jobs/stage-communication-marque-employeur-f-h-549331) | France, Vélizy-Villacoublay |
-| Dassault Systemes | [STAGE – Marketing opérationnel & digital (F/H)](https://www.3ds.com/careers/jobs/stage-marketing-operationnel-digital-f-h-549191) | France, Meudon La Foret |
-| Dassault Systemes | [STAGE - Business Developper (F/H)](https://www.3ds.com/careers/jobs/stage-business-developper-f-h-549188) | France, Meudon La Foret |
 | Dassault Systemes | [STAGE - Fiscaliste (F/H)](https://www.3ds.com/careers/jobs/stage-fiscaliste-f-h-549045) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE – Communication Marque Employeur (F/H)](https://www.3ds.com/careers/jobs/stage-communication-marque-employeur-f-h-549331) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE - Business Developper (F/H)](https://www.3ds.com/careers/jobs/stage-business-developper-f-h-549188) | France, Meudon La Foret |
+| Dassault Systemes | [STAGE – Chargé de communication interne et projets RSE (F/H)](https://www.3ds.com/careers/jobs/stage-charge-de-communication-interne-et-projets-rse-f-h-549503) | France, Vélizy-Villacoublay |
+| Dassault Systemes | [STAGE – Marketing opérationnel & digital (F/H)](https://www.3ds.com/careers/jobs/stage-marketing-operationnel-digital-f-h-549191) | France, Meudon La Foret |
+| Dassault Systemes | [STAGE - Construction d’un modèle de décision médicale partagée en intégrant le jumeau numérique/virtuel du patient (F/H)](https://www.3ds.com/careers/jobs/stage-construction-d-un-modele-de-decision-medicale-partagee-en-integrant-le-jumeau-numerique-virtuel-du-patient-f-h-549383) | France, Valbonne |
 | Societe Generale | [STAGE CONSEILLER CLIENTELE ESSENTIEL](https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-essentiel-1069-fr) | Wattignies, France |
 | Societe Generale | [ANALYSTE ESG](https://careers.societegenerale.com/offres-d-emploi/analyste-esg-26000NPF-fr) | Paris 9, France |
 | Societe Generale | [STAGE Conseiller Clientèle](https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-1082-fr) | Bruz, France |

@@ -266,7 +266,7 @@
         }
       ],
       "non_tech_total": 24,
-      "stamp": "2026-12-05",
+      "stamp": "2026-12-06",
       "unknown_location": [
         {
           "company": "Cloudflare",
@@ -329,7 +329,7 @@
     },
     "board2.html": {
       "board": "French Tech Watch",
-      "foreign_count": 54,
+      "foreign_count": 56,
       "foreign_sample": [
         {
           "company": "Back Market",
@@ -811,13 +811,6 @@
         {
           "company": "Alten",
           "is_new": false,
-          "location": "Sèvres, fr",
-          "title": "Stage fin d'étude - Chargé d’affaires logistique/supply chain – énergie/nucléaire - 6 mois H/F",
-          "url": "https://jobs.smartrecruiters.com/alten/744000160161160"
-        },
-        {
-          "company": "Alten",
-          "is_new": false,
           "location": "Toulouse, fr",
           "title": "Internship Offer – Product Owner (Project Management Tool)",
           "url": "https://jobs.smartrecruiters.com/alten/744000131167400"
@@ -842,55 +835,132 @@
           "location": "Bordeaux, fr",
           "title": "R&D Assistant - Neural Compositing for Real-Time Graphics - INTERNSHIP (F/M/NB)",
           "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000161854669"
+        },
+        {
+          "company": "Ubisoft",
+          "is_new": false,
+          "location": "Bordeaux, fr",
+          "title": "R&D Assistant - Neural Appearance for Real-Time Graphics - INTERNSHIP (F/M/NB)",
+          "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000161854529"
         }
       ],
-      "non_tech_total": 78,
-      "stamp": "2026-12-05",
+      "non_tech_total": 76,
+      "stamp": "2026-12-06",
       "unknown_location": [
         {
-          "company": "Siemens",
+          "company": "OVHcloud",
           "is_new": true,
-          "location": "",
-          "title": "Electromechanical Design Intern (12 Months)",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527606"
+          "location": "ROUBAIX",
+          "title": "Stage Talent Acquisition Specialist Industry H/F/N",
+          "url": "https://careers.ovhcloud.com/job/ROUBAIX-Stage-Talent-Acquisition-Specialist-Industry-HFN-59100/1453958133/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "ROUBAIX",
+          "title": "Stage - Office Manager City H/F/N",
+          "url": "https://careers.ovhcloud.com/job/ROUBAIX-Stage-Office-Manager-City-HFN-59100/1451369233/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "CROIX",
+          "title": "Stage - Chef de projet documentation industrielle H/F/N",
+          "url": "https://careers.ovhcloud.com/job/CROIX-Stage-Chef-de-projet-documentation-industrielle-HFN-59170/1449283133/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
+          "title": "STAGE ( 4-6 mois)Développeur Logiciel H/F/N",
+          "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%28-4-6-mois%29D%C3%A9veloppeur-Logiciel-HFN-QC-H3A-2N4/1457360133/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
+          "title": "STAGE (4-6 mois) Ingénieur Logiciel",
+          "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%284-6-mois%29-Ing%C3%A9nieur-Logiciel-QC-H3A-2N4/1456987433/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
+          "title": "STAGE ( 4-6mois) Ingénieur Logiciel H/F/N",
+          "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%28-4-6mois%29-Ing%C3%A9nieur-Logiciel-HFN-QC-H3A-2N4/1457011033/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
+          "title": "STAGE Représentant des ventes",
+          "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-Repr%C3%A9sentant-des-ventes-QC-H3A-2N4/1459899233/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "ROUBAIX",
+          "title": "Compensation Specialist H/F/N",
+          "url": "https://careers.ovhcloud.com/job/ROUBAIX-Compensation-Specialist-HFN-59100/1460300533/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "ROUBAIX",
+          "title": "Stage - Développeur FullStack & IA appliquée au test F/H/N",
+          "url": "https://careers.ovhcloud.com/job/ROUBAIX-Stage-D%C3%A9veloppeur-FullStack-&-IA-appliqu%C3%A9e-au-test-FHN-59100/1450224733/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "CROIX",
+          "title": "STAGE fin d'études - Ingénieur R&D refroidissement liquide/diphasique H/F/N",
+          "url": "https://careers.ovhcloud.com/job/CROIX-STAGE-fin-d&apos;%C3%A9tudes-Ing%C3%A9nieur-R&D-refroidissement-liquidediphasique-HFN-59170/1448204533/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "ROUBAIX",
+          "title": "Industrial Lean Officer H/F/N",
+          "url": "https://careers.ovhcloud.com/job/ROUBAIX-Industrial-Lean-Officer-HFN-59100/1449308133/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
+          "title": "STAGE (4-6 mois) Ingénieur Logiciel",
+          "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%284-6-mois%29-Ing%C3%A9nieur-Logiciel-QC-H3A-2N4/1458215733/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "K%C3%96LN",
+          "title": "Internship HR/Office Manager (m/f/x) - 3 Monate",
+          "url": "https://careers.ovhcloud.com/job/K%C3%96LN-Internship-HROffice-Manager-%28mfx%29-3-Monate-50825/1398232533/"
         },
         {
           "company": "Siemens",
           "is_new": true,
           "location": "",
-          "title": "User Researcher Intern - Strategic Student Program",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528110"
+          "title": "Intern – Commissioning Engineer",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524118"
         },
         {
           "company": "Siemens",
           "is_new": true,
           "location": "",
-          "title": "Fresh Graduate Engineer - Internship (Omani National) @Siemens Mobility Oman",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/522447"
+          "title": "eMobility Experience Program Internship",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531289"
         },
         {
           "company": "Siemens",
-          "is_new": true,
+          "is_new": false,
           "location": "",
           "title": "Strategic Student Program: Digital Enterprise Software Applications Internship (Summer 2027, GSCS)",
           "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527491"
-        },
-        {
-          "company": "Siemens",
-          "is_new": false,
-          "location": "",
-          "title": "Scientific ML for Fluid Dynamics Simulations Internship",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531764"
-        },
-        {
-          "company": "Siemens",
-          "is_new": false,
-          "location": "",
-          "title": "System Simulation and AI-driven Design Engineer - Internship",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531763"
         }
       ],
-      "unknown_location_total": 6
+      "unknown_location_total": 16
     },
     "board3.html": {
       "board": "Defence, Finance & Silicon Watch",
@@ -1293,15 +1363,8 @@
           "company": "Dassault Systemes",
           "is_new": false,
           "location": "France, Vélizy-Villacoublay",
-          "title": "STAGE – Chargé de communication interne et projets RSE (F/H)",
-          "url": "https://www.3ds.com/careers/jobs/stage-charge-de-communication-interne-et-projets-rse-f-h-549503"
-        },
-        {
-          "company": "Dassault Systemes",
-          "is_new": false,
-          "location": "France, Valbonne",
-          "title": "STAGE - Construction d’un modèle de décision médicale partagée en intégrant le jumeau numérique/virtuel du patient (F/H)",
-          "url": "https://www.3ds.com/careers/jobs/stage-construction-d-un-modele-de-decision-medicale-partagee-en-integrant-le-jumeau-numerique-virtuel-du-patient-f-h-549383"
+          "title": "STAGE - Fiscaliste (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-fiscaliste-f-h-549045"
         },
         {
           "company": "Dassault Systemes",
@@ -1314,13 +1377,6 @@
           "company": "Dassault Systemes",
           "is_new": false,
           "location": "France, Meudon La Foret",
-          "title": "STAGE – Marketing opérationnel & digital (F/H)",
-          "url": "https://www.3ds.com/careers/jobs/stage-marketing-operationnel-digital-f-h-549191"
-        },
-        {
-          "company": "Dassault Systemes",
-          "is_new": false,
-          "location": "France, Meudon La Foret",
           "title": "STAGE - Business Developper (F/H)",
           "url": "https://www.3ds.com/careers/jobs/stage-business-developper-f-h-549188"
         },
@@ -1328,8 +1384,22 @@
           "company": "Dassault Systemes",
           "is_new": false,
           "location": "France, Vélizy-Villacoublay",
-          "title": "STAGE - Fiscaliste (F/H)",
-          "url": "https://www.3ds.com/careers/jobs/stage-fiscaliste-f-h-549045"
+          "title": "STAGE – Chargé de communication interne et projets RSE (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-charge-de-communication-interne-et-projets-rse-f-h-549503"
+        },
+        {
+          "company": "Dassault Systemes",
+          "is_new": false,
+          "location": "France, Meudon La Foret",
+          "title": "STAGE – Marketing opérationnel & digital (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-marketing-operationnel-digital-f-h-549191"
+        },
+        {
+          "company": "Dassault Systemes",
+          "is_new": false,
+          "location": "France, Valbonne",
+          "title": "STAGE - Construction d’un modèle de décision médicale partagée en intégrant le jumeau numérique/virtuel du patient (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-construction-d-un-modele-de-decision-medicale-partagee-en-integrant-le-jumeau-numerique-virtuel-du-patient-f-h-549383"
         },
         {
           "company": "Societe Generale",
@@ -1409,8 +1479,8 @@
           "url": "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-particulier-476-fr"
         }
       ],
-      "non_tech_total": 515,
-      "stamp": "2026-12-05",
+      "non_tech_total": 513,
+      "stamp": "2026-12-06",
       "unknown_location": [
         {
           "company": "Dassault Aviation",
@@ -1465,13 +1535,6 @@
           "company": "HPE",
           "is_new": false,
           "location": "Heredia, Heredia, Costa Rica",
-          "title": "VLSI Engineer Internship",
-          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/VLSI-Engineer-Internship_1214036/apply"
-        },
-        {
-          "company": "HPE",
-          "is_new": false,
-          "location": "Heredia, Heredia, Costa Rica",
           "title": "Intern - Bachelor's Tech",
           "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelor-s-Tech_1216552/apply"
         },
@@ -1501,28 +1564,7 @@
           "is_new": false,
           "location": "Heredia, Heredia, Costa Rica",
           "title": "Intern - Bachelors Tech",
-          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214087/apply"
-        },
-        {
-          "company": "HPE",
-          "is_new": false,
-          "location": "Heredia, Heredia, Costa Rica",
-          "title": "Intern - Bachelors Tech",
-          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214079/apply"
-        },
-        {
-          "company": "HPE",
-          "is_new": false,
-          "location": "Heredia, Heredia, Costa Rica",
-          "title": "Intern - Bachelors Tech",
           "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214078/apply"
-        },
-        {
-          "company": "HPE",
-          "is_new": false,
-          "location": "Heredia, Heredia, Costa Rica",
-          "title": "Intern - Bachelors Tech",
-          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214086/apply"
         },
         {
           "company": "HPE",
@@ -1536,7 +1578,35 @@
           "is_new": false,
           "location": "Heredia, Heredia, Costa Rica",
           "title": "Intern - Bachelors Tech",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214086/apply"
+        },
+        {
+          "company": "HPE",
+          "is_new": false,
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "Intern - Bachelors Tech",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214079/apply"
+        },
+        {
+          "company": "HPE",
+          "is_new": false,
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "Intern - Bachelors Tech",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214087/apply"
+        },
+        {
+          "company": "HPE",
+          "is_new": false,
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "Intern - Bachelors Tech",
           "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214080/apply"
+        },
+        {
+          "company": "HPE",
+          "is_new": false,
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "VLSI Engineer Internship",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/VLSI-Engineer-Internship_1214036/apply"
         },
         {
           "company": "HPE",
@@ -1563,13 +1633,6 @@
           "company": "HPE",
           "is_new": false,
           "location": "Heredia, Heredia, Costa Rica",
-          "title": "Storage NPI Program Management Intern",
-          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Storage-NPI-Program-Management-Intern_1210990/apply"
-        },
-        {
-          "company": "HPE",
-          "is_new": false,
-          "location": "Heredia, Heredia, Costa Rica",
           "title": "Contract Administrator (Internship)",
           "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Contract-Administrator--Internship-_1213007/apply"
         },
@@ -1584,15 +1647,15 @@
           "company": "HPE",
           "is_new": false,
           "location": "Aguadilla, Puerto Rico",
-          "title": "Product software development - Internship",
-          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Product-software-development---Internship_1213045/apply"
+          "title": "Procurement operation analyst - Internship",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Procurement-operation-analyst---Internship_1213035/apply"
         },
         {
           "company": "HPE",
           "is_new": false,
           "location": "Aguadilla, Puerto Rico",
-          "title": "Procurement operation analyst - Internship",
-          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Procurement-operation-analyst---Internship_1213035/apply"
+          "title": "Product software development - Internship",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Product-software-development---Internship_1213045/apply"
         },
         {
           "company": "HPE",
@@ -1614,10 +1677,17 @@
           "location": "Kutna Hora, Czechia",
           "title": "AI & Automation Intern – Product Engineering / NPI",
           "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Kutna-Hora-Czech-Republic/AI---Automation-Intern---Product-Engineering---NPI_1216274/apply"
+        },
+        {
+          "company": "HPE",
+          "is_new": false,
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "Storage NPI Program Management Intern",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Storage-NPI-Program-Management-Intern_1210990/apply"
         }
       ],
       "unknown_location_total": 29
     }
   },
-  "generated": "2026-12-05T23:07:51.991524+01:00"
+  "generated": "2026-12-06T23:12:46.472717+01:00"
 }
