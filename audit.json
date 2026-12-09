@@ -2,7 +2,7 @@
   "boards": {
     "board.html": {
       "board": "Stage Watch",
-      "foreign_count": 641,
+      "foreign_count": 642,
       "foreign_sample": [
         {
           "company": "Datadog",
@@ -26,13 +26,13 @@
           "company": "MongoDB",
           "location": "New York City",
           "title": "2027 - AI and People Transformation Intern, NYC",
-          "url": "https://www.mongodb.com/careers/job/?gh_jid=8346138"
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940"
         },
         {
           "company": "MongoDB",
           "location": "San Francisco",
           "title": "2027 - Finance Intern, San Francisco",
-          "url": "https://www.mongodb.com/careers/job/?gh_jid=8346144"
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8462946"
         },
         {
           "company": "MongoDB",
@@ -56,7 +56,7 @@
           "company": "MongoDB",
           "location": "New York City",
           "title": "2027 - Tax Intern, New York City",
-          "url": "https://www.mongodb.com/careers/job/?gh_jid=8301842"
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8462947"
         },
         {
           "company": "Snowflake",
@@ -162,13 +162,6 @@
         {
           "company": "Amazon / AWS",
           "is_new": false,
-          "location": "Clichy, Ile-de-France, FRA",
-          "title": "Account Representative Intern, Early Career - 2027",
-          "url": "https://www.amazon.jobs/en/jobs/10557604/account-representative-intern-early-career-2027"
-        },
-        {
-          "company": "Amazon / AWS",
-          "is_new": false,
           "location": "Toulouse, Occitanie, FRA",
           "title": "Operations Intern - Région Sud - Start Date 2027",
           "url": "https://www.amazon.jobs/en/jobs/10504848/operations-intern-region-sud-start-date-2027"
@@ -197,20 +190,6 @@
         {
           "company": "Amazon / AWS",
           "is_new": false,
-          "location": "Lyon, Auvergne-Rhone-Alpes, FRA",
-          "title": "Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027",
-          "url": "https://www.amazon.jobs/en/jobs/10575611/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
-        },
-        {
-          "company": "Amazon / AWS",
-          "is_new": false,
-          "location": "Beauchamp, Ile-de-France, FRA",
-          "title": "Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027",
-          "url": "https://www.amazon.jobs/en/jobs/10574522/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
-        },
-        {
-          "company": "Amazon / AWS",
-          "is_new": false,
           "location": "Brétigny-sur-Orge, Ile-de-France, FRA",
           "title": "Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027",
           "url": "https://www.amazon.jobs/en/jobs/10575606/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
@@ -221,6 +200,20 @@
           "location": "Lauwin-Planque, Hauts-de-France, FRA",
           "title": "Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027",
           "url": "https://www.amazon.jobs/en/jobs/10575484/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
+        },
+        {
+          "company": "Amazon / AWS",
+          "is_new": false,
+          "location": "Lyon, Auvergne-Rhone-Alpes, FRA",
+          "title": "Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027",
+          "url": "https://www.amazon.jobs/en/jobs/10575611/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
+        },
+        {
+          "company": "Amazon / AWS",
+          "is_new": false,
+          "location": "Beauchamp, Ile-de-France, FRA",
+          "title": "Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027",
+          "url": "https://www.amazon.jobs/en/jobs/10574522/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
         },
         {
           "company": "Amazon / AWS",
@@ -260,13 +253,20 @@
         {
           "company": "Amazon / AWS",
           "is_new": false,
+          "location": "Clichy, Ile-de-France, FRA",
+          "title": "Account Representative Intern, Early Career - 2027",
+          "url": "https://www.amazon.jobs/en/jobs/10557604/account-representative-intern-early-career-2027"
+        },
+        {
+          "company": "Amazon / AWS",
+          "is_new": false,
           "location": "Paris, Ile-de-France, FRA",
           "title": " AWS Commercial Sales Internship",
           "url": "https://www.amazon.jobs/en/jobs/10587751/aws-commercial-sales-internship"
         }
       ],
       "non_tech_total": 24,
-      "stamp": "2026-12-08",
+      "stamp": "2026-12-09",
       "unknown_location": [
         {
           "company": "Cloudflare",
@@ -329,7 +329,7 @@
     },
     "board2.html": {
       "board": "French Tech Watch",
-      "foreign_count": 56,
+      "foreign_count": 58,
       "foreign_sample": [
         {
           "company": "Back Market",
@@ -587,13 +587,20 @@
         {
           "company": "Sopra Steria",
           "is_new": true,
+          "location": "Nantes, fr",
+          "title": "Stage – Chef(fe) de Projet adjoint(e) / PMO – Services Publics – Nantes",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165994193"
+        },
+        {
+          "company": "Sopra Steria",
+          "is_new": false,
           "location": "La Garde, fr",
           "title": "Stage - Extension de fonctionnalités dans la librairie d’estimation de performances optroniques LIBPIR - Toulon",
           "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165728159"
         },
         {
           "company": "Sopra Steria",
-          "is_new": true,
+          "is_new": false,
           "location": "Colomiers, fr",
           "title": "Stage démonstrateur SCADA / Smart Factory - Colomiers",
           "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165697930"
@@ -747,7 +754,7 @@
         },
         {
           "company": "Alten",
-          "is_new": true,
+          "is_new": false,
           "location": "Grenoble, fr",
           "title": "Stage Edge Computing – Supervision Énergétique (H/F)",
           "url": "https://jobs.smartrecruiters.com/alten/744000165787805"
@@ -786,13 +793,6 @@
           "location": "Bezons, fr",
           "title": "Stage - Controle de gestion (H/F)",
           "url": "https://jobs.smartrecruiters.com/alten/744000162739240"
-        },
-        {
-          "company": "Alten",
-          "is_new": false,
-          "location": "Grenoble, fr",
-          "title": "Stage Qualité – Secteur Nucléaire (ISO 9001) (H/F)",
-          "url": "https://jobs.smartrecruiters.com/alten/744000162244664"
         },
         {
           "company": "Alten",
@@ -844,8 +844,8 @@
           "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000161854529"
         }
       ],
-      "non_tech_total": 76,
-      "stamp": "2026-12-08",
+      "non_tech_total": 75,
+      "stamp": "2026-12-09",
       "unknown_location": [
         {
           "company": "OVHcloud",
@@ -867,6 +867,13 @@
           "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
           "title": "STAGE ( 4-6 mois)Développeur Logiciel H/F/N",
           "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%28-4-6-mois%29D%C3%A9veloppeur-Logiciel-HFN-QC-H3A-2N4/1457360133/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": true,
+          "location": "ROUBAIX",
+          "title": "Stage Internal Auditor H/F/N",
+          "url": "https://careers.ovhcloud.com/job/ROUBAIX-Stage-Internal-Auditor-HFN-59100/1464305233/"
         },
         {
           "company": "OVHcloud",
@@ -898,17 +905,10 @@
         },
         {
           "company": "OVHcloud",
-          "is_new": false,
+          "is_new": true,
           "location": "ROUBAIX",
-          "title": "Stage - Développeur FullStack & IA appliquée au test F/H/N",
-          "url": "https://careers.ovhcloud.com/job/ROUBAIX-Stage-D%C3%A9veloppeur-FullStack-&-IA-appliqu%C3%A9e-au-test-FHN-59100/1450224733/"
-        },
-        {
-          "company": "OVHcloud",
-          "is_new": false,
-          "location": "CROIX",
-          "title": "STAGE fin d'études - Ingénieur R&D refroidissement liquide/diphasique H/F/N",
-          "url": "https://careers.ovhcloud.com/job/CROIX-STAGE-fin-d&apos;%C3%A9tudes-Ing%C3%A9nieur-R&D-refroidissement-liquidediphasique-HFN-59170/1448204533/"
+          "title": "HR Dev & Career Officer H/F/N",
+          "url": "https://careers.ovhcloud.com/job/ROUBAIX-HR-Dev-&-Career-Officer-HFN-59100/1464309133/"
         },
         {
           "company": "OVHcloud",
@@ -933,48 +933,6 @@
         },
         {
           "company": "Siemens",
-          "is_new": true,
-          "location": "",
-          "title": "Strategic Student Program (SSP) – Marketing & Events Intern",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/507630"
-        },
-        {
-          "company": "Siemens",
-          "is_new": true,
-          "location": "",
-          "title": "Research Intern – Scientific Machine Learning for Physics and Simulation",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530519"
-        },
-        {
-          "company": "Siemens",
-          "is_new": true,
-          "location": "",
-          "title": "Research Intern – Machine Learning for Power Systems",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530521"
-        },
-        {
-          "company": "Siemens",
-          "is_new": true,
-          "location": "",
-          "title": "Research Intern – Machine Learning for Electronics Design Automation",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530520"
-        },
-        {
-          "company": "Siemens",
-          "is_new": true,
-          "location": "",
-          "title": "System Simulation and AI-driven Design Engineer - Internship",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531763"
-        },
-        {
-          "company": "Siemens",
-          "is_new": false,
-          "location": "",
-          "title": "eMobility Experience Program Internship",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531289"
-        },
-        {
-          "company": "Siemens",
           "is_new": false,
           "location": "",
           "title": "Strategic Student Program: Digital Enterprise Software Applications Internship (Summer 2027, GSCS)",
@@ -984,15 +942,29 @@
           "company": "Siemens",
           "is_new": true,
           "location": "",
-          "title": "Stage en Business Intelligence et Analyse (BI/BA) h/f",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525003"
+          "title": "Scientific ML for Fluid Dynamics Simulations Internship",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531764"
+        },
+        {
+          "company": "Siemens",
+          "is_new": false,
+          "location": "",
+          "title": "System Simulation and AI-driven Design Engineer - Internship",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531763"
+        },
+        {
+          "company": "Siemens",
+          "is_new": true,
+          "location": "",
+          "title": "Building Automation Systems Specialist Internship",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527690"
         }
       ],
-      "unknown_location_total": 20
+      "unknown_location_total": 16
     },
     "board3.html": {
       "board": "Defence, Finance & Silicon Watch",
-      "foreign_count": 270,
+      "foreign_count": 267,
       "foreign_sample": [
         {
           "company": "Dassault Systemes",
@@ -1370,8 +1342,15 @@
           "company": "Dassault Systemes",
           "is_new": false,
           "location": "France, Vélizy-Villacoublay",
-          "title": "STAGE – Chargé de communication interne et projets RSE (F/H)",
-          "url": "https://www.3ds.com/careers/jobs/stage-charge-de-communication-interne-et-projets-rse-f-h-549503"
+          "title": "STAGE - Fiscaliste (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-fiscaliste-f-h-549045"
+        },
+        {
+          "company": "Dassault Systemes",
+          "is_new": false,
+          "location": "France, Vélizy-Villacoublay",
+          "title": "STAGE – Communication Marque Employeur (F/H)",
+          "url": "https://www.3ds.com/careers/jobs/stage-communication-marque-employeur-f-h-549331"
         },
         {
           "company": "Dassault Systemes",
@@ -1390,13 +1369,6 @@
         {
           "company": "Dassault Systemes",
           "is_new": false,
-          "location": "France, Meudon La Foret",
-          "title": "STAGE – Marketing opérationnel & digital (F/H)",
-          "url": "https://www.3ds.com/careers/jobs/stage-marketing-operationnel-digital-f-h-549191"
-        },
-        {
-          "company": "Dassault Systemes",
-          "is_new": false,
           "location": "France, Vélizy-Villacoublay",
           "title": "STAGE - Fiscaliste (F/H)",
           "url": "https://www.3ds.com/careers/jobs/stage-fiscaliste-f-h-549045"
@@ -1404,125 +1376,125 @@
         {
           "company": "Societe Generale",
           "is_new": true,
+          "location": "Paris, France",
+          "title": "Acquisition Finance & Rating Advisory",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/acquisition-finance-rating-advisory-407-fr"
+        },
+        {
+          "company": "Societe Generale",
+          "is_new": true,
+          "location": "La Defense, France",
+          "title": "Assistant d'Équipe Client Facilitation",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/assistant-dequipe-client-facilitation-26000MXJ-fr"
+        },
+        {
+          "company": "Societe Generale",
+          "is_new": true,
+          "location": "Tassin-La-Demi-Lune, France",
+          "title": "STAGE CONSEILLER CLIENTELE PROFESSIONNELS",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-professionnels-1361-fr"
+        },
+        {
+          "company": "Societe Generale",
+          "is_new": true,
+          "location": "Rouen, France",
+          "title": "Stage - Conseil Marche des Particuliers",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/stage-conseil-marche-des-particuliers-1375-fr"
+        },
+        {
+          "company": "Societe Generale",
+          "is_new": true,
+          "location": "La Defense, France",
+          "title": "Analyste Risque de Contrepartie",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-risque-de-contrepartie-763-fr"
+        },
+        {
+          "company": "Societe Generale",
+          "is_new": false,
           "location": "Schiltigheim, France",
           "title": "Stage - Juriste en Droit Social",
           "url": "https://careers.societegenerale.com/offres-d-emploi/stage-juriste-en-droit-social-12-fr"
         },
         {
           "company": "Societe Generale",
-          "is_new": true,
+          "is_new": false,
           "location": "La Defense, France",
           "title": "Chargé de projets RH",
           "url": "https://careers.societegenerale.com/offres-d-emploi/charge-de-projets-rh-26000GHH-fr"
         },
         {
           "company": "Societe Generale",
-          "is_new": true,
-          "location": "Paris, France",
-          "title": "stage chargé d'affaires entreprise",
-          "url": "https://careers.societegenerale.com/offres-d-emploi/stage-charge-daffaires-entreprise-1200-fr"
-        },
-        {
-          "company": "Societe Generale",
-          "is_new": true,
+          "is_new": false,
           "location": "Lille, France",
           "title": "STAGE CONSEILLER CLIENTELE ESSENTIEL",
           "url": "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-essentiel-1186-fr"
         },
         {
           "company": "Societe Generale",
-          "is_new": true,
+          "is_new": false,
           "location": "Paris 1, France",
           "title": "Assistant credit advisors",
           "url": "https://careers.societegenerale.com/offres-d-emploi/assistant-credit-advisors-26000L4V-fr"
         },
         {
           "company": "Societe Generale",
-          "is_new": true,
+          "is_new": false,
           "location": "La Defense, France",
           "title": "Chef de Projet / PMO",
           "url": "https://careers.societegenerale.com/offres-d-emploi/chef-de-projet-pmo-26000MD6-fr"
         },
         {
           "company": "Societe Generale",
-          "is_new": true,
+          "is_new": false,
           "location": "La Defense, France",
           "title": "Fund Finance",
           "url": "https://careers.societegenerale.com/offres-d-emploi/fund-finance-26000MN3-fr"
         },
         {
           "company": "Societe Generale",
-          "is_new": true,
+          "is_new": false,
           "location": "Tulle, France",
           "title": "STAGE - CONSEILLER CLIENTELE PROFESSIONNEL",
           "url": "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-professionnel-1275-fr"
         },
         {
           "company": "Societe Generale",
-          "is_new": true,
+          "is_new": false,
           "location": "Bordeaux, France",
           "title": "STAGE D'ACCUEIL EN ENTREPRISE",
           "url": "https://careers.societegenerale.com/offres-d-emploi/stage-daccueil-en-entreprise-1290-fr"
         },
         {
           "company": "Societe Generale",
-          "is_new": true,
+          "is_new": false,
           "location": "Caen, France",
           "title": "STAGE BANQUIER PATRIMONIAL",
           "url": "https://careers.societegenerale.com/offres-d-emploi/stage-banquier-patrimonial-1281-fr"
         },
         {
           "company": "Societe Generale",
-          "is_new": true,
+          "is_new": false,
           "location": "Puteaux, France",
           "title": "Chargé de financement de projet et de financements structurés",
           "url": "https://careers.societegenerale.com/offres-d-emploi/charge-de-financement-de-projet-et-de-financements-structures-26000N3B-fr"
-        },
-        {
-          "company": "Societe Generale",
-          "is_new": false,
-          "location": "Wattignies, France",
-          "title": "STAGE CONSEILLER CLIENTELE ESSENTIEL",
-          "url": "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-essentiel-1069-fr"
-        },
-        {
-          "company": "Societe Generale",
-          "is_new": false,
-          "location": "Paris 9, France",
-          "title": "ANALYSTE ESG",
-          "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-esg-26000NPF-fr"
-        },
-        {
-          "company": "Societe Generale",
-          "is_new": false,
-          "location": "Bruz, France",
-          "title": "STAGE Conseiller Clientèle",
-          "url": "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-1082-fr"
-        },
-        {
-          "company": "Societe Generale",
-          "is_new": false,
-          "location": "Paris 9, France",
-          "title": "Assistant gérant conseil",
-          "url": "https://careers.societegenerale.com/offres-d-emploi/assistant-gerant-conseil-26000LBE-fr"
         }
       ],
       "non_tech_total": 511,
-      "stamp": "2026-12-08",
+      "stamp": "2026-12-09",
       "unknown_location": [
+        {
+          "company": "Dassault Aviation",
+          "is_new": true,
+          "location": "Saint Cloud",
+          "title": "Stage : conception d'un modèle dynamique antigivrage F/H",
+          "url": "https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-stage-conception-d-un-modele-dynamique-antigivrage-f-h_15905.aspx"
+        },
         {
           "company": "Dassault Aviation",
           "is_new": false,
           "location": "",
           "title": "Stage Ingénieur en production F/H",
           "url": "https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-stage-ingenieur-en-production-f-h_15991.aspx"
-        },
-        {
-          "company": "Dassault Aviation",
-          "is_new": false,
-          "location": "",
-          "title": "Amélioration continue - Qualité - Stage F/H",
-          "url": "https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-amelioration-continue-qualite-stage-f-h_15028.aspx"
         },
         {
           "company": "HPE",
@@ -1551,6 +1523,13 @@
           "location": "Heredia, Heredia, Costa Rica",
           "title": "Data Analytics Intern",
           "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Data-Analytics-Intern_1210982/apply"
+        },
+        {
+          "company": "HPE",
+          "is_new": true,
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "Intern Bachelors Non-tech",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern-Bachelors-Non-tech_1213014/apply"
         },
         {
           "company": "HPE",
@@ -1599,7 +1578,21 @@
           "is_new": false,
           "location": "Heredia, Heredia, Costa Rica",
           "title": "Intern - Bachelors Tech",
-          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214087/apply"
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214078/apply"
+        },
+        {
+          "company": "HPE",
+          "is_new": false,
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "Software Engineering(Systems) Intern",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Software-Engineering-Systems--Intern_1210993/apply"
+        },
+        {
+          "company": "HPE",
+          "is_new": false,
+          "location": "Heredia, Heredia, Costa Rica",
+          "title": "Intern - Bachelors Tech",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214086/apply"
         },
         {
           "company": "HPE",
@@ -1613,21 +1606,7 @@
           "is_new": false,
           "location": "Heredia, Heredia, Costa Rica",
           "title": "Intern - Bachelors Tech",
-          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214078/apply"
-        },
-        {
-          "company": "HPE",
-          "is_new": false,
-          "location": "Heredia, Heredia, Costa Rica",
-          "title": "Intern - Bachelors Tech",
-          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214086/apply"
-        },
-        {
-          "company": "HPE",
-          "is_new": false,
-          "location": "Heredia, Heredia, Costa Rica",
-          "title": "Software Engineering(Systems) Intern",
-          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Software-Engineering-Systems--Intern_1210993/apply"
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214087/apply"
         },
         {
           "company": "HPE",
@@ -1661,6 +1640,13 @@
           "company": "HPE",
           "is_new": false,
           "location": "Heredia, Heredia, Costa Rica",
+          "title": "Storage NPI Program Management Intern",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Storage-NPI-Program-Management-Intern_1210990/apply"
+        },
+        {
+          "company": "HPE",
+          "is_new": false,
+          "location": "Heredia, Heredia, Costa Rica",
           "title": "Contract Administrator (Internship)",
           "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Contract-Administrator--Internship-_1213007/apply"
         },
@@ -1670,13 +1656,6 @@
           "location": "Aguadilla, Puerto Rico",
           "title": "Data Sience internship",
           "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Data-Sience-internship_1214255/apply"
-        },
-        {
-          "company": "HPE",
-          "is_new": false,
-          "location": "Heredia, Heredia, Costa Rica",
-          "title": "Storage NPI Program Management Intern",
-          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Storage-NPI-Program-Management-Intern_1210990/apply"
         },
         {
           "company": "HPE",
@@ -1714,8 +1693,8 @@
           "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Kutna-Hora-Czech-Republic/AI---Automation-Intern---Product-Engineering---NPI_1216274/apply"
         }
       ],
-      "unknown_location_total": 29
+      "unknown_location_total": 30
     }
   },
-  "generated": "2026-12-08T04:56:15.617493+01:00"
+  "generated": "2026-12-09T02:07:27.779244+01:00"
 }
