@@ -16,7 +16,7 @@ mistake (a French site being read as foreign).
 
 ## Stage Watch
 
-`board.html` &middot; sweep of 2026-12-16
+`board.html` &middot; sweep of 2026-12-17
 
 ### Unrecognised location - 8
 
@@ -47,23 +47,23 @@ mistake (a French site being read as foreign).
 | Amazon / AWS | [Financial Analyst Intern 2027](https://www.amazon.jobs/en/jobs/10553540/financial-analyst-intern-2027) | Clichy, Ile-de-France, FRA |
 | Amazon / AWS | [Process Improvement Specialist Intern - 2027](https://www.amazon.jobs/en/jobs/10554429/process-improvement-specialist-intern-2027) | Clichy, Ile-de-France, FRA |
 | Amazon / AWS | [Program Manager Intern FRANCE 2027](https://www.amazon.jobs/en/jobs/10561659/program-manager-intern-france-2027) | Clichy, Ile-de-France, FRA |
-| Amazon / AWS | [Account Representative Intern, Early Career - 2027](https://www.amazon.jobs/en/jobs/10557604/account-representative-intern-early-career-2027) | Clichy, Ile-de-France, FRA |
 | Amazon / AWS | [Operations Intern - Région Sud - Start Date 2027](https://www.amazon.jobs/en/jobs/10504848/operations-intern-region-sud-start-date-2027) | Toulouse, Occitanie, FRA |
 | Amazon / AWS | [Programme de stage « Pathways » 2027 pour les étudiants en MBA ou en Master d'Ingénierie](https://www.amazon.jobs/en/jobs/10544450/programme-de-stage-pathways-2027-pour-les-etudiants-en-mba-ou-en-master-d-ingenierie) | Orleans, Centre-Val de Loire, FRA |
 | Amazon / AWS | [Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027](https://www.amazon.jobs/en/jobs/10575617/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027) | Augny, Grand Est, FRA |
 | Amazon / AWS | [Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027](https://www.amazon.jobs/en/jobs/10575610/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027) | Boves, Hauts-de-France, FRA |
-| Amazon / AWS | [Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027](https://www.amazon.jobs/en/jobs/10575611/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027) | Lyon, Auvergne-Rhone-Alpes, FRA |
-| Amazon / AWS | [Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027](https://www.amazon.jobs/en/jobs/10574522/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027) | Beauchamp, Ile-de-France, FRA |
 | Amazon / AWS | [Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027](https://www.amazon.jobs/en/jobs/10575605/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027) | Senlis, Hauts-de-France, FRA |
 | Amazon / AWS | [Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027](https://www.amazon.jobs/en/jobs/10575606/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027) | Brétigny-sur-Orge, Ile-de-France, FRA |
 | Amazon / AWS | [Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027](https://www.amazon.jobs/en/jobs/10575484/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027) | Lauwin-Planque, Hauts-de-France, FRA |
+| Amazon / AWS | [Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027](https://www.amazon.jobs/en/jobs/10575611/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027) | Lyon, Auvergne-Rhone-Alpes, FRA |
+| Amazon / AWS | [Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027](https://www.amazon.jobs/en/jobs/10574522/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027) | Beauchamp, Ile-de-France, FRA |
 | Amazon / AWS | [Operations Intern - Région Nord - Start Date 2027](https://www.amazon.jobs/en/jobs/10492799/operations-intern-region-nord-start-date-2027) | Lille, Hauts-de-France, FRA |
-| Amazon / AWS | [Operations Intern - Île de France - Start Date 2027](https://www.amazon.jobs/en/jobs/10504822/operations-intern-ile-de-france-start-date-2027) | Paris, Ile-de-France, FRA |
 | Amazon / AWS | [Operations Intern - Région Centre - Start Date 2027](https://www.amazon.jobs/en/jobs/10604240/operations-intern-region-centre-start-date-2027) | Orleans, Centre-Val de Loire, FRA |
+| Amazon / AWS | [Operations Intern - Île de France - Start Date 2027](https://www.amazon.jobs/en/jobs/10504822/operations-intern-ile-de-france-start-date-2027) | Paris, Ile-de-France, FRA |
 | Amazon / AWS | [Construction Manager Intern (6 months) - 2027 (H/F)](https://www.amazon.jobs/en/jobs/10553738/construction-manager-intern-6-months-2027-h-f) | Clichy, Ile-de-France, FRA |
+| Amazon / AWS | [Account Representative Intern, Early Career - 2027](https://www.amazon.jobs/en/jobs/10557604/account-representative-intern-early-career-2027) | Clichy, Ile-de-France, FRA |
 | Amazon / AWS | [AWS Commercial Sales Internship](https://www.amazon.jobs/en/jobs/10587751/aws-commercial-sales-internship) | Paris, Ile-de-France, FRA |
 
-### Outside France - 603 (sample below)
+### Outside France - 589 (sample below)
 
 | Company | Title | Location |
 |---|---|---|
@@ -72,6 +72,7 @@ mistake (a French site being read as foreign).
 | Datadog | [Software Engineering Intern](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161) | Madrid, Spain |
 | MongoDB | [2027 - AI and People Transformation Intern, NYC](https://www.mongodb.com/careers/job/?gh_jid=8462940) | New York City |
 | MongoDB | [2027 - Finance Intern, San Francisco](https://www.mongodb.com/careers/job/?gh_jid=8462946) | San Francisco |
+| MongoDB | [2027 - Legal Intern, Dublin](https://www.mongodb.com/careers/job/?gh_jid=8313416) | Dublin |
 | MongoDB | [2027 - Summer Software Engineer Intern, Dublin](https://www.mongodb.com/careers/job/?gh_jid=8267099) | Dublin |
 | MongoDB | [2027 - Tax Intern, New York City](https://www.mongodb.com/careers/job/?gh_jid=8462947) | New York City |
 | Snowflake | [SDR Intern - Munich](https://jobs.ashbyhq.com/snowflake/a4753822-7581-4cf3-8fcc-856f54d684b0) | Fins Only-DE-Munich-MSO |
@@ -81,15 +82,14 @@ mistake (a French site being read as foreign).
 | Snowflake | [Product Management Intern (Summer 2027)](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf) | US-CA-Menlo Park |
 | Snowflake | [Applied AI Intern - Warsaw 2027](https://jobs.ashbyhq.com/snowflake/cffe3bcc-9a6c-41ef-b35c-379be6966fb9) | PL-Warsaw-Lixa C |
 | Snowflake | [Software Engineering Intern – Developer Platform (Warsaw, Summer 2027)](https://jobs.ashbyhq.com/snowflake/a1d72623-8c75-41ce-8980-760ffcbc050c) | PL-Warsaw-Lixa C |
-| Snowflake | [Software Engineering Intern – Data Ingestion & Platform Infrastructure (Warsaw, Summer 2027)](https://jobs.ashbyhq.com/snowflake/aada80b0-a940-4441-89c0-08d929db38a7) | PL-Warsaw-Lixa C |
 
 ---
 
 ## French Tech Watch
 
-`board2.html` &middot; sweep of 2026-12-16
+`board2.html` &middot; sweep of 2026-12-17
 
-### Unrecognised location - 19
+### Unrecognised location - 18
 
 | Company | Title | Location |
 |---|---|---|
@@ -106,14 +106,13 @@ mistake (a French site being read as foreign).
 | OVHcloud | [Stage - AIOps & Observability Engineer H/F/N](https://careers.ovhcloud.com/job/ROUBAIX-Stage-AIOps-&-Observability-Engineer-HFN-59100/1464761433/) | ROUBAIX |
 | OVHcloud | [Industrial Lean Officer H/F/N](https://careers.ovhcloud.com/job/ROUBAIX-Industrial-Lean-Officer-HFN-59100/1449308133/) | ROUBAIX |
 | OVHcloud | [STAGE (4-6 mois) Ingénieur Logiciel](https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%284-6-mois%29-Ing%C3%A9nieur-Logiciel-QC-H3A-2N4/1458215733/) | MONTR%C3%89AL %28QU%C3%89BEC%29 |
-| Siemens | [Strategic Student Program: Software Development Intern (LCS, Summer 2027)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/532096) | - |
-| Siemens | [Research Intern – Scientific Machine Learning for Physics and Simulation](https://jobs.siemens.com/en_US/externaljobs/JobDetail/530519) | - |
+| OVHcloud | [Internship HR/Office Manager (m/f/x) - 3 Monate](https://careers.ovhcloud.com/job/K%C3%96LN-Internship-HROffice-Manager-%28mfx%29-3-Monate-50825/1398232533/) | K%C3%96LN |
 | Siemens | [Scientific ML for Fluid Dynamics Simulations Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/531764) | - |
-| Siemens | [System Simulation and AI-driven Design Engineer - Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/531763) | - |
-| Siemens | [Fresh Graduate Engineer - Internship (Omani National) @Siemens Mobility Oman](https://jobs.siemens.com/en_US/externaljobs/JobDetail/522447) | - |
-| Siemens | [Strategic Student Program: Digital Enterprise Software Applications Internship (Summer 2027, GSCS)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/527491) | - |
+| Siemens | [Strategic Student Program: Software Development Intern (LCS, Summer 2027)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/532096) | - |
+| Siemens | [Strategic Student Program: Infrastructure & Security Software Engineering Intern (Summer 2027, EBS)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/532871) | - |
+| Siemens | [Stage Ingénieur Projet f/h](https://jobs.siemens.com/en_US/externaljobs/JobDetail/532894) | - |
 
-### Not tech - 66 (showing the first 60)
+### Not tech - 67 (showing the first 60)
 
 | Company | Title | Location |
 |---|---|---|
@@ -123,8 +122,6 @@ mistake (a French site being read as foreign).
 | Alan | [General Secretary Associate intern](https://jobs.ashbyhq.com/alan/142ad7db-6962-43d9-90f7-b69f0b66261f) | Paris, France |
 | Alan | [CTO Founder Associate - internship](https://jobs.ashbyhq.com/alan/7a2ae8a0-484e-4b74-9b74-09c294ba3e16) | Paris, France |
 | Alan | [Head of Sales Associate (Internship)](https://jobs.ashbyhq.com/alan/c0425dd6-8f13-4c86-9814-61d75eb32ca0) | Paris, France |
-| Mistral AI | [IP & Licensing - Intern](https://jobs.ashbyhq.com/mistral.ai/e3fef906-5874-4ff0-b9a6-faa053e2c961) | Paris |
-| Mistral AI | [Internship - HR People Ops EMEA](https://jobs.ashbyhq.com/mistral.ai/7bad9d50-add8-46a8-b462-dca6990f64a9) | Paris |
 | Pennylane | [Stage - Chef de projet événementiel](https://jobs.ashbyhq.com/pennylane/eeb6c811-c162-4986-9260-67d93cc4c64a) | Paris |
 | Mirakl | [​​Privacy Legal Intern](https://job-boards.greenhouse.io/mirakl/jobs/5490504004) | Paris, France |
 | Mirakl | [Procurement intern](https://job-boards.greenhouse.io/mirakl/jobs/6271872004) | Paris, France |
@@ -157,13 +154,13 @@ mistake (a French site being read as foreign).
 | Sopra Steria | [Stage de fin d'études - Consultant(e) en transformation digitale](https://jobs.smartrecruiters.com/SopraSteria1/744000149824358) | Courbevoie, fr |
 | Sopra Steria | [Stage Conseil - Transformation Digitale - Energie - IDF](https://jobs.smartrecruiters.com/SopraSteria1/744000149817260) | Courbevoie, fr |
 | Sopra Steria | [Stage Chargé(e) de Recrutement - Services Financiers - Ile-De-France](https://jobs.smartrecruiters.com/SopraSteria1/744000099047104) | Paris, fr |
+| Alten | [Chargé(e) de recrutement - STAGE](https://jobs.smartrecruiters.com/alten/744000167676049) | Valbonne, fr |
 | Alten | [STAGE - Chargé de recrutement (H/F)](https://jobs.smartrecruiters.com/alten/744000167376912) | Mérignac, fr |
 | Alten | [STAGE - Chargé de recrutement (H/F)](https://jobs.smartrecruiters.com/alten/744000166697809) | Rennes, fr |
 | Alten | [Stage Edge Computing – Supervision Énergétique (H/F)](https://jobs.smartrecruiters.com/alten/744000165787805) | Grenoble, fr |
 | Alten | [Stage Qualité RH (H/F)](https://jobs.smartrecruiters.com/alten/744000165185029) | Grenoble, fr |
 | Alten | [Stage - Ingénierie Documentaire (H/F)](https://jobs.smartrecruiters.com/alten/744000164544689) | Grenoble, fr |
 | Alten | [STAGE - Consultant RSE (H/F)](https://jobs.smartrecruiters.com/alten/744000163865144) | Toulouse, fr |
-| Alten | [Stage de fin d'étude - Chargé de recrutement H/F](https://jobs.smartrecruiters.com/alten/744000162033027) | Boulogne-Billancourt, fr |
 | Alten | [Chargé(e) de recrutement - Stage](https://jobs.smartrecruiters.com/alten/744000161264058) | Vitrolles, fr |
 | Alten | [Internship Offer – Product Owner (Project Management Tool)](https://jobs.smartrecruiters.com/alten/744000131167400) | Toulouse, fr |
 | Ubisoft | [UI Designer Assistant – Stage 6 mois – The Crew Motorfest (F/H/NB)](https://jobs.smartrecruiters.com/Ubisoft2/744000167239737) | Lyon, fr |
@@ -177,12 +174,13 @@ mistake (a French site being read as foreign).
 | Veepee | [Stage - Chargé(e) de Recrutement & Projet RH - Janvier ou Mars 2027 (H/F/X)](https://jobs.lever.co/veepee/8541c79a-10ae-4268-b47c-8fad60bf2768) | Saint-Denis |
 | Veepee | [Stage - Coordinateur(trice) Projet Integrated Supply Chain Planning (H/F/X) - Janvier ou Mars 2027](https://jobs.lever.co/veepee/49ef6a68-b96c-4bd9-992a-c4a4a9f49b83) | Saint-Denis |
 | Veepee | [Stage - E-Merchandiser H/F/X - Janvier 2027](https://jobs.lever.co/veepee/954ee146-7e58-40c6-b6da-76433b48ca59) | Saint-Denis |
+| Veepee | [Stage - Sales Analyst & Support - Underwear - H/F/X - Janvier 2027](https://jobs.lever.co/veepee/10dc39b5-dfa7-4a0f-8de4-5c0e650e49ae) | Saint-Denis |
+| Veepee | [Stage -Chargé(e) de projet Trade Marketing H/F/X - Janvier 2027](https://jobs.lever.co/veepee/51a6f219-f1fa-45f8-9b10-4a443c7077fa) | Saint-Denis |
 
-### Outside France - 61 (sample below)
+### Outside France - 67 (sample below)
 
 | Company | Title | Location |
 |---|---|---|
-| Back Market | [Software Engineer Intern](https://jobs.ashbyhq.com/backmarket/09ecb805-3072-4e44-a66b-17c4bdb738f5) | Barcelona |
 | Mistral AI | [AI Scientist Intern - (Internship, Masters or Phd)](https://jobs.ashbyhq.com/mistral.ai/7c401bbf-ee63-4fcd-a44a-a16b9b787697) | Palo Alto Montreal |
 | Mistral AI | [Applied Scientist  (Internship)](https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e) | San Francisco Palo Alto New York |
 | Shift Technology | [Data Science internship (english speaker)](https://job-boards.greenhouse.io/shifttechnology/jobs/7984415003) | Brazil - Sao Paulo |
@@ -197,12 +195,13 @@ mistake (a French site being read as foreign).
 | Alten | [Ingénieur Déploiement B to B FTTX](https://jobs.smartrecruiters.com/alten/744000166420389) | Dakar, sn |
 | Alten | [Consultant Support FAI](https://jobs.smartrecruiters.com/alten/744000163278759) | Dakar, sn |
 | Alten | [Consultant Résiliation](https://jobs.smartrecruiters.com/alten/744000161782859) | Dakar, sn |
+| Alten | [Gestionnaire de portabilité – Opérations télécoms entreprises](https://jobs.smartrecruiters.com/alten/744000161782549) | Dakar, sn |
 
 ---
 
 ## Defence, Finance & Silicon Watch
 
-`board3.html` &middot; sweep of 2026-12-16
+`board3.html` &middot; sweep of 2026-12-17
 
 ### Unrecognised location - 19
 
@@ -218,23 +217,22 @@ mistake (a French site being read as foreign).
 | HPE | [Intern - Bachelors Tech](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214221/apply) | Heredia, Heredia, Costa Rica |
 | HPE | [Intern - Bachelors Tech](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214079/apply) | Heredia, Heredia, Costa Rica |
 | HPE | [Storage Hardware Operations Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Storage-Hardware-Operations-Intern_1210994/apply) | Heredia, Heredia, Costa Rica |
+| HPE | [Cloud Developer Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Cloud-Developer-Intern_1215274-1/apply) | Aguadilla, Puerto Rico |
 | HPE | [Contract Administrator (Internship)](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Contract-Administrator--Internship-_1213007/apply) | Heredia, Heredia, Costa Rica |
 | HPE | [Data Sience internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Data-Sience-internship_1214255/apply) | Aguadilla, Puerto Rico |
-| HPE | [Cloud Developer Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Cloud-Developer-Intern_1215274-1/apply) | Aguadilla, Puerto Rico |
 | HPE | [Procurement operation analyst - Internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Procurement-operation-analyst---Internship_1213035/apply) | Aguadilla, Puerto Rico |
 | HPE | [Product software development - Internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Product-software-development---Internship_1213045/apply) | Aguadilla, Puerto Rico |
-| HPE | [Software development - internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Software-development---internship_1213413/apply) | Aguadilla, Puerto Rico |
 | HPE | [Technical Support Engineer Intern – Wireless Technologies](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Technical-Support-Engineer-Intern---Wireless-Technologies_1214132/apply) | Heredia, Heredia, Costa Rica |
 | HPE | [Systems/Software Testing Engineer Cloud & On-Premise Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/San-Juan-Puerto-Rico-Puerto-Rico/Systems-Software-Testing-Engineer-Cloud---On-Premise-Intern_1218105/apply) | San Juan, Puerto Rico |
 | HPE | [AI & Automation Intern – Product Engineering / NPI](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Kutna-Hora-Czech-Republic/AI---Automation-Intern---Product-Engineering---NPI_1216274/apply) | Kutna Hora, Czechia |
+| HPE | [Software development - internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Software-development---internship_1213413/apply) | Aguadilla, Puerto Rico |
 
-### Not tech - 567 (showing the first 60)
+### Not tech - 562 (showing the first 60)
 
 | Company | Title | Location |
 |---|---|---|
 | Dassault Systemes | [STAGE - Marketing analyst](https://www.3ds.com/careers/jobs/stage-marketing-analyst-551338) | France, Saint-Cloud |
 | Dassault Systemes | [STAGE - Analyste Performance Produits (F/H)](https://www.3ds.com/careers/jobs/stage-analyste-performance-produits-f-h-551169) | France, Vélizy-Villacoublay |
-| Dassault Systemes | [STAGE - Chargé de marketing (F/H)](https://www.3ds.com/careers/jobs/stage-charge-de-marketing-f-h-548955) | France, Vélizy-Villacoublay |
 | Dassault Systemes | [STAGE - Modernisation Solution Authentification (F/H)](https://www.3ds.com/careers/jobs/stage-modernisation-solution-authentification-f-h-550993) | France, Vélizy-Villacoublay |
 | Dassault Systemes | [STAGE – Chargé de projet Export Compliance - 2027 (F/H)](https://www.3ds.com/careers/jobs/stage-charge-de-projet-export-compliance-2027-f-h-549100) | France, Vélizy-Villacoublay |
 | Dassault Systemes | [STAGE - Chargé de projets RH & IA (F/H)](https://www.3ds.com/careers/jobs/stage-charge-de-projets-rh-ia-f-h-550136) | France, Vélizy-Villacoublay |
@@ -268,6 +266,16 @@ mistake (a French site being read as foreign).
 | Dassault Systemes | [STAGE – Chargé de communication interne et projets RSE (F/H)](https://www.3ds.com/careers/jobs/stage-charge-de-communication-interne-et-projets-rse-f-h-549503) | France, Vélizy-Villacoublay |
 | Dassault Systemes | [STAGE - Construction d’un modèle de décision médicale partagée en intégrant le jumeau numérique/virtuel du patient (F/H)](https://www.3ds.com/careers/jobs/stage-construction-d-un-modele-de-decision-medicale-partagee-en-integrant-le-jumeau-numerique-virtuel-du-patient-f-h-549383) | France, Valbonne |
 | Dassault Systemes | [STAGE – Communication Marque Employeur (F/H)](https://www.3ds.com/careers/jobs/stage-communication-marque-employeur-f-h-549331) | France, Vélizy-Villacoublay |
+| Societe Generale | [STAGE ASSISTANT BANQUIER PRIVE](https://careers.societegenerale.com/offres-d-emploi/stage-assistant-banquier-prive-1984-fr) | Lyon, France |
+| Societe Generale | [Assistant Trader](https://careers.societegenerale.com/offres-d-emploi/assistant-trader-26000IR7-fr) | La Defense, France |
+| Societe Generale | [STAGE CONSEILLER CLIENTELE PRIVEE](https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-privee-1991-fr) | Rillieux, France |
+| Societe Generale | [Chargé de Financement Structuré](https://careers.societegenerale.com/offres-d-emploi/charge-de-financement-structure-26000NRR-fr) | La Defense, France |
+| Societe Generale | [STAGE - CONSEILLER CLIENTELE ESSENTIEL](https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-essentiel-1891-fr) | Paris, France |
+| Societe Generale | [Stage Chargé d'affaires entreprises](https://careers.societegenerale.com/offres-d-emploi/stage-charge-daffaires-entreprises-1946-fr) | Brest, France |
+| Societe Generale | [Juriste  financier](https://careers.societegenerale.com/offres-d-emploi/juriste-financier-26000K8U-fr) | La Defense, France |
+| Societe Generale | [Assistant Sales - Marketing Produits Structurés](https://careers.societegenerale.com/offres-d-emploi/assistant-sales-marketing-produits-structures-26000JE8-fr) | La Defense, France |
+| Societe Generale | [Sales Analyst](https://careers.societegenerale.com/offres-d-emploi/sales-analyst-26000MB9-fr) | La Defense, France |
+| Societe Generale | [Analyste financement ESG, institution financière et secteur public](https://careers.societegenerale.com/offres-d-emploi/analyste-financement-esg-institution-financiere-et-secteur-public-26000MPV-fr) | La Defense, France |
 | Societe Generale | [stage banque privée](https://careers.societegenerale.com/offres-d-emploi/stage-banque-privee-1901-fr) | Nice, France |
 | Societe Generale | [Assistant Sales Fixed Income](https://careers.societegenerale.com/offres-d-emploi/assistant-sales-fixed-income-171-fr) | Puteaux, France |
 | Societe Generale | [Stage - Conseiller Clientèle Particuliers](https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-particuliers-26000J9W-fr) | Lons-Le-Saunier, France |
@@ -282,24 +290,13 @@ mistake (a French site being read as foreign).
 | Societe Generale | [Assistant chargé d'affaires dette privée LBO](https://careers.societegenerale.com/offres-d-emploi/assistant-charge-daffaires-dette-privee-lbo-26000MWP-fr) | La Defense, France |
 | Societe Generale | [STAGE - Conseiller clientèle particulier](https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-particulier-1707-fr) | Morlaix, France |
 | Societe Generale | [STAGE CONSEILLER CLIENTELE ESSENTIEL](https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-essentiel-1709-fr) | Lomme, France |
-| Societe Generale | [Juriste financier - Métiers titres](https://careers.societegenerale.com/offres-d-emploi/juriste-financier-metiers-titres-610-fr) | La Defense, France |
 | Societe Generale | [Assistant Analyste Risque de Crédit Transverse](https://careers.societegenerale.com/offres-d-emploi/assistant-analyste-risque-de-credit-transverse-865-fr) | La Defense, France |
-| Societe Generale | [Chargé pilotage des provisions _ Direction des Risques](https://careers.societegenerale.com/offres-d-emploi/charge-pilotage-des-provisions-direction-des-risques-1079-fr) | La Defense, France |
-| Societe Generale | [Chargé(e) de mission Risques internationaux et appui sécuritaire](https://careers.societegenerale.com/offres-d-emploi/chargee-de-mission-risques-internationaux-et-appui-securitaire-901-fr) | La Defense, France |
-| Societe Generale | [Stage - Banquier Patrimonial](https://careers.societegenerale.com/offres-d-emploi/stage-banquier-patrimonial-1710-fr) | Lorient, France |
-| Societe Generale | [STAGE - MARKETING COMMUNICATION](https://careers.societegenerale.com/offres-d-emploi/stage-marketing-communication-1750-fr) | Lyon, France |
-| Societe Generale | [Stage Assistant Chargé de Relations Bancaires en Middle Office Grandes Entreprises](https://careers.societegenerale.com/offres-d-emploi/stage-assistant-charge-de-relations-bancaires-en-middle-office-grandes-entreprises-1755-fr) | Paris, France |
-| Societe Generale | [Stage Conseiller clientèle Essentiel](https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-essentiel-1601-fr) | Pontivy, France |
-| Societe Generale | [Stage Conseiller Clientèle Particuliers](https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-particuliers-1613-fr) | La-Madeleine, France |
-| Societe Generale | [Chargé d’études Trade Finance structuré](https://careers.societegenerale.com/offres-d-emploi/charge-detudes-trade-finance-structure-423-fr) | La Defense, France |
 
-### Outside France - 430 (sample below)
+### Outside France - 436 (sample below)
 
 | Company | Title | Location |
 |---|---|---|
 | Dassault Systemes | [INTERNSHIP - NAM EDU](https://www.3ds.com/careers/jobs/internship-nam-edu-550960) | United States, MA, Waltham |
-| Dassault Systemes | [Software Engineering Intern](https://www.3ds.com/careers/jobs/software-engineering-intern-551383) | Korea, Republic of, 27, DaeGu |
-| Dassault Systemes | [Marketing Intern](https://www.3ds.com/careers/jobs/marketing-intern-551001) | Korea, Republic of, 11, Seoul |
 | Dassault Systemes | [INTERNSHIP: Structures Software Engineer](https://www.3ds.com/careers/jobs/internship-structures-software-engineer-551145) | United States, RI, Johnston |
 | Dassault Systemes | [INTERNSHIP - BIOVIA Social](https://www.3ds.com/careers/jobs/internship-biovia-social-550124) | United States, CA, San Diego |
 | Dassault Systemes | [INTERNSHIP - Data Science](https://www.3ds.com/careers/jobs/internship-data-science-550524) | United States, MA, Waltham |
@@ -312,4 +309,6 @@ mistake (a French site being read as foreign).
 | Dassault Systemes | [Intern (m/f/d) – AI-Driven Optimization & Generative 3D MODSIM (Master's Thesis Option)](https://www.3ds.com/careers/jobs/intern-m-f-d-ai-driven-optimization-generative-3d-modsim-master-s-thesis-option-550790) | Germany, Hamburg |
 | Dassault Systemes | [Intern (m/f/d) – AI-Driven Optimization & Generative 3D MODSIM (Master's Thesis Option)](https://www.3ds.com/careers/jobs/intern-m-f-d-ai-driven-optimization-generative-3d-modsim-master-s-thesis-option-550700) | Germany, Karlsruhe |
 | Dassault Systemes | [IT Support Intern](https://www.3ds.com/careers/jobs/it-support-intern-550516) | Italy, MI, Segrate |
+| Dassault Systemes | [INTERNSHIP - LATAM Project Management](https://www.3ds.com/careers/jobs/internship-latam-project-management-549507) | Brazil, SP, Sao Paulo |
+| Dassault Systemes | [AI & Supply Chain Optimization Intern](https://www.3ds.com/careers/jobs/ai-supply-chain-optimization-intern-549235) | Netherlands, 's-Hertogenbosch |
 
