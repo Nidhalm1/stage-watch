@@ -2,19 +2,19 @@
   "boards": {
     "board.html": {
       "board": "Stage Watch",
-      "foreign_count": 612,
+      "foreign_count": 613,
       "foreign_sample": [
-        {
-          "company": "Datadog",
-          "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
-          "title": "Research Science Intern (PhD)",
-          "url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
-        },
         {
           "company": "Datadog",
           "location": "New York, New York, USA",
           "title": "Research Science Intern (PhD)",
           "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916"
+        },
+        {
+          "company": "Datadog",
+          "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
+          "title": "Research Science Intern (PhD)",
+          "url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
         },
         {
           "company": "Datadog",
@@ -176,6 +176,13 @@
         {
           "company": "Amazon / AWS",
           "is_new": false,
+          "location": "Clichy, Ile-de-France, FRA",
+          "title": "Account Representative Intern, Early Career - 2027",
+          "url": "https://www.amazon.jobs/en/jobs/10557604/account-representative-intern-early-career-2027"
+        },
+        {
+          "company": "Amazon / AWS",
+          "is_new": false,
           "location": "Orleans, Centre-Val de Loire, FRA",
           "title": "Programme de stage « Pathways » 2027 pour les étudiants en MBA ou en Master d'Ingénierie",
           "url": "https://www.amazon.jobs/en/jobs/10544450/programme-de-stage-pathways-2027-pour-les-etudiants-en-mba-ou-en-master-d-ingenierie"
@@ -260,21 +267,28 @@
         {
           "company": "Amazon / AWS",
           "is_new": false,
-          "location": "Clichy, Ile-de-France, FRA",
-          "title": "Account Representative Intern, Early Career - 2027",
-          "url": "https://www.amazon.jobs/en/jobs/10557604/account-representative-intern-early-career-2027"
-        },
-        {
-          "company": "Amazon / AWS",
-          "is_new": false,
           "location": "Paris, Ile-de-France, FRA",
           "title": " AWS Commercial Sales Internship",
           "url": "https://www.amazon.jobs/en/jobs/10587751/aws-commercial-sales-internship"
         }
       ],
       "non_tech_total": 25,
-      "stamp": "2026-12-18",
+      "stamp": "2026-12-19",
       "unknown_location": [
+        {
+          "company": "Cloudflare",
+          "is_new": true,
+          "location": "Hybrid",
+          "title": "Intern Program Manager (12 month contract)",
+          "url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417"
+        },
+        {
+          "company": "Cloudflare",
+          "is_new": true,
+          "location": "Hybrid",
+          "title": "Intern Program Manager (12 month contract)",
+          "url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397"
+        },
         {
           "company": "Cloudflare",
           "is_new": false,
@@ -332,7 +346,7 @@
           "url": "https://careers.ibm.com/careers/JobDetail?jobId=139962"
         }
       ],
-      "unknown_location_total": 8
+      "unknown_location_total": 10
     },
     "board2.html": {
       "board": "French Tech Watch",
@@ -531,6 +545,13 @@
         {
           "company": "Sopra Steria",
           "is_new": true,
+          "location": "Courbevoie, fr",
+          "title": "Stage - Cybersecurity Alliance & Business Development - Île-De-France",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000168003098"
+        },
+        {
+          "company": "Sopra Steria",
+          "is_new": false,
           "location": "Paris, fr",
           "title": "Stage - Chief of Staff, Bureau du CEO (Services Financiers)",
           "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167839809"
@@ -541,13 +562,6 @@
           "location": "Paris, fr",
           "title": "Stage - Chef/Cheffe de projet Numérique Responsable",
           "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167513048"
-        },
-        {
-          "company": "Sopra Steria",
-          "is_new": false,
-          "location": "Courbevoie, fr",
-          "title": "Stage - Cybersecurity Alliance & Business Development - Île-De-France",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000166638758"
         },
         {
           "company": "Sopra Steria",
@@ -851,8 +865,8 @@
           "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42687/"
         }
       ],
-      "non_tech_total": 63,
-      "stamp": "2026-12-18",
+      "non_tech_total": 64,
+      "stamp": "2026-12-19",
       "unknown_location": [
         {
           "company": "OVHcloud",
@@ -921,13 +935,6 @@
           "company": "OVHcloud",
           "is_new": false,
           "location": "ROUBAIX",
-          "title": "Stage - Développeur Fullstack - CRM & AI Solutions H/F/N",
-          "url": "https://careers.ovhcloud.com/job/ROUBAIX-Stage-D%C3%A9veloppeur-Fullstack-CRM-&-AI-Solutions-HFN-59100/1464749133/"
-        },
-        {
-          "company": "OVHcloud",
-          "is_new": false,
-          "location": "ROUBAIX",
           "title": "Stage - AIOps & Observability Engineer H/F/N",
           "url": "https://careers.ovhcloud.com/job/ROUBAIX-Stage-AIOps-&-Observability-Engineer-HFN-59100/1464761433/"
         },
@@ -956,12 +963,26 @@
           "company": "Siemens",
           "is_new": true,
           "location": "",
-          "title": "Fresh Graduate Engineer - Internship (Omani National) @Siemens Mobility Oman",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/522447"
+          "title": "Strategic Student Program: Infrastructure & Security Software Engineering Intern (Summer 2027, EBS)",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532871"
         },
         {
           "company": "Siemens",
           "is_new": true,
+          "location": "",
+          "title": "Strategic Student Program: Digital Enterprise Software Applications Internship (Summer 2027, GSCS)",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527491"
+        },
+        {
+          "company": "Siemens",
+          "is_new": true,
+          "location": "",
+          "title": "Fire Alarm Systems Technician Internship",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/521894"
+        },
+        {
+          "company": "Siemens",
+          "is_new": false,
           "location": "",
           "title": "Internship - Smart Factory Web Developer - Strategic Student Program",
           "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528993"
@@ -970,22 +991,15 @@
           "company": "Siemens",
           "is_new": true,
           "location": "",
-          "title": "Stage en Business Intelligence et Analyse (BI/BA) h/f",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525003"
-        },
-        {
-          "company": "Siemens",
-          "is_new": true,
-          "location": "",
-          "title": "Stage Développement outils : Configuration des données métro automatique h/f",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525463"
+          "title": "Stage Ingénieur Projet f/h",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532894"
         }
       ],
       "unknown_location_total": 18
     },
     "board3.html": {
       "board": "Defence, Finance & Silicon Watch",
-      "foreign_count": 417,
+      "foreign_count": 425,
       "foreign_sample": [
         {
           "company": "Dassault Systemes",
@@ -1081,7 +1095,7 @@
       "non_tech": [
         {
           "company": "Dassault Systemes",
-          "is_new": true,
+          "is_new": false,
           "location": "France, Saint-Cloud",
           "title": "STAGE - Chargé administration du personnel F/H",
           "url": "https://www.3ds.com/careers/jobs/stage-charge-administration-du-personnel-f-h-549118"
@@ -1298,28 +1312,28 @@
         },
         {
           "company": "Societe Generale",
-          "is_new": true,
+          "is_new": false,
           "location": "Saint-Max, France",
           "title": "Stage Conseiller Clientèle Particulier",
           "url": "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-particulier-1988-fr"
         },
         {
           "company": "Societe Generale",
-          "is_new": true,
+          "is_new": false,
           "location": "La Defense, France",
           "title": "Analyste risques sur opérations de marché",
           "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-risques-sur-operations-de-marche-26000MAG-fr"
         },
         {
           "company": "Societe Generale",
-          "is_new": true,
+          "is_new": false,
           "location": "La Defense, France",
           "title": "Cash Equity Sales Assistant",
           "url": "https://careers.societegenerale.com/offres-d-emploi/cash-equity-sales-assistant-1817-fr"
         },
         {
           "company": "Societe Generale",
-          "is_new": true,
+          "is_new": false,
           "location": "La Defense, France",
           "title": "Chargé de pilotage",
           "url": "https://careers.societegenerale.com/offres-d-emploi/charge-de-pilotage-26000M55-fr"
@@ -1368,14 +1382,14 @@
         },
         {
           "company": "Societe Generale",
-          "is_new": true,
+          "is_new": false,
           "location": "La Defense, France",
           "title": "Juriste financier - Métiers titres",
           "url": "https://careers.societegenerale.com/offres-d-emploi/juriste-financier-metiers-titres-610-fr"
         },
         {
           "company": "Societe Generale",
-          "is_new": true,
+          "is_new": false,
           "location": "Puteaux, France",
           "title": "Assistant Chargé d'Affaires Financements Export Structurés",
           "url": "https://careers.societegenerale.com/offres-d-emploi/assistant-charge-daffaires-financements-export-structures-1459-fr"
@@ -1445,7 +1459,7 @@
         },
         {
           "company": "Societe Generale",
-          "is_new": true,
+          "is_new": false,
           "location": "Montpellier, France",
           "title": "Stage banquier privé",
           "url": "https://careers.societegenerale.com/offres-d-emploi/stage-banquier-prive-1877-fr"
@@ -1501,7 +1515,7 @@
         }
       ],
       "non_tech_total": 490,
-      "stamp": "2026-12-18",
+      "stamp": "2026-12-19",
       "unknown_location": [
         {
           "company": "Dassault Aviation",
@@ -1590,13 +1604,6 @@
         {
           "company": "HPE",
           "is_new": false,
-          "location": "Aguadilla, Puerto Rico",
-          "title": "Software development - internship",
-          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Software-development---internship_1213413/apply"
-        },
-        {
-          "company": "HPE",
-          "is_new": false,
           "location": "San Juan, Puerto Rico",
           "title": "Systems/Software Testing Engineer Cloud & On-Premise Intern",
           "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/San-Juan-Puerto-Rico-Puerto-Rico/Systems-Software-Testing-Engineer-Cloud---On-Premise-Intern_1218105/apply"
@@ -1610,14 +1617,21 @@
         },
         {
           "company": "HPE",
-          "is_new": true,
+          "is_new": false,
           "location": "Aguadilla, Puerto Rico",
           "title": "Intern- Bachelors Tech",
           "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Intern--Bachelors-Tech_1215006/apply"
+        },
+        {
+          "company": "HPE",
+          "is_new": false,
+          "location": "Aguadilla, Puerto Rico",
+          "title": "Software development - internship",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Software-development---internship_1213413/apply"
         }
       ],
       "unknown_location_total": 16
     }
   },
-  "generated": "2026-12-18T20:28:03.285254+01:00"
+  "generated": "2026-12-19T20:00:58.185610+01:00"
 }
