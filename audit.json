@@ -2,7 +2,7 @@
   "boards": {
     "board.html": {
       "board": "Stage Watch",
-      "foreign_count": 613,
+      "foreign_count": 605,
       "foreign_sample": [
         {
           "company": "Datadog",
@@ -176,13 +176,6 @@
         {
           "company": "Amazon / AWS",
           "is_new": false,
-          "location": "Clichy, Ile-de-France, FRA",
-          "title": "Account Representative Intern, Early Career - 2027",
-          "url": "https://www.amazon.jobs/en/jobs/10557604/account-representative-intern-early-career-2027"
-        },
-        {
-          "company": "Amazon / AWS",
-          "is_new": false,
           "location": "Orleans, Centre-Val de Loire, FRA",
           "title": "Programme de stage « Pathways » 2027 pour les étudiants en MBA ou en Master d'Ingénierie",
           "url": "https://www.amazon.jobs/en/jobs/10544450/programme-de-stage-pathways-2027-pour-les-etudiants-en-mba-ou-en-master-d-ingenierie"
@@ -267,27 +260,34 @@
         {
           "company": "Amazon / AWS",
           "is_new": false,
+          "location": "Clichy, Ile-de-France, FRA",
+          "title": "Account Representative Intern, Early Career - 2027",
+          "url": "https://www.amazon.jobs/en/jobs/10557604/account-representative-intern-early-career-2027"
+        },
+        {
+          "company": "Amazon / AWS",
+          "is_new": false,
           "location": "Paris, Ile-de-France, FRA",
           "title": " AWS Commercial Sales Internship",
           "url": "https://www.amazon.jobs/en/jobs/10587751/aws-commercial-sales-internship"
         }
       ],
       "non_tech_total": 25,
-      "stamp": "2026-12-19",
+      "stamp": "2026-12-20",
       "unknown_location": [
         {
           "company": "Cloudflare",
-          "is_new": true,
-          "location": "Hybrid",
-          "title": "Intern Program Manager (12 month contract)",
-          "url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417"
-        },
-        {
-          "company": "Cloudflare",
-          "is_new": true,
+          "is_new": false,
           "location": "Hybrid",
           "title": "Intern Program Manager (12 month contract)",
           "url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397"
+        },
+        {
+          "company": "Cloudflare",
+          "is_new": false,
+          "location": "Hybrid",
+          "title": "Intern Program Manager (12 month contract)",
+          "url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417"
         },
         {
           "company": "Cloudflare",
@@ -350,7 +350,7 @@
     },
     "board2.html": {
       "board": "French Tech Watch",
-      "foreign_count": 74,
+      "foreign_count": 72,
       "foreign_sample": [
         {
           "company": "Mistral AI",
@@ -544,7 +544,7 @@
         },
         {
           "company": "Sopra Steria",
-          "is_new": true,
+          "is_new": false,
           "location": "Courbevoie, fr",
           "title": "Stage - Cybersecurity Alliance & Business Development - Île-De-France",
           "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000168003098"
@@ -866,7 +866,7 @@
         }
       ],
       "non_tech_total": 64,
-      "stamp": "2026-12-19",
+      "stamp": "2026-12-20",
       "unknown_location": [
         {
           "company": "OVHcloud",
@@ -963,12 +963,19 @@
           "company": "Siemens",
           "is_new": true,
           "location": "",
-          "title": "Strategic Student Program: Infrastructure & Security Software Engineering Intern (Summer 2027, EBS)",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532871"
+          "title": "Strategic Student Program: Content Marketing Intern (Summer 2027, EDA)",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532321"
         },
         {
           "company": "Siemens",
           "is_new": true,
+          "location": "",
+          "title": "Fresh Graduate Engineer - Internship (Omani National) @Siemens Mobility Oman",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/522447"
+        },
+        {
+          "company": "Siemens",
+          "is_new": false,
           "location": "",
           "title": "Strategic Student Program: Digital Enterprise Software Applications Internship (Summer 2027, GSCS)",
           "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527491"
@@ -977,29 +984,15 @@
           "company": "Siemens",
           "is_new": true,
           "location": "",
-          "title": "Fire Alarm Systems Technician Internship",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/521894"
-        },
-        {
-          "company": "Siemens",
-          "is_new": false,
-          "location": "",
-          "title": "Internship - Smart Factory Web Developer - Strategic Student Program",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528993"
-        },
-        {
-          "company": "Siemens",
-          "is_new": true,
-          "location": "",
-          "title": "Stage Ingénieur Projet f/h",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532894"
+          "title": "Stage en Business Intelligence et Analyse (BI/BA) h/f",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525003"
         }
       ],
-      "unknown_location_total": 18
+      "unknown_location_total": 17
     },
     "board3.html": {
       "board": "Defence, Finance & Silicon Watch",
-      "foreign_count": 425,
+      "foreign_count": 424,
       "foreign_sample": [
         {
           "company": "Dassault Systemes",
@@ -1515,7 +1508,7 @@
         }
       ],
       "non_tech_total": 490,
-      "stamp": "2026-12-19",
+      "stamp": "2026-12-20",
       "unknown_location": [
         {
           "company": "Dassault Aviation",
@@ -1604,6 +1597,13 @@
         {
           "company": "HPE",
           "is_new": false,
+          "location": "Aguadilla, Puerto Rico",
+          "title": "Software development - internship",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Software-development---internship_1213413/apply"
+        },
+        {
+          "company": "HPE",
+          "is_new": false,
           "location": "San Juan, Puerto Rico",
           "title": "Systems/Software Testing Engineer Cloud & On-Premise Intern",
           "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/San-Juan-Puerto-Rico-Puerto-Rico/Systems-Software-Testing-Engineer-Cloud---On-Premise-Intern_1218105/apply"
@@ -1621,17 +1621,10 @@
           "location": "Aguadilla, Puerto Rico",
           "title": "Intern- Bachelors Tech",
           "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Intern--Bachelors-Tech_1215006/apply"
-        },
-        {
-          "company": "HPE",
-          "is_new": false,
-          "location": "Aguadilla, Puerto Rico",
-          "title": "Software development - internship",
-          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Software-development---internship_1213413/apply"
         }
       ],
       "unknown_location_total": 16
     }
   },
-  "generated": "2026-12-19T20:00:58.185610+01:00"
+  "generated": "2026-12-20T20:00:14.610975+01:00"
 }
