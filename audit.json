@@ -2,7 +2,7 @@
   "boards": {
     "board.html": {
       "board": "Stage Watch",
-      "foreign_count": 605,
+      "foreign_count": 620,
       "foreign_sample": [
         {
           "company": "Datadog",
@@ -23,6 +23,12 @@
           "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161"
         },
         {
+          "company": "Dataiku",
+          "location": "United States, New York",
+          "title": "Finance Intern, Tax, Treasury and Accounts Payable",
+          "url": "https://job-boards.greenhouse.io/dataiku/jobs/6304228004"
+        },
+        {
           "company": "MongoDB",
           "location": "New York City",
           "title": "2027 - AI and People Transformation Intern, NYC",
@@ -39,6 +45,18 @@
           "location": "Dublin",
           "title": "2027 - Legal Intern, Dublin",
           "url": "https://www.mongodb.com/careers/job/?gh_jid=8313416"
+        },
+        {
+          "company": "MongoDB",
+          "location": "Toronto",
+          "title": "2027 - Sales Intern, Toronto",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8446170"
+        },
+        {
+          "company": "MongoDB",
+          "location": "Austin; New York City",
+          "title": "2027 - Sales Intern, US",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8446166"
         },
         {
           "company": "MongoDB",
@@ -75,24 +93,6 @@
           "location": "CA-Ontario-Toronto",
           "title": "Sales Development Representative Intern (Summer 2027, Toronto) ",
           "url": "https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221"
-        },
-        {
-          "company": "Snowflake",
-          "location": "US-CA-Menlo Park",
-          "title": "Product Management Intern (Summer 2027)",
-          "url": "https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf"
-        },
-        {
-          "company": "Snowflake",
-          "location": "PL-Warsaw-Lixa C",
-          "title": "Applied AI Intern - Warsaw 2027",
-          "url": "https://jobs.ashbyhq.com/snowflake/cffe3bcc-9a6c-41ef-b35c-379be6966fb9"
-        },
-        {
-          "company": "Snowflake",
-          "location": "PL-Warsaw-Lixa C",
-          "title": "Software Engineering Intern – Data Ingestion & Platform Infrastructure (Warsaw, Summer 2027)",
-          "url": "https://jobs.ashbyhq.com/snowflake/aada80b0-a940-4441-89c0-08d929db38a7"
         }
       ],
       "non_tech": [
@@ -183,13 +183,6 @@
         {
           "company": "Amazon / AWS",
           "is_new": false,
-          "location": "Clichy, Ile-de-France, FRA",
-          "title": "Account Representative Intern, Early Career - 2027",
-          "url": "https://www.amazon.jobs/en/jobs/10557604/account-representative-intern-early-career-2027"
-        },
-        {
-          "company": "Amazon / AWS",
-          "is_new": false,
           "location": "Orleans, Centre-Val de Loire, FRA",
           "title": "Programme de stage « Pathways » 2027 pour les étudiants en MBA ou en Master d'Ingénierie",
           "url": "https://www.amazon.jobs/en/jobs/10544450/programme-de-stage-pathways-2027-pour-les-etudiants-en-mba-ou-en-master-d-ingenierie"
@@ -267,13 +260,20 @@
         {
           "company": "Amazon / AWS",
           "is_new": false,
+          "location": "Clichy, Ile-de-France, FRA",
+          "title": "Account Representative Intern, Early Career - 2027",
+          "url": "https://www.amazon.jobs/en/jobs/10557604/account-representative-intern-early-career-2027"
+        },
+        {
+          "company": "Amazon / AWS",
+          "is_new": false,
           "location": "Paris, Ile-de-France, FRA",
           "title": " AWS Commercial Sales Internship",
           "url": "https://www.amazon.jobs/en/jobs/10587751/aws-commercial-sales-internship"
         }
       ],
       "non_tech_total": 25,
-      "stamp": "2026-12-22",
+      "stamp": "2026-12-23",
       "unknown_location": [
         {
           "company": "Cloudflare",
@@ -288,13 +288,6 @@
           "location": "Hybrid",
           "title": "Intern Program Manager (12 month contract)",
           "url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397"
-        },
-        {
-          "company": "Cloudflare",
-          "is_new": false,
-          "location": "In-Office",
-          "title": "People Team Intern, EMEA Employment Compliance & Manager Enablement (Spring 2027)",
-          "url": "https://boards.greenhouse.io/cloudflare/jobs/8383449?gh_jid=8383449"
         },
         {
           "company": "Cloudflare",
@@ -346,11 +339,11 @@
           "url": "https://careers.ibm.com/careers/JobDetail?jobId=150085"
         }
       ],
-      "unknown_location_total": 10
+      "unknown_location_total": 9
     },
     "board2.html": {
       "board": "French Tech Watch",
-      "foreign_count": 73,
+      "foreign_count": 79,
       "foreign_sample": [
         {
           "company": "Mistral AI",
@@ -369,6 +362,24 @@
           "location": "Brazil - Sao Paulo",
           "title": "Data Science internship (english speaker) ",
           "url": "https://job-boards.greenhouse.io/shifttechnology/jobs/7984415003"
+        },
+        {
+          "company": "Amadeus",
+          "location": "Taguig-Metro-Manila, R31596",
+          "title": "Cybersecurity Intern",
+          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Taguig-Metro-Manila/Cybersecurity-Intern_R31596"
+        },
+        {
+          "company": "Amadeus",
+          "location": "Taguig-Metro-Manila, R31590",
+          "title": "Software Developer Intern",
+          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Taguig-Metro-Manila/Software-Developer-Intern_R31590"
+        },
+        {
+          "company": "Amadeus",
+          "location": "Manila-Metro-Manila, R29236",
+          "title": "Software QA Engineering Intern",
+          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Manila-Metro-Manila/Software-QA-Engineering-Intern_R29236"
         },
         {
           "company": "Sopra Steria",
@@ -423,30 +434,12 @@
           "location": "Hamburg, de",
           "title": "Praktikum Softwareentwicklung - Industriepraktikum Universität Hamburg",
           "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000103502740"
-        },
-        {
-          "company": "Alten",
-          "location": "Dakar, sn",
-          "title": "Ingénieur Déploiement B to B FTTX",
-          "url": "https://jobs.smartrecruiters.com/alten/744000166420389"
-        },
-        {
-          "company": "Alten",
-          "location": "Dakar, sn",
-          "title": "Consultant Support FAI",
-          "url": "https://jobs.smartrecruiters.com/alten/744000163278759"
-        },
-        {
-          "company": "Alten",
-          "location": "Dakar, sn",
-          "title": "Consultant Résiliation ",
-          "url": "https://jobs.smartrecruiters.com/alten/744000161782859"
         }
       ],
       "non_tech": [
         {
           "company": "BlaBlaCar",
-          "is_new": true,
+          "is_new": false,
           "location": "Paris, France",
           "title": "Paid Acquisition Intern (Western Europe)",
           "url": "https://jobs.lever.co/blablacar/9a538d4d-02d2-48a2-bd49-75e1f3078dd9"
@@ -467,9 +460,9 @@
         },
         {
           "company": "Back Market",
-          "is_new": true,
+          "is_new": false,
           "location": "Paris",
-          "title": "Seller Onboarding and Support Intern ",
+          "title": "Seller Operations & Business Development Intern",
           "url": "https://jobs.ashbyhq.com/backmarket/a2d647bf-ab8d-48c5-8fa5-25d11fe55f54"
         },
         {
@@ -501,13 +494,6 @@
           "url": "https://jobs.ashbyhq.com/alan/c0425dd6-8f13-4c86-9814-61d75eb32ca0"
         },
         {
-          "company": "Pennylane",
-          "is_new": false,
-          "location": "Paris",
-          "title": "Stage - Chef de projet événementiel",
-          "url": "https://jobs.ashbyhq.com/pennylane/eeb6c811-c162-4986-9260-67d93cc4c64a"
-        },
-        {
           "company": "Ledger",
           "is_new": false,
           "location": "Paris, France",
@@ -527,6 +513,13 @@
           "location": "Paris, France",
           "title": "Procurement intern ",
           "url": "https://job-boards.greenhouse.io/mirakl/jobs/6271872004"
+        },
+        {
+          "company": "Dailymotion",
+          "is_new": true,
+          "location": "Issy-les-Moulineaux, fr",
+          "title": "Internship Chief of Staff  6 months (All Genders)",
+          "url": "https://jobs.smartrecruiters.com/dailymotion/744000168691646"
         },
         {
           "company": "Deezer",
@@ -564,6 +557,41 @@
           "url": "https://deezer.teamtailor.com/jobs/7632045-brand-content-sales-assistant-intern-french-speaking-mandatory-m-f-d"
         },
         {
+          "company": "Amadeus",
+          "is_new": true,
+          "location": "Nice, R38257",
+          "title": "INTERN - Internal communications",
+          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/INTERN---Internal-communications_R38257"
+        },
+        {
+          "company": "Amadeus",
+          "is_new": true,
+          "location": "Nice, R37340",
+          "title": "Internship - Business strategy",
+          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---Business-strategy_R37340"
+        },
+        {
+          "company": "Amadeus",
+          "is_new": true,
+          "location": "Nice, R37339",
+          "title": "Internship - Communication",
+          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---Communication_R37339"
+        },
+        {
+          "company": "Amadeus",
+          "is_new": true,
+          "location": "Nice, R37337",
+          "title": "Internship - Marketing strategy",
+          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---Marketing-strategy_R37337"
+        },
+        {
+          "company": "Amadeus",
+          "is_new": true,
+          "location": "Nice, R37338",
+          "title": "Internship - Project management",
+          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---Project-management_R37338"
+        },
+        {
           "company": "Sopra Steria",
           "is_new": false,
           "location": "Colomiers, fr",
@@ -587,13 +615,6 @@
         {
           "company": "Sopra Steria",
           "is_new": false,
-          "location": "Paris, fr",
-          "title": "Stage - Chef/Cheffe de projet Numérique Responsable",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167513048"
-        },
-        {
-          "company": "Sopra Steria",
-          "is_new": false,
           "location": "Aix-en-Provence, fr",
           "title": "Stage - Consultant(e) fonctionnel(le) Oracle - Aix-en-Provence",
           "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000166401532"
@@ -604,13 +625,6 @@
           "location": "Toulouse, fr",
           "title": "Stage - PMO / Assistant(e) Chef(fe) de Projet - Spatial - Toulouse",
           "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000166226219"
-        },
-        {
-          "company": "Sopra Steria",
-          "is_new": false,
-          "location": "La Garde, fr",
-          "title": "Stage - Extension de fonctionnalités dans la librairie d’estimation de performances optroniques LIBPIR - Toulon",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165728159"
         },
         {
           "company": "Sopra Steria",
@@ -842,133 +856,105 @@
           "location": "Saint-Denis",
           "title": "Stage - Analyst Marketing & Media H/F/X - Janvier 2027",
           "url": "https://jobs.lever.co/veepee/03ba37d8-830a-44d9-8f9c-21e8e0629137"
-        },
-        {
-          "company": "Veepee",
-          "is_new": false,
-          "location": "Saint-Denis",
-          "title": "Stage - Chargé(e) de Recrutement & Projet RH - Janvier ou Mars 2027 (H/F/X)",
-          "url": "https://jobs.lever.co/veepee/8541c79a-10ae-4268-b47c-8fad60bf2768"
-        },
-        {
-          "company": "Veepee",
-          "is_new": false,
-          "location": "Saint-Denis",
-          "title": "Stage - Coordinateur(trice) Projet Integrated Supply Chain Planning (H/F/X) - Janvier ou Mars 2027",
-          "url": "https://jobs.lever.co/veepee/49ef6a68-b96c-4bd9-992a-c4a4a9f49b83"
-        },
-        {
-          "company": "Veepee",
-          "is_new": false,
-          "location": "Saint-Denis",
-          "title": "Stage -Chargé(e) de projet Trade Marketing H/F/X - Janvier 2027",
-          "url": "https://jobs.lever.co/veepee/51a6f219-f1fa-45f8-9b10-4a443c7077fa"
         }
       ],
-      "non_tech_total": 66,
-      "stamp": "2026-12-22",
+      "non_tech_total": 69,
+      "stamp": "2026-12-23",
       "unknown_location": [
         {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "ROUBAIX",
           "title": "Stage Talent Acquisition Specialist Industry H/F/N",
           "url": "https://careers.ovhcloud.com/job/ROUBAIX-Stage-Talent-Acquisition-Specialist-Industry-HFN-59100/1453958133/"
         },
         {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "ROUBAIX",
           "title": "Stage - Office Manager City H/F/N",
           "url": "https://careers.ovhcloud.com/job/ROUBAIX-Stage-Office-Manager-City-HFN-59100/1451369233/"
         },
         {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
           "title": "STAGE ( 4-6 mois)Développeur Logiciel H/F/N",
           "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%28-4-6-mois%29D%C3%A9veloppeur-Logiciel-HFN-QC-H3A-2N4/1457360133/"
         },
         {
           "company": "OVHcloud",
-          "is_new": true,
-          "location": "ROUBAIX",
-          "title": "Stage Internal Auditor H/F/N",
-          "url": "https://careers.ovhcloud.com/job/ROUBAIX-Stage-Internal-Auditor-HFN-59100/1464305233/"
-        },
-        {
-          "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
           "title": "STAGE (4-6 mois) Ingénieur Logiciel",
           "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%284-6-mois%29-Ing%C3%A9nieur-Logiciel-QC-H3A-2N4/1456987433/"
         },
         {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
+          "location": "ROUBAIX",
+          "title": "Stage Internal Auditor H/F/N",
+          "url": "https://careers.ovhcloud.com/job/ROUBAIX-Stage-Internal-Auditor-HFN-59100/1464305233/"
+        },
+        {
+          "company": "OVHcloud",
+          "is_new": false,
           "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
           "title": "STAGE ( 4-6mois) Ingénieur Logiciel H/F/N",
           "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%28-4-6mois%29-Ing%C3%A9nieur-Logiciel-HFN-QC-H3A-2N4/1457011033/"
         },
         {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
           "title": "STAGE Représentant des ventes",
           "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-Repr%C3%A9sentant-des-ventes-QC-H3A-2N4/1459899233/"
         },
         {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "ROUBAIX",
           "title": "HR Dev & Career Officer H/F/N",
           "url": "https://careers.ovhcloud.com/job/ROUBAIX-HR-Dev-&-Career-Officer-HFN-59100/1464309133/"
         },
         {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "ROUBAIX",
           "title": "Stage - AIOps & Observability Engineer H/F/N",
           "url": "https://careers.ovhcloud.com/job/ROUBAIX-Stage-AIOps-&-Observability-Engineer-HFN-59100/1464761433/"
         },
         {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "ROUBAIX",
           "title": "Industrial Lean Officer H/F/N",
           "url": "https://careers.ovhcloud.com/job/ROUBAIX-Industrial-Lean-Officer-HFN-59100/1449308133/"
         },
         {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "ROUBAIX",
           "title": "Compensation Specialist H/F/N",
           "url": "https://careers.ovhcloud.com/job/ROUBAIX-Compensation-Specialist-HFN-59100/1460300533/"
         },
         {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
           "title": "STAGE (4-6 mois) Ingénieur Logiciel",
           "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%284-6-mois%29-Ing%C3%A9nieur-Logiciel-QC-H3A-2N4/1458215733/"
         },
         {
           "company": "OVHcloud",
-          "is_new": true,
+          "is_new": false,
           "location": "K%C3%96LN",
           "title": "Internship HR/Office Manager (m/f/x) - 3 Monate",
           "url": "https://careers.ovhcloud.com/job/K%C3%96LN-Internship-HROffice-Manager-%28mfx%29-3-Monate-50825/1398232533/"
         },
         {
           "company": "Siemens",
-          "is_new": true,
-          "location": "",
-          "title": "Strategic Student Program: Software Development Intern (SIM STS, Summer 2027)",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531928"
-        },
-        {
-          "company": "Siemens",
-          "is_new": true,
+          "is_new": false,
           "location": "",
           "title": "Strategic Student Program: Software Development Intern (LCS, Summer 2027)",
           "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532096"
@@ -977,36 +963,29 @@
           "company": "Siemens",
           "is_new": true,
           "location": "",
-          "title": "Strategic Student Program: Learning & Development Internship (Summer 2027, GSCS)",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528877"
+          "title": "Engineering Intern – Service Operations & Performance",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524273"
         },
         {
           "company": "Siemens",
           "is_new": true,
           "location": "",
-          "title": "Scientific ML for Fluid Dynamics Simulations Internship",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531764"
-        },
-        {
-          "company": "Siemens",
-          "is_new": true,
-          "location": "",
-          "title": "Internship - Smart Factory Web Developer - Strategic Student Program",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528993"
+          "title": "Strategic Student Program (SSP) - Training Development Intern",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/492713"
         },
         {
           "company": "Siemens",
           "is_new": false,
           "location": "",
-          "title": "Stage Ingénieur Projet f/h",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532894"
+          "title": "Internship - Smart Factory Web Developer - Strategic Student Program",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528993"
         }
       ],
-      "unknown_location_total": 19
+      "unknown_location_total": 17
     },
     "board3.html": {
       "board": "Defence, Finance & Silicon Watch",
-      "foreign_count": 436,
+      "foreign_count": 434,
       "foreign_sample": [
         {
           "company": "Dassault Systemes",
@@ -1019,18 +998,6 @@
           "location": "United Kingdom, London",
           "title": "People Care Intern",
           "url": "https://www.3ds.com/careers/jobs/people-care-intern-551031"
-        },
-        {
-          "company": "Dassault Systemes",
-          "location": "United States, MA, Waltham",
-          "title": "INTERNSHIP: FabLab Intern",
-          "url": "https://www.3ds.com/careers/jobs/internship-fablab-intern-551343"
-        },
-        {
-          "company": "Dassault Systemes",
-          "location": "United States, MA, Waltham",
-          "title": "INTERNSHIP: Government Affairs",
-          "url": "https://www.3ds.com/careers/jobs/internship-government-affairs-551144"
         },
         {
           "company": "Dassault Systemes",
@@ -1097,6 +1064,18 @@
           "location": "Germany, Hamburg",
           "title": "Intern (m/f/d) – AI-Driven Optimization & Generative 3D MODSIM (Master's Thesis Option)",
           "url": "https://www.3ds.com/careers/jobs/intern-m-f-d-ai-driven-optimization-generative-3d-modsim-master-s-thesis-option-550790"
+        },
+        {
+          "company": "Dassault Systemes",
+          "location": "Germany, Karlsruhe",
+          "title": "Intern (m/f/d) – AI-Driven Optimization & Generative 3D MODSIM (Master's Thesis Option)",
+          "url": "https://www.3ds.com/careers/jobs/intern-m-f-d-ai-driven-optimization-generative-3d-modsim-master-s-thesis-option-550700"
+        },
+        {
+          "company": "Dassault Systemes",
+          "location": "Brazil, SP, Sao Paulo",
+          "title": "INTERNSHIP - LATAM Project Management ",
+          "url": "https://www.3ds.com/careers/jobs/internship-latam-project-management-549507"
         }
       ],
       "non_tech": [
@@ -1258,13 +1237,6 @@
           "company": "Dassault Systemes",
           "is_new": false,
           "location": "France, Vélizy-Villacoublay",
-          "title": "STAGE - Rédacteur Technique - DELMIA (F/H)",
-          "url": "https://www.3ds.com/careers/jobs/stage-redacteur-technique-delmia-f-h-549947"
-        },
-        {
-          "company": "Dassault Systemes",
-          "is_new": false,
-          "location": "France, Vélizy-Villacoublay",
           "title": "STAGE – Acheteur prestations intellectuelles (F/H)",
           "url": "https://www.3ds.com/careers/jobs/stage-acheteur-prestations-intellectuelles-f-h-549771"
         },
@@ -1320,27 +1292,62 @@
         {
           "company": "Societe Generale",
           "is_new": true,
+          "location": "Grenoble, France",
+          "title": "Stage Banquier Privé",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/stage-banquier-prive-2230-fr"
+        },
+        {
+          "company": "Societe Generale",
+          "is_new": true,
+          "location": "La Defense, France",
+          "title": "Analyste risques de marché",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-risques-de-marche-1365-fr"
+        },
+        {
+          "company": "Societe Generale",
+          "is_new": true,
+          "location": "La Defense, France",
+          "title": "Chargé de Développement RH",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/charge-de-developpement-rh-26000DYN-fr"
+        },
+        {
+          "company": "Societe Generale",
+          "is_new": true,
+          "location": "Paris, France",
+          "title": "Gestionnaire des opérations du Commerce International",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/gestionnaire-des-operations-du-commerce-international-1437-fr"
+        },
+        {
+          "company": "Societe Generale",
+          "is_new": true,
+          "location": "St-Die-Vosges, France",
+          "title": "STAGE - Conseiller Clientèle Essentiel",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-essentiel-2294-fr"
+        },
+        {
+          "company": "Societe Generale",
+          "is_new": false,
           "location": "La Defense, France",
           "title": "Assistant Analyste Risque de Crédit Transverse",
           "url": "https://careers.societegenerale.com/offres-d-emploi/assistant-analyste-risque-de-credit-transverse-2204-fr"
         },
         {
           "company": "Societe Generale",
-          "is_new": true,
+          "is_new": false,
           "location": "La Defense, France",
           "title": "Chargé pilotage des provisions _ Direction des Risques",
           "url": "https://careers.societegenerale.com/offres-d-emploi/charge-pilotage-des-provisions-direction-des-risques-2210-fr"
         },
         {
           "company": "Societe Generale",
-          "is_new": true,
+          "is_new": false,
           "location": "La Defense, France",
           "title": "Cash Equity Sales Assistant",
           "url": "https://careers.societegenerale.com/offres-d-emploi/cash-equity-sales-assistant-2205-fr"
         },
         {
           "company": "Societe Generale",
-          "is_new": true,
+          "is_new": false,
           "location": "Gujan-Mestras, France",
           "title": "Stage Conseiller clientèle particulier",
           "url": "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-particulier-2170-fr"
@@ -1368,7 +1375,7 @@
         },
         {
           "company": "Societe Generale",
-          "is_new": true,
+          "is_new": false,
           "location": "La Defense, France",
           "title": "Chargé de mission Risques internationaux et appui sécuritaire",
           "url": "https://careers.societegenerale.com/offres-d-emploi/charge-de-mission-risques-internationaux-et-appui-securitaire-2189-fr"
@@ -1491,38 +1498,10 @@
           "location": "Merignac, France",
           "title": "Stage Assistant Banquier Privé",
           "url": "https://careers.societegenerale.com/offres-d-emploi/stage-assistant-banquier-prive-1880-fr"
-        },
-        {
-          "company": "Societe Generale",
-          "is_new": false,
-          "location": "Montpellier, France",
-          "title": "Stage banquier privé",
-          "url": "https://careers.societegenerale.com/offres-d-emploi/stage-banquier-prive-1877-fr"
-        },
-        {
-          "company": "Societe Generale",
-          "is_new": false,
-          "location": "Morlaix, France",
-          "title": "STAGE - Conseiller clientèle particulier",
-          "url": "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-particulier-1707-fr"
-        },
-        {
-          "company": "Societe Generale",
-          "is_new": false,
-          "location": "Lorient, France",
-          "title": "Stage - Banquier Patrimonial",
-          "url": "https://careers.societegenerale.com/offres-d-emploi/stage-banquier-patrimonial-1710-fr"
-        },
-        {
-          "company": "Societe Generale",
-          "is_new": false,
-          "location": "Lyon, France",
-          "title": "STAGE - MARKETING COMMUNICATION",
-          "url": "https://careers.societegenerale.com/offres-d-emploi/stage-marketing-communication-1750-fr"
         }
       ],
       "non_tech_total": 487,
-      "stamp": "2026-12-22",
+      "stamp": "2026-12-23",
       "unknown_location": [
         {
           "company": "Dassault Aviation",
@@ -1640,5 +1619,5 @@
       "unknown_location_total": 16
     }
   },
-  "generated": "2026-12-22T21:40:10.026146+01:00"
+  "generated": "2026-12-23T21:23:11.317734+01:00"
 }
