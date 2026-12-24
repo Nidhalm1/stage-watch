@@ -8,17 +8,16 @@
       "closed_today_total": 0,
       "closed_total": 0,
       "companies": 33,
-      "failed": 6,
+      "failed": 5,
       "failed_names": [
         "Doctolib",
         "Criteo",
         "Red Hat",
         "GitHub",
-        "SAP",
-        "Microsoft"
+        "SAP"
       ],
       "filtered": 25,
-      "generated": "2026-12-23T21:21:00.935258+01:00",
+      "generated": "2026-12-24T21:24:26.442196+01:00",
       "incomplete": [
         "Confluent (empty)",
         "Atlassian (empty)",
@@ -27,17 +26,9 @@
         "Amazon / AWS (truncated)"
       ],
       "live": 6,
-      "new": 1,
-      "new_roles": [
-        {
-          "company": "Amazon / AWS",
-          "first_seen": "2026-12-23",
-          "location": "Clichy, Ile-de-France, FRA",
-          "title": "Operations Engineering Intern -  start date Q2 2027 ",
-          "url": "https://www.amazon.jobs/en/jobs/10541508/operations-engineering-intern-start-date-q2-2027"
-        }
-      ],
-      "new_roles_total": 1,
+      "new": 0,
+      "new_roles": [],
+      "new_roles_total": 0,
       "recent_roles": [
         {
           "company": "Amazon / AWS",
@@ -55,520 +46,446 @@
         }
       ],
       "recent_roles_total": 2,
-      "scanned": 7134,
-      "stamp": "2026-12-23",
+      "scanned": 7119,
+      "stamp": "2026-12-24",
       "unsure": 9
     },
     "board2.html": {
       "also_new": [
         {
-          "company": "Dailymotion",
+          "company": "Murex",
           "kind": "other",
-          "title": "Internship Chief of Staff  6 months (All Genders)"
+          "title": "INTERNSHIP BAC+4/5 –  Analyste RSE en entreprise - Bilan Carbone"
         },
         {
-          "company": "Amadeus",
-          "kind": "other",
-          "title": "INTERN - Internal communications"
-        },
-        {
-          "company": "Amadeus",
-          "kind": "other",
-          "title": "Internship - Business strategy"
-        },
-        {
-          "company": "Amadeus",
-          "kind": "other",
-          "title": "Internship - Communication"
-        },
-        {
-          "company": "Amadeus",
-          "kind": "other",
-          "title": "Internship - Marketing strategy"
-        },
-        {
-          "company": "Amadeus",
-          "kind": "other",
-          "title": "Internship - Project management"
-        },
-        {
-          "company": "Siemens",
-          "kind": "other",
-          "title": "Stagiaire communication f/h"
-        },
-        {
-          "company": "Siemens",
-          "kind": "other",
-          "title": "Stagiaire - Chaîne logistique et approvisionnements f/h"
+          "company": "Murex",
+          "kind": "unsure",
+          "title": "Test Engineering Internship"
         },
         {
           "company": "Siemens",
           "kind": "unsure",
-          "title": "Engineering Intern – Service Operations & Performance"
+          "title": "Scientific ML for Fluid Dynamics Simulations Internship"
+        },
+        {
+          "company": "Siemens",
+          "kind": "unsure",
+          "title": "Strategic Student Program: Infrastructure & Security Software Engineering Intern (Summer 2027, EBS)"
+        },
+        {
+          "company": "Siemens",
+          "kind": "unsure",
+          "title": "Stage Ingénieur Projet f/h"
         }
       ],
-      "also_new_total": 9,
+      "also_new_total": 5,
       "board": "French Tech Watch",
       "closed_today": [
         {
-          "company": "Sopra Steria",
-          "title": "Stage - Optimisation de l’exécution de modèles d’IA pour les systèmes robotiques - Industrie - Toulouse",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000168486466"
+          "company": "Mistral AI",
+          "title": "Applied Scientist  (Internship)",
+          "url": "https://jobs.ashbyhq.com/mistral.ai/de46ba8b-00cb-4618-83df-66e15a78434e"
         },
         {
           "company": "Sopra Steria",
-          "title": "Stage - Développement d’agents IA pour la Vérification et Validation de logiciels critiques - Industrie - Toulouse",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000168486579"
-        },
-        {
-          "company": "Sopra Steria",
-          "title": "Stage - Intelligence artificielle & pilotage de la performance en ingénierie - Industrie - Le Plessis Robinson",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000168486101"
-        },
-        {
-          "company": "Sopra Steria",
-          "title": "Stage - Développement et intégration de modèles VLA pour la robotique autonome - Industrie  - Toulouse",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000168485584"
-        },
-        {
-          "company": "Sopra Steria",
-          "title": "Stage - Développement et coordination de systèmes multi-robots - Industrie - Toulouse",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000168486139"
-        }
-      ],
-      "closed_today_total": 5,
-      "closed_total": 94,
-      "companies": 29,
-      "failed": 3,
-      "failed_names": [
-        "Aircall",
-        "Murex",
-        "Expleo"
-      ],
-      "filtered": 69,
-      "generated": "2026-12-23T21:21:56.151120+01:00",
-      "incomplete": [
-        "Qonto (empty)",
-        "Nokia (truncated)",
-        "Siemens (truncated)"
-      ],
-      "live": 179,
-      "new": 12,
-      "new_roles": [
-        {
-          "company": "Amadeus",
-          "first_seen": "2026-12-23",
-          "location": "Nice, R38696",
-          "title": "Internship - UI/UX Developer",
-          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---UI-UX-Developer_R38696"
-        },
-        {
-          "company": "Amadeus",
-          "first_seen": "2026-12-23",
-          "location": "Nice, R38604",
-          "title": "Internship - AI Developer Engineer",
-          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---AI-Developer-Engineer_R38604"
-        },
-        {
-          "company": "Amadeus",
-          "first_seen": "2026-12-23",
-          "location": "Nice, R37336",
-          "title": "Internship - Security engineer",
-          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---Security-engineer_R37336"
-        },
-        {
-          "company": "Amadeus",
-          "first_seen": "2026-12-23",
-          "location": "Nice, R37332",
-          "title": "Internship - DevOps Engineer",
-          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---DevOps-Engineer_R37332"
-        },
-        {
-          "company": "Amadeus",
-          "first_seen": "2026-12-23",
-          "location": "Nice, R37333",
-          "title": "Internship - Data scientist",
-          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---Data-scientist_R37333"
-        },
-        {
-          "company": "Amadeus",
-          "first_seen": "2026-12-23",
-          "location": "Nice, R37334",
-          "title": "Internship - Data engineer",
-          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---Data-engineer_R37334"
-        },
-        {
-          "company": "Amadeus",
-          "first_seen": "2026-12-23",
-          "location": "Nice, R37331",
-          "title": "Internship - Software Engineer",
-          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---Software-Engineer_R37331"
-        },
-        {
-          "company": "Siemens",
-          "first_seen": "2026-12-23",
-          "location": "Toulouse, Occitanie, France",
-          "title": "Stage - Agentic AI & Virtual Validation Workflow for Automotive Electronics f/m - Strategic Student Program",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/526130"
-        },
-        {
-          "company": "Siemens",
-          "first_seen": "2026-12-23",
-          "location": "Villeurbanne, Auvergne-Rhône-Alpes, France",
-          "title": "Stage - AI Agent Evaluation for Simcenter Amesim f/m - Strategic Student Program",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525567"
-        },
-        {
-          "company": "Siemens",
-          "first_seen": "2026-12-23",
-          "location": "Villeurbanne, Auvergne-Rhône-Alpes, France",
-          "title": "Stage - From Simulation to AI-Powered Applications f/m - Strategic Student Program",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/526625"
-        },
-        {
-          "company": "Siemens",
-          "first_seen": "2026-12-23",
-          "location": "Meylan, Auvergne-Rhône-Alpes, France",
-          "title": "Stage - Software Development: Lithography Modeling f/m - Strategic Student Program",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530984"
-        },
-        {
-          "company": "Siemens",
-          "first_seen": "2026-12-23",
-          "location": "Haguenau, Grand-Est, France",
-          "title": "Stagiaire Ingénieur - Électronique Analogique : Évaluation d’un nouveau Front End pour la débitmétrie à Ultrason F/H",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531546"
-        }
-      ],
-      "new_roles_total": 12,
-      "recent_roles": [
-        {
-          "company": "Amadeus",
-          "first_seen": "2026-12-23",
-          "location": "Nice, R38696",
-          "title": "Internship - UI/UX Developer",
-          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---UI-UX-Developer_R38696"
-        },
-        {
-          "company": "Amadeus",
-          "first_seen": "2026-12-23",
-          "location": "Nice, R38604",
-          "title": "Internship - AI Developer Engineer",
-          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---AI-Developer-Engineer_R38604"
-        },
-        {
-          "company": "Amadeus",
-          "first_seen": "2026-12-23",
-          "location": "Nice, R37336",
-          "title": "Internship - Security engineer",
-          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---Security-engineer_R37336"
-        },
-        {
-          "company": "Amadeus",
-          "first_seen": "2026-12-23",
-          "location": "Nice, R37332",
-          "title": "Internship - DevOps Engineer",
-          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---DevOps-Engineer_R37332"
-        },
-        {
-          "company": "Amadeus",
-          "first_seen": "2026-12-23",
-          "location": "Nice, R37333",
-          "title": "Internship - Data scientist",
-          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---Data-scientist_R37333"
-        },
-        {
-          "company": "Amadeus",
-          "first_seen": "2026-12-23",
-          "location": "Nice, R37334",
-          "title": "Internship - Data engineer",
-          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---Data-engineer_R37334"
-        },
-        {
-          "company": "Amadeus",
-          "first_seen": "2026-12-23",
-          "location": "Nice, R37331",
-          "title": "Internship - Software Engineer",
-          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---Software-Engineer_R37331"
-        },
-        {
-          "company": "Sopra Steria",
-          "first_seen": "2026-12-22",
-          "location": "Aix-en-Provence, fr",
           "title": "Stage - Ingénieur(e) Cybersécurité Industrielle - Aix-en-Provence",
           "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000168542988"
         },
         {
           "company": "Sopra Steria",
-          "first_seen": "2026-12-21",
-          "location": "Colomiers, fr",
-          "title": "Stage - Analyste Threat Intelligence - Sciences Politiques - Cybersécurité - Toulouse",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000168253658"
+          "title": "Stage - Business Analyst - Services Financiers - Nantes",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000166614088"
         },
         {
           "company": "Sopra Steria",
-          "first_seen": "2026-12-21",
-          "location": "Nantes, fr",
-          "title": "Stage - Développement de Solutions IA - Centre de Modernisation du SI - Nantes",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000168197818"
+          "title": "Stage – Développeur(se) Java / Cobol - Services Financiers - Nantes",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000166613778"
         },
         {
-          "company": "Alten",
-          "first_seen": "2026-12-22",
-          "location": "Sèvres, fr",
-          "title": "Stage Innovation : Ingénieur Jumeau numérique / Validation / IA / NLP",
-          "url": "https://jobs.smartrecruiters.com/alten/744000168478253"
-        },
-        {
-          "company": "Alten",
-          "first_seen": "2026-12-21",
-          "location": "Grenoble, fr",
-          "title": "Stage Innovation : Ingénieur Intelligence Artificielle Générative / Système de transport intelligent",
-          "url": "https://jobs.smartrecruiters.com/alten/744000168179988"
+          "company": "Sopra Steria",
+          "title": "Stage - Ingénieur Full Stack - Services Financiers - Nantes ",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000166611470"
         }
       ],
-      "recent_roles_total": 23,
-      "scanned": 4838,
-      "stamp": "2026-12-23",
-      "unsure": 17
+      "closed_today_total": 5,
+      "closed_total": 91,
+      "companies": 29,
+      "failed": 3,
+      "failed_names": [
+        "Swile",
+        "Aircall",
+        "Expleo"
+      ],
+      "filtered": 68,
+      "generated": "2026-12-24T21:25:12.674545+01:00",
+      "incomplete": [
+        "Qonto (empty)",
+        "Nokia (truncated)",
+        "Siemens (truncated)"
+      ],
+      "live": 181,
+      "new": 13,
+      "new_roles": [
+        {
+          "company": "Mistral AI",
+          "first_seen": "2026-12-24",
+          "location": "Paris London",
+          "title": "Applied Scientist (Internship), EMEA",
+          "url": "https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c"
+        },
+        {
+          "company": "Murex",
+          "first_seen": "2026-12-24",
+          "location": "Paris, JR103514; Intern",
+          "title": "INTERNSHIP - Production Architecture Consultant",
+          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Paris/INTERNSHIP---Production-Architecture-Consultant_JR103514"
+        },
+        {
+          "company": "Murex",
+          "first_seen": "2026-12-24",
+          "location": "Paris, JR103478; Intern",
+          "title": "INTERNSHIP 2027 - Software Engineer Java",
+          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Paris/INTERNSHIP-2027---Software-Engineer-Java_JR103478"
+        },
+        {
+          "company": "Murex",
+          "first_seen": "2026-12-24",
+          "location": "Paris, JR103137; Intern",
+          "title": "INTERNSHIP 2027 – Functional  Engineer Capital Market",
+          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Paris/INTERNSHIP-2027---Functional--Engineer-Capital-Market_JR103137-1"
+        },
+        {
+          "company": "Sopra Steria",
+          "first_seen": "2026-12-24",
+          "location": "Nantes, fr",
+          "title": "Stage - Ingénieur Full Stack - Services Financiers - Nantes ",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000168869998"
+        },
+        {
+          "company": "Sopra Steria",
+          "first_seen": "2026-12-24",
+          "location": "Nantes, fr",
+          "title": "Stage - Business Analyst - Services Financiers - Nantes",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000168867435"
+        },
+        {
+          "company": "Sopra Steria",
+          "first_seen": "2026-12-24",
+          "location": "Nantes, fr",
+          "title": "Stage – Développeur(se) Java / Cobol - Services Financiers - Nantes",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000168866841"
+        },
+        {
+          "company": "Siemens",
+          "first_seen": "2026-12-24",
+          "location": "Chatillon, Île-de-France, France",
+          "title": "Stage - AI accelerated digital workflows for Structural Integrity Assessments m/f - Strategic Student Program",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528015"
+        },
+        {
+          "company": "Siemens",
+          "first_seen": "2026-12-24",
+          "location": "Wittelsheim, Grand-Est, France",
+          "title": "Stage Cybersécurité IT/OT h/f",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529039"
+        },
+        {
+          "company": "Siemens",
+          "first_seen": "2026-12-24",
+          "location": "Chatillon, Île-de-France, France",
+          "title": "Stage Ingénieur en automatisation de test f/h",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524722"
+        },
+        {
+          "company": "Siemens",
+          "first_seen": "2026-12-24",
+          "location": "Haguenau, Grand-Est, France",
+          "title": "Stagiaire - Modélisation et simulation numérique en R&D f/h",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525694"
+        },
+        {
+          "company": "Siemens",
+          "first_seen": "2026-12-24",
+          "location": "Haguenau, Grand-Est, France",
+          "title": "Stagiaire Ingénieur - Logiciel Embarqué C++ F/H",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529934"
+        }
+      ],
+      "new_roles_total": 13,
+      "recent_roles": [
+        {
+          "company": "Mistral AI",
+          "first_seen": "2026-12-24",
+          "location": "Paris London",
+          "title": "Applied Scientist (Internship), EMEA",
+          "url": "https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c"
+        },
+        {
+          "company": "Amadeus",
+          "first_seen": "2026-12-23",
+          "location": "Nice, R38696",
+          "title": "Internship - UI/UX Developer",
+          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---UI-UX-Developer_R38696"
+        },
+        {
+          "company": "Amadeus",
+          "first_seen": "2026-12-23",
+          "location": "Nice, R38604",
+          "title": "Internship - AI Developer Engineer",
+          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---AI-Developer-Engineer_R38604"
+        },
+        {
+          "company": "Amadeus",
+          "first_seen": "2026-12-23",
+          "location": "Nice, R37336",
+          "title": "Internship - Security engineer",
+          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---Security-engineer_R37336"
+        },
+        {
+          "company": "Amadeus",
+          "first_seen": "2026-12-23",
+          "location": "Nice, R37332",
+          "title": "Internship - DevOps Engineer",
+          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---DevOps-Engineer_R37332"
+        },
+        {
+          "company": "Amadeus",
+          "first_seen": "2026-12-23",
+          "location": "Nice, R37333",
+          "title": "Internship - Data scientist",
+          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---Data-scientist_R37333"
+        },
+        {
+          "company": "Amadeus",
+          "first_seen": "2026-12-23",
+          "location": "Nice, R37334",
+          "title": "Internship - Data engineer",
+          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---Data-engineer_R37334"
+        },
+        {
+          "company": "Amadeus",
+          "first_seen": "2026-12-23",
+          "location": "Nice, R37331",
+          "title": "Internship - Software Engineer",
+          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---Software-Engineer_R37331"
+        },
+        {
+          "company": "Murex",
+          "first_seen": "2026-12-24",
+          "location": "Paris, JR103514; Intern",
+          "title": "INTERNSHIP - Production Architecture Consultant",
+          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Paris/INTERNSHIP---Production-Architecture-Consultant_JR103514"
+        },
+        {
+          "company": "Murex",
+          "first_seen": "2026-12-24",
+          "location": "Paris, JR103478; Intern",
+          "title": "INTERNSHIP 2027 - Software Engineer Java",
+          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Paris/INTERNSHIP-2027---Software-Engineer-Java_JR103478"
+        },
+        {
+          "company": "Murex",
+          "first_seen": "2026-12-24",
+          "location": "Paris, JR103137; Intern",
+          "title": "INTERNSHIP 2027 – Functional  Engineer Capital Market",
+          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Paris/INTERNSHIP-2027---Functional--Engineer-Capital-Market_JR103137-1"
+        },
+        {
+          "company": "Sopra Steria",
+          "first_seen": "2026-12-24",
+          "location": "Nantes, fr",
+          "title": "Stage - Ingénieur Full Stack - Services Financiers - Nantes ",
+          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000168869998"
+        }
+      ],
+      "recent_roles_total": 26,
+      "scanned": 4881,
+      "stamp": "2026-12-24",
+      "unsure": 23
     },
     "board3.html": {
       "also_new": [
         {
           "company": "Societe Generale",
           "kind": "other",
-          "title": "Stage Banquier Privé"
+          "title": "Chargé de la Gouvernance Exécutive"
         },
         {
           "company": "Societe Generale",
           "kind": "other",
-          "title": "Analyste risques de marché"
+          "title": "Conseiller Clientèle Essentiel"
         },
         {
           "company": "Societe Generale",
           "kind": "other",
-          "title": "Chargé de Développement RH"
+          "title": "Gestionnaire projets de transformation"
         },
         {
           "company": "Societe Generale",
           "kind": "other",
-          "title": "Gestionnaire des opérations du Commerce International"
+          "title": "Chargé d'affaires entreprises"
         },
         {
           "company": "Societe Generale",
           "kind": "other",
-          "title": "STAGE - Conseiller Clientèle Essentiel"
+          "title": "Conseiller Clientèle Essentiel"
+        },
+        {
+          "company": "Societe Generale",
+          "kind": "other",
+          "title": "Banquier Patrimonial"
+        },
+        {
+          "company": "Societe Generale",
+          "kind": "other",
+          "title": "Banquier Patrimonial"
+        },
+        {
+          "company": "Societe Generale",
+          "kind": "other",
+          "title": "Conseiller Clientèle Essentiel"
+        },
+        {
+          "company": "Societe Generale",
+          "kind": "other",
+          "title": "Conseiller Clientèle Professionnels"
+        },
+        {
+          "company": "Societe Generale",
+          "kind": "other",
+          "title": "Banquier Patrimonial"
         },
         {
           "company": "BNP Paribas",
           "kind": "other",
-          "title": "Stage - Chargé de Relation Client Banque Privée H/F"
-        },
-        {
-          "company": "BNP Paribas",
-          "kind": "other",
-          "title": "Stage - Lead Buyer Marketing Communication H/F"
-        },
-        {
-          "company": "MBDA",
-          "kind": "other",
-          "title": "Stage Mécanique : conception outillage mise à poste F/H"
-        },
-        {
-          "company": "MBDA",
-          "kind": "other",
-          "title": "Stage Mécanique : Consolidation des spécifications vibratoires pour les véhicules F/H"
-        },
-        {
-          "company": "MBDA",
-          "kind": "other",
-          "title": "Stage Ressources Humaines : Chargé de projet formation F/H"
-        },
-        {
-          "company": "MBDA",
-          "kind": "other",
-          "title": "Stage Pilotage : Contrôle de cellules fortement instables F/H"
-        },
-        {
-          "company": "MBDA",
-          "kind": "other",
-          "title": "Stage Stratégie : Innovation Business et Expérimentation France F/H"
+          "title": "Stage – Chargé d’Appui à l’Animation Commerciale et à la Communication (H/F)"
         }
       ],
-      "also_new_total": 12,
+      "also_new_total": 11,
       "board": "Defence, Finance & Silicon Watch",
       "closed_today": [
         {
-          "company": "Dassault Systemes",
-          "title": "STAGE - Ingénieur Deep Learning (F/H)",
-          "url": "https://www.3ds.com/careers/jobs/stage-ingenieur-deep-learning-f-h-549521"
-        },
-        {
-          "company": "Societe Generale",
-          "title": "Data Scientist en Risk Management",
-          "url": "https://careers.societegenerale.com/offres-d-emploi/data-scientist-en-risk-management-1703-fr"
-        },
-        {
-          "company": "Societe Generale",
-          "title": "Analyste IA Agentique – Automatisation de stratégies de trading",
-          "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-ia-agentique-automatisation-de-strategies-de-trading-26000N87-fr"
-        },
-        {
-          "company": "MBDA",
-          "title": "Stage Informatique : Data Enginner F/H",
-          "url": "https://mbda.gestmax.fr/20310/1/stage-informatique-data-enginner-f-h?backlink=search%2Flist%2Fpage-2"
-        },
-        {
-          "company": "MBDA",
-          "title": "Stage Informatique : Développement de solution de lecture et d'analyse des schémas électroniques F/H",
-          "url": "https://mbda.gestmax.fr/20198/1/stage-informatique-developpement-de-solution-de-lecture-et-d-analyse-des-schemas-electroniques-f-h?backlink=search%2Flist%2Fpage-5"
-        },
-        {
-          "company": "MBDA",
-          "title": "Stage Logiciel : Développement et mise en place d'un framework IA d'aide au développement Python F/H",
-          "url": "https://mbda.gestmax.fr/20205/1/stage-logiciel-developpement-et-mise-en-place-d-un-framework-ia-d-aide-au-developpement-python-f-h?backlink=search%2Flist%2Fpage-8"
-        },
-        {
-          "company": "MBDA",
-          "title": "Stage Electronique : Etude de convertisseur isolé faible encombrement F/H",
-          "url": "https://mbda.gestmax.fr/19953/1/stage-electronique-etude-de-convertisseur-isole-faible-encombrement-f-h?backlink=search%2Flist%2Fpage-10"
-        },
-        {
-          "company": "MBDA",
-          "title": "Stage Logiciel : Développement d'un outil de modélisation 3D F/H",
-          "url": "https://mbda.gestmax.fr/20233/1/stage-logiciel-developpement-d-un-outil-de-modelisation-3d-f-h?backlink=search%2Flist%2Fpage-12"
-        },
-        {
-          "company": "MBDA",
-          "title": "Stage Electromécanique : Etude d'un banc de simulation F/H",
-          "url": "https://mbda.gestmax.fr/20454/1/stage-electromecanique-etude-d-un-banc-de-simulation-f-h?backlink=search%2Flist%2Fpage-13"
-        },
-        {
-          "company": "MBDA",
-          "title": "Stage Logiciel : Développement de fonctionnalités graphiques dans un moteur 3D F/H",
-          "url": "https://mbda.gestmax.fr/20427/1/stage-logiciel-developpement-de-fonctionnalites-graphiques-dans-un-moteur-3d-f-h?backlink=search%2Flist%2Fpage-13"
-        },
-        {
-          "company": "MBDA",
-          "title": "Stage Logiciel : Intégration de Linux sur plateforme RISC‑V F/H",
-          "url": "https://mbda.gestmax.fr/20318/1/stage-logiciel-integration-de-linux-sur-plateforme-risc-v-f-h?backlink=search%2Flist%2Fpage-15"
-        },
-        {
-          "company": "MBDA",
-          "title": "Stage Logiciel : Architecture dissymétrique embarquée F/H",
-          "url": "https://mbda.gestmax.fr/20153/1/stage-logiciel-architecture-dissymetrique-embarquee-f-h?backlink=search%2Flist%2Fpage-16"
-        }
-      ],
-      "closed_today_total": 19,
-      "closed_total": 375,
-      "companies": 25,
-      "failed": 6,
-      "failed_names": [
-        "Thales",
-        "Airbus",
-        "Intel",
-        "NVIDIA",
-        "Broadcom",
-        "AMD"
-      ],
-      "filtered": 487,
-      "generated": "2026-12-23T21:23:11.317734+01:00",
-      "incomplete": [
-        "Amundi (empty)",
-        "Dassault Aviation (truncated)",
-        "J.P. Morgan (truncated)",
-        "Dell (truncated)",
-        "HPE (truncated)"
-      ],
-      "live": 278,
-      "new": 18,
-      "new_roles": [
-        {
           "company": "BNP Paribas",
-          "first_seen": "2026-12-23",
-          "location": "Montreuil, Île-de-France, France",
           "title": "Stage - Développeur Angular /springboot + IA",
           "url": "https://group.bnpparibas/en/careers/job-offer/stage-developpeur-angular-springboot-ia"
         },
         {
           "company": "BNP Paribas",
-          "first_seen": "2026-12-23",
-          "location": "Pantin, Île-de-France, France",
-          "title": "Stage - Data Engineer H/F",
-          "url": "https://group.bnpparibas/en/careers/job-offer/stage-data-engineer-h-f-1"
+          "title": "Stage Trajectoire Data - Data Usage H/ F",
+          "url": "https://group.bnpparibas/en/careers/job-offer/stage-trajectoire-data-data-usage-h-f"
+        },
+        {
+          "company": "BNP Paribas",
+          "title": "Stage Analyste FMCG Infra H/F MARS",
+          "url": "https://group.bnpparibas/en/careers/job-offer/stage-analyste-fmcg-infra-h-f-1"
         },
         {
           "company": "MBDA",
-          "first_seen": "2026-12-23",
-          "location": "Le Plessis Robinson (92)",
-          "title": "Stage Informatique : Data Enginner F/H",
-          "url": "https://mbda.gestmax.fr/20310/1/stage-informatique-data-enginner-f-h?backlink=search%2Flist%2Fpage-3"
-        },
-        {
-          "company": "MBDA",
-          "first_seen": "2026-12-23",
-          "location": "Le Plessis Robinson (92)",
           "title": "Stage Informatique : Développement de solution de lecture et d'analyse des schémas électroniques F/H",
           "url": "https://mbda.gestmax.fr/20198/1/stage-informatique-developpement-de-solution-de-lecture-et-d-analyse-des-schemas-electroniques-f-h?backlink=search%2Flist%2Fpage-6"
         },
         {
           "company": "MBDA",
-          "first_seen": "2026-12-23",
-          "location": "Le Plessis Robinson (92)",
-          "title": "Stage Electronique : Etude de convertisseur isolé faible encombrement F/H",
-          "url": "https://mbda.gestmax.fr/19953/1/stage-electronique-etude-de-convertisseur-isole-faible-encombrement-f-h?backlink=search%2Flist%2Fpage-11"
-        },
-        {
-          "company": "MBDA",
-          "first_seen": "2026-12-23",
-          "location": "Le Plessis Robinson (92)",
           "title": "Stage Logiciel : Développement d'un outil de modélisation 3D F/H",
           "url": "https://mbda.gestmax.fr/20233/1/stage-logiciel-developpement-d-un-outil-de-modelisation-3d-f-h?backlink=search%2Flist%2Fpage-13"
         },
         {
           "company": "MBDA",
-          "first_seen": "2026-12-23",
-          "location": "Romorantin (41)",
           "title": "Stage Electromécanique : Etude d'un banc de simulation F/H",
           "url": "https://mbda.gestmax.fr/20454/1/stage-electromecanique-etude-d-un-banc-de-simulation-f-h?backlink=search%2Flist%2Fpage-14"
         },
         {
           "company": "MBDA",
-          "first_seen": "2026-12-23",
-          "location": "Le Plessis Robinson (92)",
-          "title": "Stage Logiciel : Développement de fonctionnalités graphiques dans un moteur 3D F/H",
-          "url": "https://mbda.gestmax.fr/20427/1/stage-logiciel-developpement-de-fonctionnalites-graphiques-dans-un-moteur-3d-f-h?backlink=search%2Flist%2Fpage-14"
-        },
-        {
-          "company": "MBDA",
-          "first_seen": "2026-12-23",
-          "location": "Bourges (18)",
           "title": "Stage Logiciel : Intégration de Linux sur plateforme RISC‑V F/H",
           "url": "https://mbda.gestmax.fr/20318/1/stage-logiciel-integration-de-linux-sur-plateforme-risc-v-f-h?backlink=search%2Flist%2Fpage-16"
         },
         {
           "company": "MBDA",
-          "first_seen": "2026-12-23",
-          "location": "Bourges (18)",
-          "title": "Stage Logiciel : Architecture dissymétrique embarquée F/H",
-          "url": "https://mbda.gestmax.fr/20153/1/stage-logiciel-architecture-dissymetrique-embarquee-f-h?backlink=search%2Flist%2Fpage-17"
+          "title": "Stage Sécurité : Préventeur Sécurité Environnement F/H",
+          "url": "https://mbda.gestmax.fr/20101/1/stage-securite-preventeur-securite-environnement-f-h?backlink=search%2Flist%2Fpage-18"
         },
         {
           "company": "MBDA",
-          "first_seen": "2026-12-23",
-          "location": "Bourges (18)",
-          "title": "Stage Logiciel : Intelligence artificielle embarquée F/H",
-          "url": "https://mbda.gestmax.fr/20156/1/stage-logiciel-intelligence-artificielle-embarquee-f-h?backlink=search%2Flist%2Fpage-17"
-        },
-        {
-          "company": "MBDA",
-          "first_seen": "2026-12-23",
-          "location": "Bourges (18)",
-          "title": "Stage Logiciel : Cybersécurité embarquée F/H",
-          "url": "https://mbda.gestmax.fr/20157/1/stage-logiciel-cybersecurite-embarquee-f-h?backlink=search%2Flist%2Fpage-17"
+          "title": "Stage Gestion de Projet : Création d'une base de données F/H",
+          "url": "https://mbda.gestmax.fr/19934/1/stage-gestion-de-projet-creation-d-une-base-de-donnees-f-h?backlink=search%2Flist%2Fpage-20"
         }
       ],
-      "new_roles_total": 18,
+      "closed_today_total": 9,
+      "closed_total": 342,
+      "companies": 25,
+      "failed": 8,
+      "failed_names": [
+        "Thales",
+        "Airbus",
+        "J.P. Morgan",
+        "Intel",
+        "NVIDIA",
+        "Broadcom",
+        "AMD",
+        "Qualcomm"
+      ],
+      "filtered": 473,
+      "generated": "2026-12-24T21:26:39.247931+01:00",
+      "incomplete": [
+        "Amundi (empty)",
+        "Dassault Aviation (truncated)",
+        "Dell (truncated)",
+        "HPE (truncated)"
+      ],
+      "live": 272,
+      "new": 7,
+      "new_roles": [
+        {
+          "company": "Societe Generale",
+          "first_seen": "2026-12-24",
+          "location": "La Defense, France",
+          "title": "Fullstack Developer Kotlin/Angular",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/fullstack-developer-kotlin-angular-26000LTM-fr"
+        },
+        {
+          "company": "Societe Generale",
+          "first_seen": "2026-12-24",
+          "location": "Fontenay-Sous-Bois, France",
+          "title": "Data Visualization Analyst",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/data-visualization-analyst-26000MAS-fr"
+        },
+        {
+          "company": "MBDA",
+          "first_seen": "2026-12-24",
+          "location": "Le Plessis Robinson (92)",
+          "title": "Stage Informatique : Développement de solution de lecture et d'analyse des schémas électroniques F/H",
+          "url": "https://mbda.gestmax.fr/20198/1/stage-informatique-developpement-de-solution-de-lecture-et-d-analyse-des-schemas-electroniques-f-h?backlink=search%2Flist%2Fpage-5"
+        },
+        {
+          "company": "MBDA",
+          "first_seen": "2026-12-24",
+          "location": "Le Plessis Robinson (92)",
+          "title": "Stage Logiciel : Développement d'un outil de modélisation 3D F/H",
+          "url": "https://mbda.gestmax.fr/20233/1/stage-logiciel-developpement-d-un-outil-de-modelisation-3d-f-h?backlink=search%2Flist%2Fpage-12"
+        },
+        {
+          "company": "MBDA",
+          "first_seen": "2026-12-24",
+          "location": "Romorantin (41)",
+          "title": "Stage Electromécanique : Etude d'un banc de simulation F/H",
+          "url": "https://mbda.gestmax.fr/20454/1/stage-electromecanique-etude-d-un-banc-de-simulation-f-h?backlink=search%2Flist%2Fpage-13"
+        },
+        {
+          "company": "MBDA",
+          "first_seen": "2026-12-24",
+          "location": "Bourges (18)",
+          "title": "Stage Logiciel : Intégration de Linux sur plateforme RISC‑V F/H",
+          "url": "https://mbda.gestmax.fr/20318/1/stage-logiciel-integration-de-linux-sur-plateforme-risc-v-f-h?backlink=search%2Flist%2Fpage-15"
+        },
+        {
+          "company": "MBDA",
+          "first_seen": "2026-12-24",
+          "location": "Bourges (18)",
+          "title": "Stage Gestion de Projet : Création d'une base de données F/H",
+          "url": "https://mbda.gestmax.fr/19934/1/stage-gestion-de-projet-creation-d-une-base-de-donnees-f-h?backlink=search%2Flist%2Fpage-19"
+        }
+      ],
+      "new_roles_total": 7,
       "recent_roles": [
         {
           "company": "Dassault Systemes",
@@ -576,6 +493,20 @@
           "location": "France, Vélizy-Villacoublay",
           "title": "STAGE - IA générative et modélisation 3D (F/H)",
           "url": "https://www.3ds.com/careers/jobs/stage-ia-generative-et-modelisation-3d-f-h-551471"
+        },
+        {
+          "company": "Societe Generale",
+          "first_seen": "2026-12-24",
+          "location": "La Defense, France",
+          "title": "Fullstack Developer Kotlin/Angular",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/fullstack-developer-kotlin-angular-26000LTM-fr"
+        },
+        {
+          "company": "Societe Generale",
+          "first_seen": "2026-12-24",
+          "location": "Fontenay-Sous-Bois, France",
+          "title": "Data Visualization Analyst",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/data-visualization-analyst-26000MAS-fr"
         },
         {
           "company": "Societe Generale",
@@ -600,13 +531,6 @@
         },
         {
           "company": "BNP Paribas",
-          "first_seen": "2026-12-23",
-          "location": "Montreuil, Île-de-France, France",
-          "title": "Stage - Développeur Angular /springboot + IA",
-          "url": "https://group.bnpparibas/en/careers/job-offer/stage-developpeur-angular-springboot-ia"
-        },
-        {
-          "company": "BNP Paribas",
           "first_seen": "2026-12-22",
           "location": "Boulogne-Billancourt, Île-de-France, France",
           "title": "Stagiaire Analyste données fournisseurs et Process Achats H/F",
@@ -618,20 +542,6 @@
           "location": "Montreuil, Île-de-France, France",
           "title": "Stage - Data Analyst / Chef de project Cash Management H/F",
           "url": "https://group.bnpparibas/en/careers/job-offer/stage-data-analyst-chef-de-project-cash-management-h-f"
-        },
-        {
-          "company": "BNP Paribas",
-          "first_seen": "2026-12-21",
-          "location": "Nanterre, Île-de-France, France",
-          "title": "Stage Trajectoire Data - Data Usage H/ F",
-          "url": "https://group.bnpparibas/en/careers/job-offer/stage-trajectoire-data-data-usage-h-f"
-        },
-        {
-          "company": "BNP Paribas",
-          "first_seen": "2026-12-21",
-          "location": "Montreuil, Île-de-France, France",
-          "title": "Stage - Assistant Architecte Entreprise H/F",
-          "url": "https://group.bnpparibas/en/careers/job-offer/stage-assistant-architecte-entreprise-h-f"
         },
         {
           "company": "BNP Paribas",
@@ -648,18 +558,25 @@
           "url": "https://group.bnpparibas/en/careers/job-offer/stage-data-engineer-h-f-1"
         },
         {
-          "company": "BNP Paribas",
-          "first_seen": "2026-12-21",
-          "location": "Puteaux, Île-de-France, France",
-          "title": "Stage Analyste FMCG Infra H/F MARS",
-          "url": "https://group.bnpparibas/en/careers/job-offer/stage-analyste-fmcg-infra-h-f-1"
+          "company": "MBDA",
+          "first_seen": "2026-12-22",
+          "location": "Le Plessis Robinson (92)",
+          "title": "Stage électronique de puissance : Développement d'une maquette de signaux transitoires F/H",
+          "url": "https://mbda.gestmax.fr/19837/1/stage-electronique-de-puissance-developpement-d-une-maquette-de-signaux-transitoires-f-h?backlink=search%2Flist"
+        },
+        {
+          "company": "MBDA",
+          "first_seen": "2026-12-23",
+          "location": "Le Plessis Robinson (92)",
+          "title": "Stage Informatique : Data Enginner F/H",
+          "url": "https://mbda.gestmax.fr/20310/1/stage-informatique-data-enginner-f-h?backlink=search%2Flist%2Fpage-3"
         }
       ],
-      "recent_roles_total": 43,
-      "scanned": 3482,
-      "stamp": "2026-12-23",
+      "recent_roles_total": 30,
+      "scanned": 3049,
+      "stamp": "2026-12-24",
       "unsure": 16
     }
   },
-  "generated": "2026-12-23T21:23:11.317734+01:00"
+  "generated": "2026-12-24T21:26:39.247931+01:00"
 }

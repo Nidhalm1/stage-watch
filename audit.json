@@ -2,19 +2,19 @@
   "boards": {
     "board.html": {
       "board": "Stage Watch",
-      "foreign_count": 620,
+      "foreign_count": 613,
       "foreign_sample": [
-        {
-          "company": "Datadog",
-          "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
-          "title": "Research Science Intern (PhD)",
-          "url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
-        },
         {
           "company": "Datadog",
           "location": "New York, New York, USA",
           "title": "Research Science Intern (PhD)",
           "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916"
+        },
+        {
+          "company": "Datadog",
+          "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
+          "title": "Research Science Intern (PhD)",
+          "url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
         },
         {
           "company": "Datadog",
@@ -183,6 +183,13 @@
         {
           "company": "Amazon / AWS",
           "is_new": false,
+          "location": "Clichy, Ile-de-France, FRA",
+          "title": "Account Representative Intern, Early Career - 2027",
+          "url": "https://www.amazon.jobs/en/jobs/10557604/account-representative-intern-early-career-2027"
+        },
+        {
+          "company": "Amazon / AWS",
+          "is_new": false,
           "location": "Orleans, Centre-Val de Loire, FRA",
           "title": "Programme de stage « Pathways » 2027 pour les étudiants en MBA ou en Master d'Ingénierie",
           "url": "https://www.amazon.jobs/en/jobs/10544450/programme-de-stage-pathways-2027-pour-les-etudiants-en-mba-ou-en-master-d-ingenierie"
@@ -260,20 +267,13 @@
         {
           "company": "Amazon / AWS",
           "is_new": false,
-          "location": "Clichy, Ile-de-France, FRA",
-          "title": "Account Representative Intern, Early Career - 2027",
-          "url": "https://www.amazon.jobs/en/jobs/10557604/account-representative-intern-early-career-2027"
-        },
-        {
-          "company": "Amazon / AWS",
-          "is_new": false,
           "location": "Paris, Ile-de-France, FRA",
           "title": " AWS Commercial Sales Internship",
           "url": "https://www.amazon.jobs/en/jobs/10587751/aws-commercial-sales-internship"
         }
       ],
       "non_tech_total": 25,
-      "stamp": "2026-12-23",
+      "stamp": "2026-12-24",
       "unknown_location": [
         {
           "company": "Cloudflare",
@@ -382,6 +382,24 @@
           "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Manila-Metro-Manila/Software-QA-Engineering-Intern_R29236"
         },
         {
+          "company": "Murex",
+          "location": "Tunis, JR103123; Intern",
+          "title": "INTERNSHIP TUNIS -  Functional Product Engineer",
+          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Tunis/EVERGREEN-INTERNSHIP-TUNIS---CS-Functional-Product_JR103123"
+        },
+        {
+          "company": "Murex",
+          "location": "Mexico, JR103192; Intern",
+          "title": "Test Engineer Intern",
+          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Mexico/Test-Engineer-Intern-2_JR103192"
+        },
+        {
+          "company": "Murex",
+          "location": "Mexico, JR103207; Intern",
+          "title": "Operations Intern",
+          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Mexico/Operations-Intern-2_JR103207"
+        },
+        {
           "company": "Sopra Steria",
           "location": "München, de",
           "title": "Praktikum Human Resources (m/w/d)",
@@ -416,24 +434,6 @@
           "location": "ASSAGO, it",
           "title": " Senior Data Management Specialist",
           "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000158096119"
-        },
-        {
-          "company": "Sopra Steria",
-          "location": "Katowice, pl",
-          "title": "Internship Application (Katowice)",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000150602639"
-        },
-        {
-          "company": "Sopra Steria",
-          "location": "Singapore, sg",
-          "title": "HR Recruiter Intern ",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000145670589"
-        },
-        {
-          "company": "Sopra Steria",
-          "location": "Hamburg, de",
-          "title": "Praktikum Softwareentwicklung - Industriepraktikum Universität Hamburg",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000103502740"
         }
       ],
       "non_tech": [
@@ -508,15 +508,8 @@
           "url": "https://job-boards.greenhouse.io/mirakl/jobs/5490504004"
         },
         {
-          "company": "Mirakl",
-          "is_new": false,
-          "location": "Paris, France",
-          "title": "Procurement intern ",
-          "url": "https://job-boards.greenhouse.io/mirakl/jobs/6271872004"
-        },
-        {
           "company": "Dailymotion",
-          "is_new": true,
+          "is_new": false,
           "location": "Issy-les-Moulineaux, fr",
           "title": "Internship Chief of Staff  6 months (All Genders)",
           "url": "https://jobs.smartrecruiters.com/dailymotion/744000168691646"
@@ -558,38 +551,45 @@
         },
         {
           "company": "Amadeus",
-          "is_new": true,
+          "is_new": false,
           "location": "Nice, R38257",
           "title": "INTERN - Internal communications",
           "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/INTERN---Internal-communications_R38257"
         },
         {
           "company": "Amadeus",
-          "is_new": true,
+          "is_new": false,
           "location": "Nice, R37340",
           "title": "Internship - Business strategy",
           "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---Business-strategy_R37340"
         },
         {
           "company": "Amadeus",
-          "is_new": true,
+          "is_new": false,
           "location": "Nice, R37339",
           "title": "Internship - Communication",
           "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---Communication_R37339"
         },
         {
           "company": "Amadeus",
-          "is_new": true,
+          "is_new": false,
           "location": "Nice, R37337",
           "title": "Internship - Marketing strategy",
           "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---Marketing-strategy_R37337"
         },
         {
           "company": "Amadeus",
-          "is_new": true,
+          "is_new": false,
           "location": "Nice, R37338",
           "title": "Internship - Project management",
           "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---Project-management_R37338"
+        },
+        {
+          "company": "Murex",
+          "is_new": true,
+          "location": "Paris, JR103472; Intern",
+          "title": "INTERNSHIP BAC+4/5 –  Analyste RSE en entreprise - Bilan Carbone",
+          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Paris/INTERNSHIP-BAC-4-5----Analyste-RSE-en-entreprise---Bilan-Carbone_JR103472"
         },
         {
           "company": "Sopra Steria",
@@ -858,9 +858,44 @@
           "url": "https://jobs.lever.co/veepee/03ba37d8-830a-44d9-8f9c-21e8e0629137"
         }
       ],
-      "non_tech_total": 69,
-      "stamp": "2026-12-23",
+      "non_tech_total": 68,
+      "stamp": "2026-12-24",
       "unknown_location": [
+        {
+          "company": "Murex",
+          "is_new": true,
+          "location": "Santiago, JR103328; Intern",
+          "title": "Test Engineering Internship",
+          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Santiago/Test-Engineering-Intern_JR103328"
+        },
+        {
+          "company": "Murex",
+          "is_new": true,
+          "location": "Santiago, JR103431; Intern",
+          "title": "Risk Internship",
+          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Santiago/Risk-Consultant_JR103431"
+        },
+        {
+          "company": "Murex",
+          "is_new": true,
+          "location": "Santiago, JR102706; Intern",
+          "title": "Trading Consultant Internship",
+          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Santiago/Trading-Consultant-Intern_JR102706"
+        },
+        {
+          "company": "Murex",
+          "is_new": true,
+          "location": "Santiago, JR103481; Intern",
+          "title": "Technical Consultant Intern",
+          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Santiago/Technical-Consultant-Intern_JR103481-1"
+        },
+        {
+          "company": "Murex",
+          "is_new": true,
+          "location": "Santiago, JR103477; Intern",
+          "title": "Finance Intern (Capital Markets)",
+          "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Santiago/Finance-Intern--Capital-Markets-_JR103477"
+        },
         {
           "company": "OVHcloud",
           "is_new": false,
@@ -954,39 +989,52 @@
         },
         {
           "company": "Siemens",
-          "is_new": false,
+          "is_new": true,
           "location": "",
-          "title": "Strategic Student Program: Software Development Intern (LCS, Summer 2027)",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532096"
+          "title": "Scientific ML for Fluid Dynamics Simulations Internship",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531764"
         },
         {
           "company": "Siemens",
           "is_new": true,
           "location": "",
-          "title": "Engineering Intern – Service Operations & Performance",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524273"
+          "title": "Strategic Student Program: Learning & Development Internship (Summer 2027, GSCS)",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528877"
         },
         {
           "company": "Siemens",
           "is_new": true,
           "location": "",
-          "title": "Strategic Student Program (SSP) - Training Development Intern",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/492713"
+          "title": "Strategic Student Program: Infrastructure & Security Software Engineering Intern (Summer 2027, EBS)",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532871"
         },
         {
           "company": "Siemens",
-          "is_new": false,
+          "is_new": true,
           "location": "",
-          "title": "Internship - Smart Factory Web Developer - Strategic Student Program",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528993"
+          "title": "Strategic Student Program: Turbulence Modeling Research Internship (Summer 2027, SIM STS FL&T)",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533065"
+        },
+        {
+          "company": "Siemens",
+          "is_new": true,
+          "location": "",
+          "title": "Stage Ingénieur Projet f/h",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532894"
         }
       ],
-      "unknown_location_total": 17
+      "unknown_location_total": 23
     },
     "board3.html": {
       "board": "Defence, Finance & Silicon Watch",
-      "foreign_count": 434,
+      "foreign_count": 416,
       "foreign_sample": [
+        {
+          "company": "Dassault Systemes",
+          "location": "Italy, MI, Segrate",
+          "title": "Fluid Simulation Intern",
+          "url": "https://www.3ds.com/careers/jobs/fluid-simulation-intern-551402"
+        },
         {
           "company": "Dassault Systemes",
           "location": "Italy, MI, Segrate",
@@ -1070,12 +1118,6 @@
           "location": "Germany, Karlsruhe",
           "title": "Intern (m/f/d) – AI-Driven Optimization & Generative 3D MODSIM (Master's Thesis Option)",
           "url": "https://www.3ds.com/careers/jobs/intern-m-f-d-ai-driven-optimization-generative-3d-modsim-master-s-thesis-option-550700"
-        },
-        {
-          "company": "Dassault Systemes",
-          "location": "Brazil, SP, Sao Paulo",
-          "title": "INTERNSHIP - LATAM Project Management ",
-          "url": "https://www.3ds.com/careers/jobs/internship-latam-project-management-549507"
         }
       ],
       "non_tech": [
@@ -1292,37 +1334,58 @@
         {
           "company": "Societe Generale",
           "is_new": true,
-          "location": "Grenoble, France",
-          "title": "Stage Banquier Privé",
-          "url": "https://careers.societegenerale.com/offres-d-emploi/stage-banquier-prive-2230-fr"
+          "location": "Puteaux, France",
+          "title": "Chargé de la Gouvernance Exécutive",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/charge-de-la-gouvernance-executive-2041-fr"
         },
         {
           "company": "Societe Generale",
           "is_new": true,
+          "location": "Rennes, France",
+          "title": "Conseiller Clientèle Essentiel",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/conseiller-clientele-essentiel-26000NMF-fr"
+        },
+        {
+          "company": "Societe Generale",
+          "is_new": true,
+          "location": "Puteaux, France",
+          "title": "Gestionnaire projets de transformation",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/gestionnaire-projets-de-transformation-2001-fr"
+        },
+        {
+          "company": "Societe Generale",
+          "is_new": false,
           "location": "La Defense, France",
           "title": "Analyste risques de marché",
           "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-risques-de-marche-1365-fr"
         },
         {
           "company": "Societe Generale",
-          "is_new": true,
+          "is_new": false,
           "location": "La Defense, France",
           "title": "Chargé de Développement RH",
           "url": "https://careers.societegenerale.com/offres-d-emploi/charge-de-developpement-rh-26000DYN-fr"
         },
         {
           "company": "Societe Generale",
-          "is_new": true,
+          "is_new": false,
           "location": "Paris, France",
           "title": "Gestionnaire des opérations du Commerce International",
           "url": "https://careers.societegenerale.com/offres-d-emploi/gestionnaire-des-operations-du-commerce-international-1437-fr"
         },
         {
           "company": "Societe Generale",
-          "is_new": true,
+          "is_new": false,
           "location": "St-Die-Vosges, France",
           "title": "STAGE - Conseiller Clientèle Essentiel",
           "url": "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-essentiel-2294-fr"
+        },
+        {
+          "company": "Societe Generale",
+          "is_new": false,
+          "location": "Grenoble, France",
+          "title": "STAGE BANQUIER PRIVE",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/stage-banquier-prive-2230-fr"
         },
         {
           "company": "Societe Generale",
@@ -1411,13 +1474,6 @@
         {
           "company": "Societe Generale",
           "is_new": false,
-          "location": "Brest, France",
-          "title": "Stage Chargé d'affaires entreprises",
-          "url": "https://careers.societegenerale.com/offres-d-emploi/stage-charge-daffaires-entreprises-1946-fr"
-        },
-        {
-          "company": "Societe Generale",
-          "is_new": false,
           "location": "La Defense, France",
           "title": "Juriste  financier",
           "url": "https://careers.societegenerale.com/offres-d-emploi/juriste-financier-26000K8U-fr"
@@ -1452,10 +1508,10 @@
         },
         {
           "company": "Societe Generale",
-          "is_new": false,
-          "location": "Nice, France",
-          "title": "stage banque privée",
-          "url": "https://careers.societegenerale.com/offres-d-emploi/stage-banque-privee-1901-fr"
+          "is_new": true,
+          "location": "Brest, France",
+          "title": "Chargé d'affaires entreprises",
+          "url": "https://careers.societegenerale.com/offres-d-emploi/charge-daffaires-entreprises-1946-fr"
         },
         {
           "company": "Societe Generale",
@@ -1484,24 +1540,10 @@
           "location": "Rouen, France",
           "title": "Stage - Assistant Banquier Privé",
           "url": "https://careers.societegenerale.com/offres-d-emploi/stage-assistant-banquier-prive-1847-fr"
-        },
-        {
-          "company": "Societe Generale",
-          "is_new": false,
-          "location": "Frouard, France",
-          "title": "Stage Conseiller Clientèle Particulier",
-          "url": "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-particulier-1849-fr"
-        },
-        {
-          "company": "Societe Generale",
-          "is_new": false,
-          "location": "Merignac, France",
-          "title": "Stage Assistant Banquier Privé",
-          "url": "https://careers.societegenerale.com/offres-d-emploi/stage-assistant-banquier-prive-1880-fr"
         }
       ],
-      "non_tech_total": 487,
-      "stamp": "2026-12-23",
+      "non_tech_total": 473,
+      "stamp": "2026-12-24",
       "unknown_location": [
         {
           "company": "Dassault Aviation",
@@ -1555,13 +1597,6 @@
         {
           "company": "HPE",
           "is_new": false,
-          "location": "Aguadilla, Puerto Rico",
-          "title": "Cloud Developer Intern",
-          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Cloud-Developer-Intern_1215274-1/apply"
-        },
-        {
-          "company": "HPE",
-          "is_new": false,
           "location": "Heredia, Heredia, Costa Rica",
           "title": "Contract Administrator (Internship)",
           "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Contract-Administrator--Internship-_1213007/apply"
@@ -1577,8 +1612,8 @@
           "company": "HPE",
           "is_new": false,
           "location": "Aguadilla, Puerto Rico",
-          "title": "Procurement operation analyst - Internship",
-          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Procurement-operation-analyst---Internship_1213035/apply"
+          "title": "Cloud Developer Intern",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Cloud-Developer-Intern_1215274-1/apply"
         },
         {
           "company": "HPE",
@@ -1591,8 +1626,8 @@
           "company": "HPE",
           "is_new": false,
           "location": "Aguadilla, Puerto Rico",
-          "title": "Software development - internship",
-          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Software-development---internship_1213413/apply"
+          "title": "Procurement operation analyst - Internship",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Procurement-operation-analyst---Internship_1213035/apply"
         },
         {
           "company": "HPE",
@@ -1614,10 +1649,17 @@
           "location": "Aguadilla, Puerto Rico",
           "title": "Intern- Bachelors Tech",
           "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Intern--Bachelors-Tech_1215006/apply"
+        },
+        {
+          "company": "HPE",
+          "is_new": false,
+          "location": "Aguadilla, Puerto Rico",
+          "title": "Software development - internship",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Software-development---internship_1213413/apply"
         }
       ],
       "unknown_location_total": 16
     }
   },
-  "generated": "2026-12-23T21:23:11.317734+01:00"
+  "generated": "2026-12-24T21:26:39.247931+01:00"
 }
