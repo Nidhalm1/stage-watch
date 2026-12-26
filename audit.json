@@ -2,7 +2,7 @@
   "boards": {
     "board.html": {
       "board": "Stage Watch",
-      "foreign_count": 619,
+      "foreign_count": 617,
       "foreign_sample": [
         {
           "company": "Datadog",
@@ -273,7 +273,7 @@
         }
       ],
       "non_tech_total": 25,
-      "stamp": "2026-12-25",
+      "stamp": "2026-12-26",
       "unknown_location": [
         {
           "company": "Cloudflare",
@@ -343,7 +343,7 @@
     },
     "board2.html": {
       "board": "French Tech Watch",
-      "foreign_count": 72,
+      "foreign_count": 71,
       "foreign_sample": [
         {
           "company": "Mistral AI",
@@ -755,13 +755,6 @@
         {
           "company": "Alten",
           "is_new": false,
-          "location": "Toulouse, fr",
-          "title": "STAGE - Consultant RSE (H/F)",
-          "url": "https://jobs.smartrecruiters.com/alten/744000163865144"
-        },
-        {
-          "company": "Alten",
-          "is_new": false,
           "location": "Vitrolles, fr",
           "title": "Chargé(e) de recrutement - Stage",
           "url": "https://jobs.smartrecruiters.com/alten/744000161264058"
@@ -856,10 +849,17 @@
           "location": "France",
           "title": "Internship - High speed photodiode interconnects",
           "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42687/"
+        },
+        {
+          "company": "Nokia",
+          "is_new": false,
+          "location": "France",
+          "title": "Internship Integrated high-speed circuits design",
+          "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42360/"
         }
       ],
-      "non_tech_total": 64,
-      "stamp": "2026-12-25",
+      "non_tech_total": 61,
+      "stamp": "2026-12-26",
       "unknown_location": [
         {
           "company": "OVHcloud",
@@ -885,16 +885,16 @@
         {
           "company": "OVHcloud",
           "is_new": false,
-          "location": "ROUBAIX",
-          "title": "Stage Internal Auditor H/F/N",
-          "url": "https://careers.ovhcloud.com/job/ROUBAIX-Stage-Internal-Auditor-HFN-59100/1464305233/"
+          "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
+          "title": "STAGE (4-6 mois) Ingénieur Logiciel",
+          "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%284-6-mois%29-Ing%C3%A9nieur-Logiciel-QC-H3A-2N4/1456987433/"
         },
         {
           "company": "OVHcloud",
           "is_new": false,
-          "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
-          "title": "STAGE (4-6 mois) Ingénieur Logiciel",
-          "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%284-6-mois%29-Ing%C3%A9nieur-Logiciel-QC-H3A-2N4/1456987433/"
+          "location": "ROUBAIX",
+          "title": "Stage Internal Auditor H/F/N",
+          "url": "https://careers.ovhcloud.com/job/ROUBAIX-Stage-Internal-Auditor-HFN-59100/1464305233/"
         },
         {
           "company": "OVHcloud",
@@ -956,22 +956,8 @@
           "company": "Siemens",
           "is_new": true,
           "location": "",
-          "title": "Building Automation Systems Specialist Internship",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527690"
-        },
-        {
-          "company": "Siemens",
-          "is_new": true,
-          "location": "",
-          "title": "Strategic Student Program: Software Development Intern (SIM STS, Summer 2027)",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531928"
-        },
-        {
-          "company": "Siemens",
-          "is_new": true,
-          "location": "",
-          "title": "System Simulation and AI-driven Design Engineer - Internship",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531763"
+          "title": "Strategic Student Program: Infrastructure & Security Software Engineering Intern (Summer 2027, EBS)",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532871"
         },
         {
           "company": "Siemens",
@@ -991,15 +977,22 @@
           "company": "Siemens",
           "is_new": true,
           "location": "",
-          "title": "Stage Assistant commercial service f/h",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/523299"
+          "title": "Internship - Smart Factory Web Developer - Strategic Student Program",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528993"
+        },
+        {
+          "company": "Siemens",
+          "is_new": true,
+          "location": "",
+          "title": "Stage Ingénieur Projet f/h",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532894"
         }
       ],
-      "unknown_location_total": 19
+      "unknown_location_total": 18
     },
     "board3.html": {
       "board": "Defence, Finance & Silicon Watch",
-      "foreign_count": 417,
+      "foreign_count": 418,
       "foreign_sample": [
         {
           "company": "Dassault Systemes",
@@ -1514,8 +1507,8 @@
           "url": "https://careers.societegenerale.com/offres-d-emploi/stage-banquier-prive-1877-fr"
         }
       ],
-      "non_tech_total": 467,
-      "stamp": "2026-12-25",
+      "non_tech_total": 468,
+      "stamp": "2026-12-26",
       "unknown_location": [
         {
           "company": "Dassault Aviation",
@@ -1569,13 +1562,6 @@
         {
           "company": "HPE",
           "is_new": false,
-          "location": "Aguadilla, Puerto Rico",
-          "title": "Cloud Developer Intern",
-          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Cloud-Developer-Intern_1215274-1/apply"
-        },
-        {
-          "company": "HPE",
-          "is_new": false,
           "location": "Heredia, Heredia, Costa Rica",
           "title": "Contract Administrator (Internship)",
           "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Contract-Administrator--Internship-_1213007/apply"
@@ -1591,8 +1577,8 @@
           "company": "HPE",
           "is_new": false,
           "location": "Aguadilla, Puerto Rico",
-          "title": "Product software development - Internship",
-          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Product-software-development---Internship_1213045/apply"
+          "title": "Cloud Developer Intern",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Cloud-Developer-Intern_1215274-1/apply"
         },
         {
           "company": "HPE",
@@ -1600,6 +1586,13 @@
           "location": "Aguadilla, Puerto Rico",
           "title": "Procurement operation analyst - Internship",
           "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Procurement-operation-analyst---Internship_1213035/apply"
+        },
+        {
+          "company": "HPE",
+          "is_new": false,
+          "location": "Aguadilla, Puerto Rico",
+          "title": "Product software development - Internship",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Product-software-development---Internship_1213045/apply"
         },
         {
           "company": "HPE",
@@ -1633,5 +1626,5 @@
       "unknown_location_total": 16
     }
   },
-  "generated": "2026-12-25T21:22:35.659687+01:00"
+  "generated": "2026-12-26T20:16:09.234789+01:00"
 }

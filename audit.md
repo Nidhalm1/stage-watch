@@ -16,7 +16,7 @@ mistake (a French site being read as foreign).
 
 ## Stage Watch
 
-`board.html` &middot; sweep of 2026-12-25
+`board.html` &middot; sweep of 2026-12-26
 
 ### Unrecognised location - 9
 
@@ -62,7 +62,7 @@ mistake (a French site being read as foreign).
 | Amazon / AWS | [Account Representative Intern, Early Career - 2027](https://www.amazon.jobs/en/jobs/10557604/account-representative-intern-early-career-2027) | Clichy, Ile-de-France, FRA |
 | Amazon / AWS | [AWS Commercial Sales Internship](https://www.amazon.jobs/en/jobs/10587751/aws-commercial-sales-internship) | Paris, Ile-de-France, FRA |
 
-### Outside France - 619 (sample below)
+### Outside France - 617 (sample below)
 
 | Company | Title | Location |
 |---|---|---|
@@ -86,17 +86,17 @@ mistake (a French site being read as foreign).
 
 ## French Tech Watch
 
-`board2.html` &middot; sweep of 2026-12-25
+`board2.html` &middot; sweep of 2026-12-26
 
-### Unrecognised location - 19
+### Unrecognised location - 18
 
 | Company | Title | Location |
 |---|---|---|
 | OVHcloud | [Stage Talent Acquisition Specialist Industry H/F/N](https://careers.ovhcloud.com/job/ROUBAIX-Stage-Talent-Acquisition-Specialist-Industry-HFN-59100/1453958133/) | ROUBAIX |
 | OVHcloud | [Stage - Office Manager City H/F/N](https://careers.ovhcloud.com/job/ROUBAIX-Stage-Office-Manager-City-HFN-59100/1451369233/) | ROUBAIX |
 | OVHcloud | [STAGE ( 4-6 mois)Développeur Logiciel H/F/N](https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%28-4-6-mois%29D%C3%A9veloppeur-Logiciel-HFN-QC-H3A-2N4/1457360133/) | MONTR%C3%89AL %28QU%C3%89BEC%29 |
-| OVHcloud | [Stage Internal Auditor H/F/N](https://careers.ovhcloud.com/job/ROUBAIX-Stage-Internal-Auditor-HFN-59100/1464305233/) | ROUBAIX |
 | OVHcloud | [STAGE (4-6 mois) Ingénieur Logiciel](https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%284-6-mois%29-Ing%C3%A9nieur-Logiciel-QC-H3A-2N4/1456987433/) | MONTR%C3%89AL %28QU%C3%89BEC%29 |
+| OVHcloud | [Stage Internal Auditor H/F/N](https://careers.ovhcloud.com/job/ROUBAIX-Stage-Internal-Auditor-HFN-59100/1464305233/) | ROUBAIX |
 | OVHcloud | [STAGE ( 4-6mois) Ingénieur Logiciel H/F/N](https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%28-4-6mois%29-Ing%C3%A9nieur-Logiciel-HFN-QC-H3A-2N4/1457011033/) | MONTR%C3%89AL %28QU%C3%89BEC%29 |
 | OVHcloud | [STAGE Représentant des ventes](https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-Repr%C3%A9sentant-des-ventes-QC-H3A-2N4/1459899233/) | MONTR%C3%89AL %28QU%C3%89BEC%29 |
 | OVHcloud | [HR Dev & Career Officer H/F/N](https://careers.ovhcloud.com/job/ROUBAIX-HR-Dev-&-Career-Officer-HFN-59100/1464309133/) | ROUBAIX |
@@ -105,14 +105,13 @@ mistake (a French site being read as foreign).
 | OVHcloud | [Compensation Specialist H/F/N](https://careers.ovhcloud.com/job/ROUBAIX-Compensation-Specialist-HFN-59100/1460300533/) | ROUBAIX |
 | OVHcloud | [STAGE (4-6 mois) Ingénieur Logiciel](https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%284-6-mois%29-Ing%C3%A9nieur-Logiciel-QC-H3A-2N4/1458215733/) | MONTR%C3%89AL %28QU%C3%89BEC%29 |
 | OVHcloud | [Internship HR/Office Manager (m/f/x) - 3 Monate](https://careers.ovhcloud.com/job/K%C3%96LN-Internship-HROffice-Manager-%28mfx%29-3-Monate-50825/1398232533/) | K%C3%96LN |
-| Siemens | [Building Automation Systems Specialist Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/527690) | - |
-| Siemens | [Strategic Student Program: Software Development Intern (SIM STS, Summer 2027)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/531928) | - |
-| Siemens | [System Simulation and AI-driven Design Engineer - Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/531763) | - |
+| Siemens | [Strategic Student Program: Infrastructure & Security Software Engineering Intern (Summer 2027, EBS)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/532871) | - |
 | Siemens | [Strategic Student Program: Turbulence Modeling Research Internship (Summer 2027, SIM STS FL&T)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/533065) | - |
 | Siemens | [Strategic Student Program: Learning & Development Internship (Summer 2027, GSCS)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/528877) | - |
-| Siemens | [Stage Assistant commercial service f/h](https://jobs.siemens.com/en_US/externaljobs/JobDetail/523299) | - |
+| Siemens | [Internship - Smart Factory Web Developer - Strategic Student Program](https://jobs.siemens.com/en_US/externaljobs/JobDetail/528993) | - |
+| Siemens | [Stage Ingénieur Projet f/h](https://jobs.siemens.com/en_US/externaljobs/JobDetail/532894) | - |
 
-### Not tech - 64 (showing the first 60)
+### Not tech - 61 (showing the first 60)
 
 | Company | Title | Location |
 |---|---|---|
@@ -161,7 +160,6 @@ mistake (a French site being read as foreign).
 | Alten | [STAGE - Chargé de recrutement (H/F)](https://jobs.smartrecruiters.com/alten/744000166697809) | Rennes, fr |
 | Alten | [Stage Qualité RH (H/F)](https://jobs.smartrecruiters.com/alten/744000165185029) | Grenoble, fr |
 | Alten | [Stage - Ingénierie Documentaire (H/F)](https://jobs.smartrecruiters.com/alten/744000164544689) | Grenoble, fr |
-| Alten | [STAGE - Consultant RSE (H/F)](https://jobs.smartrecruiters.com/alten/744000163865144) | Toulouse, fr |
 | Alten | [Chargé(e) de recrutement - Stage](https://jobs.smartrecruiters.com/alten/744000161264058) | Vitrolles, fr |
 | Alten | [Internship Offer – Product Owner (Project Management Tool)](https://jobs.smartrecruiters.com/alten/744000131167400) | Toulouse, fr |
 | Ubisoft | [UI Designer Assistant – Stage 6 mois – The Crew Motorfest (F/H/NB)](https://jobs.smartrecruiters.com/Ubisoft2/744000167239737) | Lyon, fr |
@@ -176,8 +174,9 @@ mistake (a French site being read as foreign).
 | OVHcloud | [Stage - Bid Manager H/F/N](https://careers.ovhcloud.com/job/PARIS-Stage-Bid-Manager-HFN-75017/1459323533/) | PARIS |
 | Nokia | [Internship - High-speed III-V/Si photonic subsystems](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43138/) | France |
 | Nokia | [Internship - High speed photodiode interconnects](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42687/) | France |
+| Nokia | [Internship Integrated high-speed circuits design](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42360/) | France |
 
-### Outside France - 72 (sample below)
+### Outside France - 71 (sample below)
 
 | Company | Title | Location |
 |---|---|---|
@@ -201,7 +200,7 @@ mistake (a French site being read as foreign).
 
 ## Defence, Finance & Silicon Watch
 
-`board3.html` &middot; sweep of 2026-12-25
+`board3.html` &middot; sweep of 2026-12-26
 
 ### Unrecognised location - 16
 
@@ -214,17 +213,17 @@ mistake (a French site being read as foreign).
 | HPE | [Intern - Bachelors Tech](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Intern---Bachelors-Tech_1214079/apply) | Heredia, Heredia, Costa Rica |
 | HPE | [Intern - Bachelors Tech](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Intern---Bachelors-Tech_1214256/apply) | Aguadilla, Puerto Rico |
 | HPE | [Storage Hardware Operations Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Storage-Hardware-Operations-Intern_1210994/apply) | Heredia, Heredia, Costa Rica |
-| HPE | [Cloud Developer Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Cloud-Developer-Intern_1215274-1/apply) | Aguadilla, Puerto Rico |
 | HPE | [Contract Administrator (Internship)](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Contract-Administrator--Internship-_1213007/apply) | Heredia, Heredia, Costa Rica |
 | HPE | [Data Sience internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Data-Sience-internship_1214255/apply) | Aguadilla, Puerto Rico |
-| HPE | [Product software development - Internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Product-software-development---Internship_1213045/apply) | Aguadilla, Puerto Rico |
+| HPE | [Cloud Developer Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Cloud-Developer-Intern_1215274-1/apply) | Aguadilla, Puerto Rico |
 | HPE | [Procurement operation analyst - Internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Procurement-operation-analyst---Internship_1213035/apply) | Aguadilla, Puerto Rico |
+| HPE | [Product software development - Internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Product-software-development---Internship_1213045/apply) | Aguadilla, Puerto Rico |
 | HPE | [Software development - internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Software-development---internship_1213413/apply) | Aguadilla, Puerto Rico |
 | HPE | [Systems/Software Testing Engineer Cloud & On-Premise Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/San-Juan-Puerto-Rico-Puerto-Rico/Systems-Software-Testing-Engineer-Cloud---On-Premise-Intern_1218105/apply) | San Juan, Puerto Rico |
 | HPE | [AI & Automation Intern – Product Engineering / NPI](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Kutna-Hora-Czech-Republic/AI---Automation-Intern---Product-Engineering---NPI_1216274/apply) | Kutna Hora, Czechia |
 | HPE | [Intern- Bachelors Tech](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Intern--Bachelors-Tech_1215006/apply) | Aguadilla, Puerto Rico |
 
-### Not tech - 467 (showing the first 60)
+### Not tech - 468 (showing the first 60)
 
 | Company | Title | Location |
 |---|---|---|
@@ -289,7 +288,7 @@ mistake (a French site being read as foreign).
 | Societe Generale | [Stage Assistant Banquier Privé](https://careers.societegenerale.com/offres-d-emploi/stage-assistant-banquier-prive-1880-fr) | Merignac, France |
 | Societe Generale | [Stage banquier privé](https://careers.societegenerale.com/offres-d-emploi/stage-banquier-prive-1877-fr) | Montpellier, France |
 
-### Outside France - 417 (sample below)
+### Outside France - 418 (sample below)
 
 | Company | Title | Location |
 |---|---|---|

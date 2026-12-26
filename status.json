@@ -8,16 +8,17 @@
       "closed_today_total": 0,
       "closed_total": 0,
       "companies": 33,
-      "failed": 5,
+      "failed": 6,
       "failed_names": [
         "Doctolib",
         "Criteo",
         "Red Hat",
         "GitHub",
-        "SAP"
+        "SAP",
+        "Microsoft"
       ],
       "filtered": 25,
-      "generated": "2026-12-25T21:20:38.811592+01:00",
+      "generated": "2026-12-26T20:14:14.448763+01:00",
       "incomplete": [
         "Confluent (empty)",
         "Atlassian (empty)",
@@ -31,43 +32,33 @@
       "new_roles_total": 0,
       "recent_roles": [],
       "recent_roles_total": 0,
-      "scanned": 7119,
-      "stamp": "2026-12-25",
+      "scanned": 7112,
+      "stamp": "2026-12-26",
       "unsure": 9
     },
     "board2.html": {
       "also_new": [
         {
           "company": "Siemens",
-          "kind": "other",
-          "title": "Stage Contrôle de gestion f/h"
-        },
-        {
-          "company": "Siemens",
-          "kind": "other",
-          "title": "Stagiaire optimisation des flux de commandes f/h"
+          "kind": "unsure",
+          "title": "Strategic Student Program: Infrastructure & Security Software Engineering Intern (Summer 2027, EBS)"
         },
         {
           "company": "Siemens",
           "kind": "unsure",
-          "title": "Building Automation Systems Specialist Internship"
+          "title": "Internship - Smart Factory Web Developer - Strategic Student Program"
         },
         {
           "company": "Siemens",
           "kind": "unsure",
-          "title": "Strategic Student Program: Software Development Intern (SIM STS, Summer 2027)"
-        },
-        {
-          "company": "Siemens",
-          "kind": "unsure",
-          "title": "System Simulation and AI-driven Design Engineer - Internship"
+          "title": "Stage Ingénieur Projet f/h"
         }
       ],
-      "also_new_total": 5,
+      "also_new_total": 3,
       "board": "French Tech Watch",
       "closed_today": [],
       "closed_today_total": 0,
-      "closed_total": 88,
+      "closed_total": 75,
       "companies": 29,
       "failed": 4,
       "failed_names": [
@@ -76,36 +67,36 @@
         "Murex",
         "Expleo"
       ],
-      "filtered": 64,
-      "generated": "2026-12-25T21:21:23.117280+01:00",
+      "filtered": 61,
+      "generated": "2026-12-26T20:15:02.768145+01:00",
       "incomplete": [
         "Qonto (empty)",
         "Nokia (truncated)",
         "Siemens (truncated)"
       ],
-      "live": 169,
+      "live": 171,
       "new": 3,
       "new_roles": [
         {
           "company": "Siemens",
-          "first_seen": "2026-12-25",
-          "location": "Meylan, Auvergne-Rhône-Alpes, France",
-          "title": "Stage - Software Development: Lithography Modeling f/m - Strategic Student Program",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530984"
-        },
-        {
-          "company": "Siemens",
-          "first_seen": "2026-12-25",
+          "first_seen": "2026-12-26",
           "location": "Chatillon, Île-de-France, France",
-          "title": "Stage - Ingénieur DevOps / CI-CD (F/H)",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528724"
+          "title": "Stage - Développement Web React f/h",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/526817"
         },
         {
           "company": "Siemens",
-          "first_seen": "2026-12-25",
-          "location": "Toulouse, Occitanie, France",
-          "title": "Ingénieur Stagiaire RAMS - Analyse REX et Fiabilité Théorique pour le Matériel Roulant F/H",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524295"
+          "first_seen": "2026-12-26",
+          "location": "Chatillon, Île-de-France, France",
+          "title": "Stage Ingénieur en automatisation de test f/h",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524722"
+        },
+        {
+          "company": "Siemens",
+          "first_seen": "2026-12-26",
+          "location": "Haguenau, Grand-Est, France",
+          "title": "Stagiaire Ingénieur - Électronique Analogique : Évaluation d’un nouveau Front End pour la débitmétrie à Ultrason F/H",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531546"
         }
       ],
       "new_roles_total": 3,
@@ -140,13 +131,6 @@
         },
         {
           "company": "Siemens",
-          "first_seen": "2026-12-25",
-          "location": "Meylan, Auvergne-Rhône-Alpes, France",
-          "title": "Stage - Software Development: Lithography Modeling f/m - Strategic Student Program",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530984"
-        },
-        {
-          "company": "Siemens",
           "first_seen": "2026-12-24",
           "location": "Wittelsheim, Grand-Est, France",
           "title": "Stage Cybersécurité IT/OT h/f",
@@ -154,10 +138,24 @@
         },
         {
           "company": "Siemens",
+          "first_seen": "2026-12-26",
+          "location": "Chatillon, Île-de-France, France",
+          "title": "Stage - Développement Web React f/h",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/526817"
+        },
+        {
+          "company": "Siemens",
           "first_seen": "2026-12-25",
           "location": "Chatillon, Île-de-France, France",
           "title": "Stage - Ingénieur DevOps / CI-CD (F/H)",
           "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528724"
+        },
+        {
+          "company": "Siemens",
+          "first_seen": "2026-12-26",
+          "location": "Chatillon, Île-de-France, France",
+          "title": "Stage Ingénieur en automatisation de test f/h",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524722"
         },
         {
           "company": "Siemens",
@@ -175,32 +173,50 @@
         },
         {
           "company": "Siemens",
+          "first_seen": "2026-12-26",
+          "location": "Haguenau, Grand-Est, France",
+          "title": "Stagiaire Ingénieur - Électronique Analogique : Évaluation d’un nouveau Front End pour la débitmétrie à Ultrason F/H",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531546"
+        },
+        {
+          "company": "Siemens",
           "first_seen": "2026-12-25",
           "location": "Toulouse, Occitanie, France",
           "title": "Ingénieur Stagiaire RAMS - Analyse REX et Fiabilité Théorique pour le Matériel Roulant F/H",
           "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524295"
         }
       ],
-      "recent_roles_total": 10,
-      "scanned": 4736,
-      "stamp": "2026-12-25",
-      "unsure": 19
+      "recent_roles_total": 12,
+      "scanned": 4731,
+      "stamp": "2026-12-26",
+      "unsure": 18
     },
     "board3.html": {
-      "also_new": [],
-      "also_new_total": 0,
+      "also_new": [
+        {
+          "company": "Qualcomm",
+          "kind": "other",
+          "title": "FY27 Intern - OPTEE-based Drivers in Kinibi OS - 6 months, Sophia"
+        }
+      ],
+      "also_new_total": 1,
       "board": "Defence, Finance & Silicon Watch",
       "closed_today": [
         {
-          "company": "Societe Generale",
-          "title": "Chargé Modélisation Risque de Crédit - Intégration des critères ESG",
-          "url": "https://careers.societegenerale.com/offres-d-emploi/charge-modelisation-risque-de-credit-integration-des-criteres-esg-2206-fr"
+          "company": "BNP Paribas",
+          "title": "Stage - Assistant Architecte Entreprise H/F",
+          "url": "https://group.bnpparibas/en/careers/job-offer/stage-assistant-architecte-entreprise-h-f"
+        },
+        {
+          "company": "BNP Paribas",
+          "title": "Stage - Data Engineer H/F",
+          "url": "https://group.bnpparibas/en/careers/job-offer/stage-data-engineer-h-f-1"
         }
       ],
-      "closed_today_total": 1,
-      "closed_total": 326,
+      "closed_today_total": 2,
+      "closed_total": 284,
       "companies": 25,
-      "failed": 8,
+      "failed": 7,
       "failed_names": [
         "Thales",
         "Airbus",
@@ -208,21 +224,49 @@
         "Intel",
         "NVIDIA",
         "Broadcom",
-        "AMD",
-        "Qualcomm"
+        "AMD"
       ],
-      "filtered": 467,
-      "generated": "2026-12-25T21:22:35.659687+01:00",
+      "filtered": 468,
+      "generated": "2026-12-26T20:16:09.234789+01:00",
       "incomplete": [
         "Amundi (empty)",
         "Dassault Aviation (truncated)",
         "Dell (truncated)",
         "HPE (truncated)"
       ],
-      "live": 271,
-      "new": 0,
-      "new_roles": [],
-      "new_roles_total": 0,
+      "live": 273,
+      "new": 4,
+      "new_roles": [
+        {
+          "company": "Qualcomm",
+          "first_seen": "2026-12-26",
+          "location": "Strasbourg, France",
+          "title": "FY27 Intern - ML Compiler Research Intern - 6 months, Strasbourg",
+          "url": "https://careers.qualcomm.com/careers/job/446721901932"
+        },
+        {
+          "company": "Qualcomm",
+          "first_seen": "2026-12-26",
+          "location": "Sophia Antipolis, France",
+          "title": "FY27 Intern - HW/FW Architecture for Post-Quantum Cryptography - 6 months, Sophia",
+          "url": "https://careers.qualcomm.com/careers/job/446721986592"
+        },
+        {
+          "company": "Qualcomm",
+          "first_seen": "2026-12-26",
+          "location": "Colombes, France",
+          "title": "FY27 Intern - Product Validation Engineer - 6 months, Colombes",
+          "url": "https://careers.qualcomm.com/careers/job/446722172701"
+        },
+        {
+          "company": "Qualcomm",
+          "first_seen": "2026-12-26",
+          "location": "Issy Les Moulineaux, France; Lannion, Cotes-d'Armor, France",
+          "title": "FY27 Intern - Wireless R&D, Engineering Internship - 6 month, France",
+          "url": "https://careers.qualcomm.com/careers/job/446721911135"
+        }
+      ],
+      "new_roles_total": 4,
       "recent_roles": [
         {
           "company": "Societe Generale",
@@ -239,32 +283,11 @@
           "url": "https://careers.societegenerale.com/offres-d-emploi/data-visualization-analyst-26000MAS-fr"
         },
         {
-          "company": "BNP Paribas",
-          "first_seen": "2026-12-23",
-          "location": "Pantin, Île-de-France, France",
-          "title": "Stage - Data Engineer H/F",
-          "url": "https://group.bnpparibas/en/careers/job-offer/stage-data-engineer-h-f-1"
-        },
-        {
-          "company": "MBDA",
-          "first_seen": "2026-12-23",
-          "location": "Le Plessis Robinson (92)",
-          "title": "Stage Informatique : Data Enginner F/H",
-          "url": "https://mbda.gestmax.fr/20310/1/stage-informatique-data-enginner-f-h?backlink=search%2Flist%2Fpage-3"
-        },
-        {
           "company": "MBDA",
           "first_seen": "2026-12-24",
           "location": "Le Plessis Robinson (92)",
           "title": "Stage Informatique : Développement de solution de lecture et d'analyse des schémas électroniques F/H",
           "url": "https://mbda.gestmax.fr/20198/1/stage-informatique-developpement-de-solution-de-lecture-et-d-analyse-des-schemas-electroniques-f-h?backlink=search%2Flist%2Fpage-5"
-        },
-        {
-          "company": "MBDA",
-          "first_seen": "2026-12-23",
-          "location": "Le Plessis Robinson (92)",
-          "title": "Stage Electronique : Etude de convertisseur isolé faible encombrement F/H",
-          "url": "https://mbda.gestmax.fr/19953/1/stage-electronique-etude-de-convertisseur-isole-faible-encombrement-f-h?backlink=search%2Flist%2Fpage-11"
         },
         {
           "company": "MBDA",
@@ -282,13 +305,6 @@
         },
         {
           "company": "MBDA",
-          "first_seen": "2026-12-23",
-          "location": "Le Plessis Robinson (92)",
-          "title": "Stage Logiciel : Développement de fonctionnalités graphiques dans un moteur 3D F/H",
-          "url": "https://mbda.gestmax.fr/20427/1/stage-logiciel-developpement-de-fonctionnalites-graphiques-dans-un-moteur-3d-f-h?backlink=search%2Flist%2Fpage-14"
-        },
-        {
-          "company": "MBDA",
           "first_seen": "2026-12-24",
           "location": "Bourges (18)",
           "title": "Stage Logiciel : Intégration de Linux sur plateforme RISC‑V F/H",
@@ -296,24 +312,45 @@
         },
         {
           "company": "MBDA",
-          "first_seen": "2026-12-23",
+          "first_seen": "2026-12-24",
           "location": "Bourges (18)",
-          "title": "Stage Logiciel : Architecture dissymétrique embarquée F/H",
-          "url": "https://mbda.gestmax.fr/20153/1/stage-logiciel-architecture-dissymetrique-embarquee-f-h?backlink=search%2Flist%2Fpage-17"
+          "title": "Stage Gestion de Projet : Création d'une base de données F/H",
+          "url": "https://mbda.gestmax.fr/19934/1/stage-gestion-de-projet-creation-d-une-base-de-donnees-f-h?backlink=search%2Flist%2Fpage-19"
         },
         {
-          "company": "MBDA",
-          "first_seen": "2026-12-23",
-          "location": "Bourges (18)",
-          "title": "Stage Logiciel : Intelligence artificielle embarquée F/H",
-          "url": "https://mbda.gestmax.fr/20156/1/stage-logiciel-intelligence-artificielle-embarquee-f-h?backlink=search%2Flist%2Fpage-17"
+          "company": "Qualcomm",
+          "first_seen": "2026-12-26",
+          "location": "Strasbourg, France",
+          "title": "FY27 Intern - ML Compiler Research Intern - 6 months, Strasbourg",
+          "url": "https://careers.qualcomm.com/careers/job/446721901932"
+        },
+        {
+          "company": "Qualcomm",
+          "first_seen": "2026-12-26",
+          "location": "Sophia Antipolis, France",
+          "title": "FY27 Intern - HW/FW Architecture for Post-Quantum Cryptography - 6 months, Sophia",
+          "url": "https://careers.qualcomm.com/careers/job/446721986592"
+        },
+        {
+          "company": "Qualcomm",
+          "first_seen": "2026-12-26",
+          "location": "Colombes, France",
+          "title": "FY27 Intern - Product Validation Engineer - 6 months, Colombes",
+          "url": "https://careers.qualcomm.com/careers/job/446722172701"
+        },
+        {
+          "company": "Qualcomm",
+          "first_seen": "2026-12-26",
+          "location": "Issy Les Moulineaux, France; Lannion, Cotes-d'Armor, France",
+          "title": "FY27 Intern - Wireless R&D, Engineering Internship - 6 month, France",
+          "url": "https://careers.qualcomm.com/careers/job/446721911135"
         }
       ],
-      "recent_roles_total": 18,
-      "scanned": 3046,
-      "stamp": "2026-12-25",
+      "recent_roles_total": 11,
+      "scanned": 3051,
+      "stamp": "2026-12-26",
       "unsure": 16
     }
   },
-  "generated": "2026-12-25T21:22:35.659687+01:00"
+  "generated": "2026-12-26T20:16:09.234789+01:00"
 }
