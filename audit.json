@@ -2,7 +2,7 @@
   "boards": {
     "board.html": {
       "board": "Stage Watch",
-      "foreign_count": 617,
+      "foreign_count": 616,
       "foreign_sample": [
         {
           "company": "Datadog",
@@ -176,6 +176,13 @@
         {
           "company": "Amazon / AWS",
           "is_new": false,
+          "location": "Toulouse, Occitanie, FRA",
+          "title": "Operations Intern - Région Sud - Start Date 2027",
+          "url": "https://www.amazon.jobs/en/jobs/10504848/operations-intern-region-sud-start-date-2027"
+        },
+        {
+          "company": "Amazon / AWS",
+          "is_new": false,
           "location": "Orleans, Centre-Val de Loire, FRA",
           "title": "Programme de stage « Pathways » 2027 pour les étudiants en MBA ou en Master d'Ingénierie",
           "url": "https://www.amazon.jobs/en/jobs/10544450/programme-de-stage-pathways-2027-pour-les-etudiants-en-mba-ou-en-master-d-ingenierie"
@@ -197,6 +204,13 @@
         {
           "company": "Amazon / AWS",
           "is_new": false,
+          "location": "Senlis, Hauts-de-France, FRA",
+          "title": "Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027",
+          "url": "https://www.amazon.jobs/en/jobs/10575605/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
+        },
+        {
+          "company": "Amazon / AWS",
+          "is_new": false,
           "location": "Brétigny-sur-Orge, Ile-de-France, FRA",
           "title": "Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027",
           "url": "https://www.amazon.jobs/en/jobs/10575606/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
@@ -207,13 +221,6 @@
           "location": "Lauwin-Planque, Hauts-de-France, FRA",
           "title": "Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027",
           "url": "https://www.amazon.jobs/en/jobs/10575484/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
-        },
-        {
-          "company": "Amazon / AWS",
-          "is_new": false,
-          "location": "Senlis, Hauts-de-France, FRA",
-          "title": "Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027",
-          "url": "https://www.amazon.jobs/en/jobs/10575605/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
         },
         {
           "company": "Amazon / AWS",
@@ -235,13 +242,6 @@
           "location": "Lille, Hauts-de-France, FRA",
           "title": "Operations Intern - Région Nord - Start Date 2027",
           "url": "https://www.amazon.jobs/en/jobs/10492799/operations-intern-region-nord-start-date-2027"
-        },
-        {
-          "company": "Amazon / AWS",
-          "is_new": false,
-          "location": "Toulouse, Occitanie, FRA",
-          "title": "Operations Intern - Région Sud - Start Date 2027",
-          "url": "https://www.amazon.jobs/en/jobs/10504848/operations-intern-region-sud-start-date-2027"
         },
         {
           "company": "Amazon / AWS",
@@ -273,7 +273,7 @@
         }
       ],
       "non_tech_total": 25,
-      "stamp": "2026-12-26",
+      "stamp": "2026-12-27",
       "unknown_location": [
         {
           "company": "Cloudflare",
@@ -343,7 +343,7 @@
     },
     "board2.html": {
       "board": "French Tech Watch",
-      "foreign_count": 71,
+      "foreign_count": 73,
       "foreign_sample": [
         {
           "company": "Mistral AI",
@@ -859,7 +859,7 @@
         }
       ],
       "non_tech_total": 61,
-      "stamp": "2026-12-26",
+      "stamp": "2026-12-27",
       "unknown_location": [
         {
           "company": "OVHcloud",
@@ -885,16 +885,16 @@
         {
           "company": "OVHcloud",
           "is_new": false,
-          "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
-          "title": "STAGE (4-6 mois) Ingénieur Logiciel",
-          "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%284-6-mois%29-Ing%C3%A9nieur-Logiciel-QC-H3A-2N4/1456987433/"
+          "location": "ROUBAIX",
+          "title": "Stage Internal Auditor H/F/N",
+          "url": "https://careers.ovhcloud.com/job/ROUBAIX-Stage-Internal-Auditor-HFN-59100/1464305233/"
         },
         {
           "company": "OVHcloud",
           "is_new": false,
-          "location": "ROUBAIX",
-          "title": "Stage Internal Auditor H/F/N",
-          "url": "https://careers.ovhcloud.com/job/ROUBAIX-Stage-Internal-Auditor-HFN-59100/1464305233/"
+          "location": "MONTR%C3%89AL %28QU%C3%89BEC%29",
+          "title": "STAGE (4-6 mois) Ingénieur Logiciel",
+          "url": "https://careers.ovhcloud.com/job/MONTR%C3%89AL-%28QU%C3%89BEC%29-STAGE-%284-6-mois%29-Ing%C3%A9nieur-Logiciel-QC-H3A-2N4/1456987433/"
         },
         {
           "company": "OVHcloud",
@@ -954,10 +954,17 @@
         },
         {
           "company": "Siemens",
-          "is_new": true,
+          "is_new": false,
           "location": "",
           "title": "Strategic Student Program: Infrastructure & Security Software Engineering Intern (Summer 2027, EBS)",
           "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532871"
+        },
+        {
+          "company": "Siemens",
+          "is_new": true,
+          "location": "",
+          "title": "Strategic Student Program: Software Development Intern (SIM STS, Summer 2027)",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531928"
         },
         {
           "company": "Siemens",
@@ -977,18 +984,18 @@
           "company": "Siemens",
           "is_new": true,
           "location": "",
-          "title": "Internship - Smart Factory Web Developer - Strategic Student Program",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528993"
+          "title": "System Simulation and AI-driven Design Engineer - Internship",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531763"
         },
         {
           "company": "Siemens",
           "is_new": true,
           "location": "",
-          "title": "Stage Ingénieur Projet f/h",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532894"
+          "title": "Stage Assistant commercial service f/h",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/523299"
         }
       ],
-      "unknown_location_total": 18
+      "unknown_location_total": 19
     },
     "board3.html": {
       "board": "Defence, Finance & Silicon Watch",
@@ -1507,8 +1514,8 @@
           "url": "https://careers.societegenerale.com/offres-d-emploi/stage-banquier-prive-1877-fr"
         }
       ],
-      "non_tech_total": 468,
-      "stamp": "2026-12-26",
+      "non_tech_total": 466,
+      "stamp": "2026-12-27",
       "unknown_location": [
         {
           "company": "Dassault Aviation",
@@ -1584,13 +1591,6 @@
           "company": "HPE",
           "is_new": false,
           "location": "Aguadilla, Puerto Rico",
-          "title": "Procurement operation analyst - Internship",
-          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Procurement-operation-analyst---Internship_1213035/apply"
-        },
-        {
-          "company": "HPE",
-          "is_new": false,
-          "location": "Aguadilla, Puerto Rico",
           "title": "Product software development - Internship",
           "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Product-software-development---Internship_1213045/apply"
         },
@@ -1598,8 +1598,8 @@
           "company": "HPE",
           "is_new": false,
           "location": "Aguadilla, Puerto Rico",
-          "title": "Software development - internship",
-          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Software-development---internship_1213413/apply"
+          "title": "Procurement operation analyst - Internship",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Procurement-operation-analyst---Internship_1213035/apply"
         },
         {
           "company": "HPE",
@@ -1621,10 +1621,17 @@
           "location": "Aguadilla, Puerto Rico",
           "title": "Intern- Bachelors Tech",
           "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Intern--Bachelors-Tech_1215006/apply"
+        },
+        {
+          "company": "HPE",
+          "is_new": false,
+          "location": "Aguadilla, Puerto Rico",
+          "title": "Software development - internship",
+          "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Software-development---internship_1213413/apply"
         }
       ],
       "unknown_location_total": 16
     }
   },
-  "generated": "2026-12-26T20:16:09.234789+01:00"
+  "generated": "2026-12-27T20:22:15.287900+01:00"
 }
