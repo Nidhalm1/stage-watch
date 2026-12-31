@@ -18,10 +18,11 @@
         "Microsoft"
       ],
       "filtered": 25,
-      "generated": "2026-12-30T21:59:07.762670+01:00",
+      "generated": "2026-12-31T22:08:38.488803+01:00",
       "incomplete": [
         "Confluent (empty)",
         "Atlassian (empty)",
+        "IBM (truncated)",
         "Oracle (truncated)",
         "Amazon / AWS (truncated)"
       ],
@@ -31,96 +32,70 @@
       "new_roles_total": 0,
       "recent_roles": [],
       "recent_roles_total": 0,
-      "scanned": 6984,
-      "stamp": "2026-12-30",
+      "scanned": 6958,
+      "stamp": "2026-12-31",
       "unsure": 9
     },
     "board2.html": {
       "also_new": [
         {
-          "company": "BlaBlaCar",
-          "kind": "other",
-          "title": "Content Associate (6-Month Internship)"
-        },
-        {
           "company": "Siemens",
-          "kind": "other",
-          "title": "Stagiaire - Chaîne logistique et approvisionnements f/h"
+          "kind": "unsure",
+          "title": "Research Intern – Machine Learning for Power Systems"
         }
       ],
-      "also_new_total": 2,
+      "also_new_total": 1,
       "board": "French Tech Watch",
       "closed_today": [
         {
-          "company": "Sopra Steria",
-          "title": "Stage - Consultant(e) Stratégie - Cybersécurité - Île-De-France",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167439629"
-        },
-        {
-          "company": "Sopra Steria",
-          "title": "Stage - Chef/fe de projet - Cybersécurité - Toulouse",
-          "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164384748"
-        },
-        {
-          "company": "Alten",
-          "title": "Stage Ingénieur Qualité (H/F)",
-          "url": "https://jobs.smartrecruiters.com/alten/744000164243860"
-        },
-        {
-          "company": "Alten",
-          "title": "Stage Ingénieur méthode / PMO (H/F)",
-          "url": "https://jobs.smartrecruiters.com/alten/744000164243146"
+          "company": "Amadeus",
+          "title": "Internship - AI Developer Engineer",
+          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---AI-Developer-Engineer_R38604"
         }
       ],
-      "closed_today_total": 4,
-      "closed_total": 48,
+      "closed_today_total": 1,
+      "closed_total": 38,
       "companies": 29,
-      "failed": 3,
+      "failed": 4,
       "failed_names": [
         "Aircall",
         "Murex",
-        "Expleo"
+        "Expleo",
+        "OVHcloud"
       ],
-      "filtered": 68,
-      "generated": "2026-12-30T21:59:54.429907+01:00",
+      "filtered": 65,
+      "generated": "2026-12-31T22:09:18.458286+01:00",
       "incomplete": [
         "Qonto (empty)",
         "Nokia (truncated)",
         "Siemens (truncated)"
       ],
-      "live": 173,
-      "new": 4,
+      "live": 172,
+      "new": 3,
       "new_roles": [
         {
           "company": "Siemens",
-          "first_seen": "2026-12-30",
+          "first_seen": "2026-12-31",
           "location": "Chatillon, Île-de-France, France",
-          "title": "Stage Ingénieur Développement - Solutions IA F/H",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525630"
+          "title": "Stage - AI accelerated digital workflows for Structural Integrity Assessments m/f - Strategic Student Program",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528015"
         },
         {
           "company": "Siemens",
-          "first_seen": "2026-12-30",
+          "first_seen": "2026-12-31",
+          "location": "Chatillon, Île-de-France, France",
+          "title": "STAGE - Ingénieur : Développement d’Outil (SharePoint / Power Apps) F/H",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531563"
+        },
+        {
+          "company": "Siemens",
+          "first_seen": "2026-12-31",
           "location": "Toulouse, Occitanie, France",
-          "title": "Stage - Agentic AI & Virtual Validation Workflow for Automotive Electronics f/m - Strategic Student Program",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/526130"
-        },
-        {
-          "company": "Siemens",
-          "first_seen": "2026-12-30",
-          "location": "Haguenau, Grand-Est, France",
-          "title": "Stagiaire Ingénieur - Électronique Analogique : Évaluation d’un nouveau Front End pour la débitmétrie à Ultrason F/H",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531546"
-        },
-        {
-          "company": "Siemens",
-          "first_seen": "2026-12-30",
-          "location": "Haguenau, Grand-Est, France",
-          "title": "Stagiaire Ingénieur - Logiciel Embarqué C++ F/H",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529934"
+          "title": "Ingénieur Stagiaire RAMS - Analyse REX et Fiabilité Théorique pour le Matériel Roulant F/H",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524295"
         }
       ],
-      "new_roles_total": 4,
+      "new_roles_total": 3,
       "recent_roles": [
         {
           "company": "Amadeus",
@@ -128,13 +103,6 @@
           "location": "Nice, R38696",
           "title": "Internship - UI/UX Developer",
           "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---UI-UX-Developer_R38696"
-        },
-        {
-          "company": "Amadeus",
-          "first_seen": "2026-12-29",
-          "location": "Nice, R38604",
-          "title": "Internship - AI Developer Engineer",
-          "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Nice/Internship---AI-Developer-Engineer_R38604"
         },
         {
           "company": "Amadeus",
@@ -173,17 +141,31 @@
         },
         {
           "company": "Siemens",
-          "first_seen": "2026-12-30",
-          "location": "Chatillon, Île-de-France, France",
-          "title": "Stage Ingénieur Développement - Solutions IA F/H",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525630"
-        },
-        {
-          "company": "Siemens",
           "first_seen": "2026-12-29",
           "location": "Chatillon, Île-de-France, France",
           "title": "Stage développement d'un outil d'analyse de données f/h",
           "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525670"
+        },
+        {
+          "company": "Siemens",
+          "first_seen": "2026-12-31",
+          "location": "Chatillon, Île-de-France, France",
+          "title": "Stage - AI accelerated digital workflows for Structural Integrity Assessments m/f - Strategic Student Program",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528015"
+        },
+        {
+          "company": "Siemens",
+          "first_seen": "2026-12-31",
+          "location": "Chatillon, Île-de-France, France",
+          "title": "STAGE - Ingénieur : Développement d’Outil (SharePoint / Power Apps) F/H",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531563"
+        },
+        {
+          "company": "Siemens",
+          "first_seen": "2026-12-30",
+          "location": "Chatillon, Île-de-France, France",
+          "title": "Stage Ingénieur Développement - Solutions IA F/H",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525630"
         },
         {
           "company": "Siemens",
@@ -194,67 +176,101 @@
         },
         {
           "company": "Siemens",
-          "first_seen": "2026-12-29",
-          "location": "Chatillon, Île-de-France, France",
-          "title": "Stage - Développement Web React f/h",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/526817"
-        },
-        {
-          "company": "Siemens",
           "first_seen": "2026-12-30",
           "location": "Haguenau, Grand-Est, France",
-          "title": "Stagiaire Ingénieur - Électronique Analogique : Évaluation d’un nouveau Front End pour la débitmétrie à Ultrason F/H",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531546"
+          "title": "Stagiaire Ingénieur - Logiciel Embarqué C++ F/H",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529934"
         }
       ],
-      "recent_roles_total": 13,
-      "scanned": 4729,
-      "stamp": "2026-12-30",
-      "unsure": 20
+      "recent_roles_total": 14,
+      "scanned": 4604,
+      "stamp": "2026-12-31",
+      "unsure": 7
     },
     "board3.html": {
       "also_new": [
         {
           "company": "Societe Generale",
           "kind": "other",
-          "title": "Stage Assistant en Banque privée"
+          "title": "Assistant Stratégie & Pilotage GTB Europe"
         },
         {
           "company": "Societe Generale",
           "kind": "other",
-          "title": "Assistant gérant d'actifs"
+          "title": "Juriste financements"
         },
         {
           "company": "Societe Generale",
           "kind": "other",
-          "title": "Chargé de Trading Support Produits Exotiques Fixed Income"
-        },
-        {
-          "company": "Societe Generale",
-          "kind": "other",
-          "title": "Assistant Reporting-Certification et Activités COO"
-        },
-        {
-          "company": "Societe Generale",
-          "kind": "other",
-          "title": "[STAGE] - Assistant Projet / BoursoFirst"
+          "title": "Stage Conseiller Clientèle Particuliers"
         },
         {
           "company": "BNP Paribas",
           "kind": "other",
-          "title": "STAGE - CHARGE DE MISSION ENGAGEMENT D'ENTREPRISE (RSE / ESG) - H/F"
+          "title": "Stage - Assistant Program Director Investment Academy (H/F) - MARS 2027"
         },
         {
           "company": "BNP Paribas",
           "kind": "other",
-          "title": "Stage - Chargé de Communication - H/F"
+          "title": "Stage – Analyste Official Institutions Coverage FIC - H/F"
+        },
+        {
+          "company": "BNP Paribas",
+          "kind": "other",
+          "title": "Stage-Fund Controller F/H -Janvier 2027"
+        },
+        {
+          "company": "MBDA",
+          "kind": "other",
+          "title": "Stage Stratégie : Innovation Business et Expérimentation France F/H"
         }
       ],
       "also_new_total": 7,
       "board": "Defence, Finance & Silicon Watch",
-      "closed_today": [],
-      "closed_today_total": 0,
-      "closed_total": 186,
+      "closed_today": [
+        {
+          "company": "BNP Paribas",
+          "title": "Stage - Ingénieur Patrimonial - H/F",
+          "url": "https://group.bnpparibas/en/careers/job-offer/stage-ingenieur-patrimonial-h-f-1"
+        },
+        {
+          "company": "MBDA",
+          "title": "Stage Informatique : Exploitation de données de flux Supply Chain F/H",
+          "url": "https://mbda.gestmax.fr/20148/1/stage-informatique-exploitation-de-donnees-de-flux-supply-chain-f-h?backlink=search%2Flist%2Fpage-8"
+        },
+        {
+          "company": "MBDA",
+          "title": "Stage Electronique : Etude de convertisseur isolé faible encombrement F/H",
+          "url": "https://mbda.gestmax.fr/19953/1/stage-electronique-etude-de-convertisseur-isole-faible-encombrement-f-h?backlink=search%2Flist%2Fpage-11"
+        },
+        {
+          "company": "MBDA",
+          "title": "Stage Logiciel : Développement de fonctionnalités graphiques dans un moteur 3D F/H",
+          "url": "https://mbda.gestmax.fr/20427/1/stage-logiciel-developpement-de-fonctionnalites-graphiques-dans-un-moteur-3d-f-h?backlink=search%2Flist%2Fpage-14"
+        },
+        {
+          "company": "MBDA",
+          "title": "Stage Logiciel : Intelligence artificielle embarquée F/H",
+          "url": "https://mbda.gestmax.fr/20156/1/stage-logiciel-intelligence-artificielle-embarquee-f-h?backlink=search%2Flist%2Fpage-17"
+        },
+        {
+          "company": "MBDA",
+          "title": "Stage Logiciel : Génération automatique de données XML par IA et Java F/H",
+          "url": "https://mbda.gestmax.fr/20034/1/stage-logiciel-generation-automatique-de-donnees-xml-par-ia-et-java-f-h?backlink=search%2Flist%2Fpage-19"
+        },
+        {
+          "company": "MBDA",
+          "title": "Stage Logiciel : Automatisation d'autotests pour OS cybersécurisés F/H",
+          "url": "https://mbda.gestmax.fr/19913/1/stage-logiciel-automatisation-d-autotests-pour-os-cybersecurises-f-h?backlink=search%2Flist%2Fpage-20"
+        },
+        {
+          "company": "MBDA",
+          "title": "Stage Logiciel : Extension d'une application d'analyse F/H",
+          "url": "https://mbda.gestmax.fr/19809/1/stage-logiciel-extension-d-une-application-d-analyse-f-h?backlink=search%2Flist%2Fpage-21"
+        }
+      ],
+      "closed_today_total": 8,
+      "closed_total": 161,
       "companies": 25,
       "failed": 7,
       "failed_names": [
@@ -266,8 +282,8 @@
         "AMD",
         "Qualcomm"
       ],
-      "filtered": 457,
-      "generated": "2026-12-30T22:01:08.347457+01:00",
+      "filtered": 435,
+      "generated": "2026-12-31T22:10:21.020746+01:00",
       "incomplete": [
         "Amundi (empty)",
         "Dassault Aviation (truncated)",
@@ -275,50 +291,50 @@
         "Dell (truncated)",
         "HPE (truncated)"
       ],
-      "live": 277,
+      "live": 275,
       "new": 6,
       "new_roles": [
         {
-          "company": "Societe Generale",
-          "first_seen": "2026-12-30",
-          "location": "La Defense, France",
-          "title": "Ingénieur Développement C++ – Accès de Marché",
-          "url": "https://careers.societegenerale.com/offres-d-emploi/ingenieur-developpement-c-acces-de-marche-1138-fr"
-        },
-        {
-          "company": "BNP Paribas",
-          "first_seen": "2026-12-30",
-          "location": "Paris, Île-de-France, France",
-          "title": "Stage – Assistant(e) Chief Data Officer – H/F",
-          "url": "https://group.bnpparibas/en/careers/job-offer/stage-assistant-e-chief-data-officer-h-f-1"
-        },
-        {
-          "company": "BNP Paribas",
-          "first_seen": "2026-12-30",
-          "location": "Paris, Île-de-France, France",
-          "title": "Stage - Ingénieur Patrimonial - H/F",
-          "url": "https://group.bnpparibas/en/careers/job-offer/stage-ingenieur-patrimonial-h-f-1"
-        },
-        {
-          "company": "BNP Paribas",
-          "first_seen": "2026-12-30",
-          "location": "Paris, Île-de-France, France",
-          "title": "STAGE - COACH EN INTELLIGENCE ARTIFICIELLE - H/F",
-          "url": "https://group.bnpparibas/en/careers/job-offer/stage-coach-en-intelligence-artificielle-h-f"
-        },
-        {
-          "company": "BNP Paribas",
-          "first_seen": "2026-12-30",
-          "location": "Paris, Île-de-France, France",
-          "title": "Stage – IA conversationnelle & Transformation digitale -H/F",
-          "url": "https://group.bnpparibas/en/careers/job-offer/stage-ia-conversationnelle-transformation-digitale-h-f"
-        },
-        {
           "company": "Natixis",
-          "first_seen": "2026-12-30",
+          "first_seen": "2026-12-31",
           "location": "Paris, France",
-          "title": "Stage - 6 mois - Développement plateforme d'indexation IA F/H",
-          "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-developpement-plateforme-d-indexation-ia-f-h_paris"
+          "title": "Stage - 6 mois - IT Quant C# F/H",
+          "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-it-quant-c-f-h_paris"
+        },
+        {
+          "company": "MBDA",
+          "first_seen": "2026-12-31",
+          "location": "Le Plessis Robinson (92)",
+          "title": "Stage Electronique : Etude de convertisseur isolé faible encombrement F/H",
+          "url": "https://mbda.gestmax.fr/19953/1/stage-electronique-etude-de-convertisseur-isole-faible-encombrement-f-h?backlink=search%2Flist%2Fpage-10"
+        },
+        {
+          "company": "MBDA",
+          "first_seen": "2026-12-31",
+          "location": "Le Plessis Robinson (92)",
+          "title": "Stage Logiciel : Développement de fonctionnalités graphiques dans un moteur 3D F/H",
+          "url": "https://mbda.gestmax.fr/20427/1/stage-logiciel-developpement-de-fonctionnalites-graphiques-dans-un-moteur-3d-f-h?backlink=search%2Flist%2Fpage-13"
+        },
+        {
+          "company": "MBDA",
+          "first_seen": "2026-12-31",
+          "location": "Bourges (18)",
+          "title": "Stage Logiciel : Intelligence artificielle embarquée F/H",
+          "url": "https://mbda.gestmax.fr/20156/1/stage-logiciel-intelligence-artificielle-embarquee-f-h?backlink=search%2Flist%2Fpage-16"
+        },
+        {
+          "company": "MBDA",
+          "first_seen": "2026-12-31",
+          "location": "Le Plessis Robinson (92)",
+          "title": "Stage Logiciel : Génération automatique de données XML par IA et Java F/H",
+          "url": "https://mbda.gestmax.fr/20034/1/stage-logiciel-generation-automatique-de-donnees-xml-par-ia-et-java-f-h?backlink=search%2Flist%2Fpage-18"
+        },
+        {
+          "company": "MBDA",
+          "first_seen": "2026-12-31",
+          "location": "Bourges (18)",
+          "title": "Stage Logiciel : Extension d'une application d'analyse F/H",
+          "url": "https://mbda.gestmax.fr/19809/1/stage-logiciel-extension-d-une-application-d-analyse-f-h?backlink=search%2Flist%2Fpage-20"
         }
       ],
       "new_roles_total": 6,
@@ -376,13 +392,6 @@
           "company": "BNP Paribas",
           "first_seen": "2026-12-30",
           "location": "Paris, Île-de-France, France",
-          "title": "Stage - Ingénieur Patrimonial - H/F",
-          "url": "https://group.bnpparibas/en/careers/job-offer/stage-ingenieur-patrimonial-h-f-1"
-        },
-        {
-          "company": "BNP Paribas",
-          "first_seen": "2026-12-30",
-          "location": "Paris, Île-de-France, France",
           "title": "STAGE - COACH EN INTELLIGENCE ARTIFICIELLE - H/F",
           "url": "https://group.bnpparibas/en/careers/job-offer/stage-coach-en-intelligence-artificielle-h-f"
         },
@@ -392,6 +401,13 @@
           "location": "Paris, Île-de-France, France",
           "title": "Stage – IA conversationnelle & Transformation digitale -H/F",
           "url": "https://group.bnpparibas/en/careers/job-offer/stage-ia-conversationnelle-transformation-digitale-h-f"
+        },
+        {
+          "company": "Natixis",
+          "first_seen": "2026-12-31",
+          "location": "Paris, France",
+          "title": "Stage - 6 mois - IT Quant C# F/H",
+          "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/stage-6-mois-it-quant-c-f-h_paris"
         },
         {
           "company": "Natixis",
@@ -408,11 +424,11 @@
           "url": "https://mbda.gestmax.fr/20953/1/stage-electronique-methodes-de-caracterisation-cem-des-blindages-des-cables-f-h?backlink=search%2Flist%2Fpage-4"
         }
       ],
-      "recent_roles_total": 14,
-      "scanned": 3465,
-      "stamp": "2026-12-30",
+      "recent_roles_total": 19,
+      "scanned": 3420,
+      "stamp": "2026-12-31",
       "unsure": 16
     }
   },
-  "generated": "2026-12-30T22:01:08.347457+01:00"
+  "generated": "2026-12-31T22:10:21.020746+01:00"
 }
